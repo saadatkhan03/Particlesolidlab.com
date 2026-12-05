@@ -1,0 +1,13 @@
+/node_modules/
+/.next/
+/.vinext/
+/out/
+/dist/
+/.wrangler/
+/coverage/
+/work/
+/outputs/
+.DS_Store
+.env*
+*.pem
+npm-debug.log*

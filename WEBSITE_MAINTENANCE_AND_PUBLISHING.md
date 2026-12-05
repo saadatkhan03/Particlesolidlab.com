@@ -412,3 +412,44 @@ Before every publication:
 - `npm run build:github` completed
 - no generated folders staged for Git
 - backup/rollback point available
+
+## 12. Elemental-properties database
+
+The public `/database/` page is linked from the main navigation and Software
+page. Its authoritative research files remain in
+`/Users/saadatkhan/Documents/PostDoc/Literature/Database_elemental_Properties_json`.
+Do not edit the JSON copies under `public/database/`; these are downloadable
+website snapshots, while the original JSON remains an input to the other
+research project.
+
+For a local preview, open the research folder's `localhost.html`, not
+`Preview_sources/preview_template.html` (an unbuilt source file). The generated
+preview embeds Fe, Mo and W values so element tiles work even when opened
+directly from disk. Review pages retain horizontally scrollable tables on
+narrow screens.
+
+To refresh the website after checking new values and evidence in the research
+folder, run these commands from that folder:
+
+```sh
+python3 Preview_sources/style_reviews.py
+python3 Preview_sources/build_preview.py
+python3 Preview_sources/export_for_website.py /Users/saadatkhan/Documents/PostDoc/My_Website/Saadat_Khan_Website/public/database
+```
+
+Then run `npm run build:github` in the website folder. The export copies the
+review pages, JSON and audit files, and only the evidence screenshots linked
+beside values. It converts those screenshots to smaller WebP images. No
+research PDFs or ZIP archives are included.
+
+The current source-image links cover Mo and W. Fe has no `Fe/evidence/`
+screenshots yet, so its review retains citations and source pages without an
+image button. Verify permission or a compatible licence for each image before
+publishing new evidence.
+
+When adding another element, first add its original JSON and review/audit files
+to the research folder. Then update the element-file mapping in
+`Preview_sources/build_preview.py`, the `records` mapping in
+`Preview_sources/preview_template.html`, and the export list in
+`Preview_sources/export_for_website.py`. Rebuild and verify the new tile, its
+review link, JSON download, and screenshot links before publication.

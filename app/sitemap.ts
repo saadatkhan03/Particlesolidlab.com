@@ -4,6 +4,7 @@ export const dynamic = "force-static";
 
 const siteUrl = "https://www.particlesolidlab.com";
 const lastModified = new Date("2026-07-31");
+const databaseLastModified = new Date("2026-12-05");
 
 const routes = [
   { path: "", priority: 1, changeFrequency: "monthly" },
@@ -21,10 +22,17 @@ const routes = [
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return routes.map(({ path, priority, changeFrequency }) => ({
+  const sitePages = routes.map(({ path, priority, changeFrequency }) => ({
     url: `${siteUrl}${path}`,
     lastModified,
     changeFrequency,
     priority,
   }));
+  const databasePages: MetadataRoute.Sitemap = [
+    { url: `${siteUrl}/database/`, lastModified: databaseLastModified, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${siteUrl}/database/Fe_review.html`, lastModified: databaseLastModified, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${siteUrl}/database/Mo/Mo_review.html`, lastModified: databaseLastModified, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${siteUrl}/database/W/W_review.html`, lastModified: databaseLastModified, changeFrequency: "monthly", priority: 0.6 },
+  ];
+  return [...sitePages, ...databasePages];
 }

@@ -1,0 +1,60 @@
+{
+    "Mo": {
+        "Formation energy of single vacancy (eV)": {
+            "data": "2.96(bcc)[DND], 2.96(bcc)[PLATO-PBE], 2.84(bcc)[GAP-53atoms]/2.83(bcc)[DFT-53atoms]/2.55(bcc)[EAM-AT]/2.97(bcc)[EAM-DND]/2.96(bcc)[MEAM-P]/2.55(bcc)[SNAP], 2.7955(bcc)[PBE]/3.1149(bcc)[AM05], 2.80(bcc)[DFT-0K]/2.55(bcc)[FS-0K]/2.96(bcc)[MEAM-0K]/2.81(bcc)[ADP-0K], 2.692(bcc)[DFT-PW91], 2.87(bcc)[DFT-54sites], 3.10(bcc)[SRIM-recommended-input], 2.96(bcc)[MEAM]/2.79(bcc)[DFT-PBE], 2.61(bcc)[EAM-UMoXe-pure-control], 2.79(bcc)[EAM], 2.79(bcc)[EAM]/2.40(bcc)[VASP], 3.08(bcc)[DFT-enthalpy-1400K]/3.17(bcc)[DFT-enthalpy-1900K]",
+            "reference": "https://doi.org/10.1103/PhysRevB.76.054107, https://doi.org/10.1103/PhysRevB.73.020101, https://doi.org/10.1103/PhysRevMaterials.4.093802, https://doi.org/10.1103/PhysRevMaterials.3.013605, https://doi.org/10.1103/PhysRevMaterials.4.013605, https://doi.org/10.1103/PhysRevB.85.094102, https://doi.org/10.1016/j.actamat.2021.117611, https://doi.org/10.1016/j.nimb.2021.06.018, https://doi.org/10.1103/PhysRevB.85.214121, https://doi.org/10.1088/0965-0393/21/3/035011, https://doi.org/10.1103/PhysRevB.84.104109, https://doi.org/10.48550/arXiv.1203.0327, https://doi.org/10.1103/PhysRevMaterials.6.063402"
+        },
+        "Formation energy of single interstitial (eV)": {
+            "data": "7.406(bcc-111)[DND]/7.581(bcc-110)[DND]/9.004(bcc-100)[DND]/7.431(bcc-111-crowdion)[DND]/8.400(bcc-tetra)[DND]/9.067(bcc-octa)[DND], 7.417(bcc-111)[PLATO-PBE]/7.419(bcc-111-crowdion)[PLATO-PBE]/7.581(bcc-110)[PLATO-PBE]/8.401(bcc-tetra)[PLATO-PBE]/9.004(bcc-100)[PLATO-PBE]/9.067(bcc-octa)[PLATO-PBE], 7.47(bcc-11xi)[GAP]/7.56(bcc-111)[GAP]/7.61(bcc-110)[GAP]/8.99(bcc-100)[GAP]/9.00(bcc-octa)[GAP]/8.44(bcc-tetra)[GAP]/7.19(bcc-111)[EAM-AT]/6.95(bcc-110)[EAM-AT]/7.18(bcc-100)[EAM-AT]/7.56(bcc-octa)[EAM-AT]/7.35(bcc-tetra)[EAM-AT]/7.31(bcc-111)[EAM-DND]/7.52(bcc-110)[EAM-DND]/8.74(bcc-100)[EAM-DND]/8.91(bcc-octa)[EAM-DND]/8.32(bcc-tetra)[EAM-DND]/7.63(bcc-111)[MEAM-P]/7.66(bcc-110)[MEAM-P]/7.79(bcc-100)[MEAM-P]/8.04(bcc-octa)[MEAM-P]/8.18(bcc-tetra)[MEAM-P]/8.15(bcc-111)[SNAP]/8.29(bcc-110)[SNAP]/7.57(bcc-100)[SNAP]/7.26(bcc-octa)[SNAP]/7.56(bcc-11xi)[MEAM-P], 7.6533(bcc-111)[PBE]/7.6567(bcc-111-crowdion)[PBE]/7.7494(bcc-110)[PBE]/8.5297(bcc-tetra)[PBE]/9.0771(bcc-100)[PBE]/9.1041(bcc-octa)[PBE]/8.0426(bcc-111)[AM05]/8.0458(bcc-111-crowdion)[AM05]/8.1605(bcc-110)[AM05]/8.9762(bcc-tetra)[AM05]/9.5881(bcc-100)[AM05]/9.6191(bcc-octa)[AM05], 6.49(bcc-111)[SNAP], 7.4(bcc)[SRIM-recommended-input], 8.07(bcc-octa)[MEAM]/8.20(bcc-tetra)[MEAM]/7.82(bcc-100)[MEAM]/7.68(bcc-110)[MEAM]/7.66(bcc-111)[MEAM]/7.64(bcc-111-crowdion)[MEAM]/9.05(bcc-octa)[DFT-PBE]/8.47(bcc-tetra)[DFT-PBE]/8.90(bcc-100)[DFT-PBE]/7.66(bcc-110)[DFT-PBE]/7.52(bcc-111)[DFT-PBE]/7.52(bcc-111-crowdion)[DFT-PBE], 6.42(bcc-111-crowdion)[EAM]/6.43(bcc-111)[EAM]/6.67(bcc-110)[EAM]/7.19(bcc-tetra)[EAM]/7.35(bcc-100)[EAM]/7.77(bcc-octa)[EAM], 6.42(bcc-111-crowdion)[EAM]/6.43(bcc-111)[EAM]/6.67(bcc-110)[EAM]/6.89(bcc-111-crowdion)[VASP]/6.88(bcc-111)[VASP]/7.02(bcc-110)[VASP]",
+            "reference": "https://doi.org/10.1103/PhysRevB.76.054107, https://doi.org/10.1103/PhysRevB.73.020101, https://doi.org/10.1103/PhysRevMaterials.4.093802, https://doi.org/10.1103/PhysRevMaterials.3.013605, https://doi.org/10.1016/j.commatsci.2023.112765, https://doi.org/10.1016/j.nimb.2021.06.018, https://doi.org/10.1103/PhysRevB.85.214121, https://doi.org/10.1103/PhysRevB.84.104109, https://doi.org/10.48550/arXiv.1203.0327"
+        },
+        "Binding energy of di-vacancy (eV)": {
+            "data": "0.32(bcc-1nn)[PBE]/0.14(bcc-2nn)[PBE], 0.30(bcc-1nn)[FS]/-0.02(bcc-2nn)[FS]/0.20(bcc-1nn)[MEAM]/-0.04(bcc-2nn)[MEAM]/-0.23(bcc-1nn)[ADP]/-0.07(bcc-2nn)[ADP], 0.268(bcc-1nn)[MAEAM]",
+            "reference": "https://doi.org/10.1103/PhysRevB.76.054107, https://doi.org/10.1103/PhysRevMaterials.4.013605, https://doi.org/10.1007/s41365-016-0164-9"
+        },
+        "Binding energy of di-interstitial (eV)": {
+            "data": "1.36(bcc-type-a)[DFT-PW91]/0.88(bcc-type-b)[DFT-PW91]/0.25(bcc-type-c)[DFT-PW91]/1.12(bcc-type-a)[EAM]/0.91(bcc-type-b)[EAM]/0.37(bcc-type-c)[EAM], 0.349(bcc-111-parallel)[MAEAM]",
+            "reference": "https://doi.org/10.1103/PhysRevB.84.104109, https://doi.org/10.1007/s41365-016-0164-9"
+        },
+        "Migration energy of single vacancy (eV)": {
+            "data": "1.28(bcc)[PLATO-PBE], 1.28(bcc)[GAP]/1.28(bcc)[EAM-AT]/1.68(bcc)[EAM-DND]/1.63(bcc)[MEAM-P]/1.44(bcc)[SNAP], 1.20(bcc)[DFT-0K]/1.30(bcc)[FS-0K]/1.65(bcc)[MEAM-0K]/1.30(bcc)[ADP-0K]/4.3(bcc-100)[FS-2NN-jump]/3.9(bcc-100)[MEAM-2NN-jump]/4.0(bcc-100)[ADP-2NN-jump], 1.67(bcc)[DND-bulk]/1.17(bcc)[DND-near-GB-average], 1.64(bcc)[MEAM]/1.22(bcc)[DFT-PBE], 1.167(bcc)[DFT-enthalpy-1400K]/1.163(bcc)[DFT-enthalpy-1900K], 0.985(bcc-111)[MAEAM-Table2]/0.958(bcc-111)[MAEAM-text-and-Fig2a]",
+            "reference": "https://doi.org/10.1103/PhysRevB.73.020101, https://doi.org/10.1103/PhysRevMaterials.4.093802, https://doi.org/10.1103/PhysRevMaterials.4.013605, https://doi.org/10.1016/j.jnucmat.2013.09.046, https://doi.org/10.1103/PhysRevB.85.214121, https://doi.org/10.1103/PhysRevMaterials.6.063402, https://doi.org/10.1007/s41365-016-0164-9"
+        },
+        "Migration energy of single interstitial (eV)": {
+            "data": "0.03(bcc-111)[DND-bulk]/0(bcc-111)[DND-near-GB], 0.02+-0.01(bcc-111)[EAM-model-input]/0.164(bcc)[rotation-model-input], 0.02(bcc-111)[EAM], 0.009(bcc-111)[MAEAM]",
+            "reference": "https://doi.org/10.1016/j.jnucmat.2013.09.046, https://doi.org/10.1557/opl.2012.1478, https://doi.org/10.48550/arXiv.1203.0327, https://doi.org/10.1007/s41365-016-0164-9"
+        },
+        "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+            "data": "2.44835e-6(bcc)[EAM], 2.44835e-6(bcc)[EAM]",
+            "reference": "https://doi.org/10.1557/opl.2012.1478, https://doi.org/10.48550/arXiv.1203.0327"
+        },
+        "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+            "data": "7.18229e-8(bcc)[EAM-200to1000K], 7.18229e-8(bcc)[EAM]",
+            "reference": "https://doi.org/10.1557/opl.2012.1478, https://doi.org/10.48550/arXiv.1203.0327"
+        },
+        "Effective radius of single vacancy (nm)": {
+            "data": "Data",
+            "reference": "Reference"
+        },
+        "Effective radius of single interstitial (nm)": {
+            "data": "Data",
+            "reference": "Reference"
+        },
+        "Atomic density (atom m^-3)": {
+            "data": "6.41375e28(bcc)[NWC-input]/6.41376e28(bcc)[MatMCNP-output]",
+            "reference": "https://doi.org/10.2172/1323135"
+        },
+        "Displacement energy (eV)": {
+            "data": "78.7+-2.9(bcc)[direction-averaged-300K], 60(bcc)[SRIM-adopted], 33+-1(bcc-100)[modified-FS]/60(bcc-110)[modified-FS]/47(bcc-111)[modified-FS], 34+-7(bcc)[minimum-adopted]/65+-13(bcc)[direction-averaged-adopted]/141+-28(bcc)[reactor-effective-adopted], 34(bcc)[SRIM-adopted]",
+            "reference": "https://doi.org/10.1088/0953-8984/27/22/225402, https://doi.org/10.1016/j.nimb.2021.06.018, https://doi.org/10.1088/0953-8984/15/34/314, https://doi.org/10.1016/j.nucet.2017.08.007, https://doi.org/10.1016/j.jnucmat.2026.156767"
+        },
+        "Bulk binding energy (eV)": {
+            "data": "10.5(bcc)[SRIM-recommended-input], 0(bcc)[SDTrimSP-adopted]",
+            "reference": "https://doi.org/10.1016/j.nimb.2021.06.018, https://doi.org/10.1063/5.0031408"
+        },
+        "Surface binding energy (eV)": {
+            "data": "7.60(bcc-100)[modified-FS]/8.21(bcc-110)[modified-FS]/6.73(bcc-111)[modified-FS]/7.35(bcc-112)[modified-FS], ~7(bcc)[TRIM.SP-adopted-approximate], 6.82(bcc)[TRIDYN-adopted-pure-metal]",
+            "reference": "https://doi.org/10.1088/0953-8984/15/34/314, https://doi.org/10.1007/BF00614759, https://doi.org/10.1016/j.apsusc.2020.146143"
+        }
+    }
+}

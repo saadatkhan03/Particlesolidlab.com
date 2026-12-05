@@ -81,6 +81,27 @@ export default function SoftwarePage() {
         </div>
       </PageHero>
 
+      <section className="content-section tint" id="elemental-database">
+        <div className="shell">
+          <SectionIntro
+            eyebrow="Research data preview"
+            title="Radiation damage properties, linked to their sources"
+            text="Explore literature values for Fe, Mo and W with method and condition labels, DOI references, and available source page images. The original JSON records remain downloadable for simulation workflows."
+          />
+          <div className="button-row">
+            <a className="button button-primary" href="/database/">
+              Explore the elemental database
+            </a>
+          </div>
+          <p className="content-notice">
+            This is a developing research resource. Values from different
+            structures, models, temperatures and definitions are not
+            interchangeable. Fe legacy fields still require additional
+            scientific review; blank fields mean no verified value is present.
+          </p>
+        </div>
+      </section>
+
       <section className="content-section" id="tools">
         <div className="shell">
           <SectionIntro
