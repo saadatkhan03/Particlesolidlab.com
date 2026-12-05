@@ -413,7 +413,7 @@ Before every publication:
 - no generated folders staged for Git
 - backup/rollback point available
 
-## 12. Elemental-properties database
+## 12. Defect Property Database (DPDB)
 
 The public `/database/` page is linked from the main navigation and Software
 page. Its authoritative research files remain in

@@ -7,12 +7,12 @@ import { guides, projects, softwareTools } from "../data/site-data";
 export const metadata: Metadata = {
   title: "Scientific Software & Data",
   description:
-    "Scientific software, physics libraries, coupled simulation workflows, user guides, and the Fe–Cr radiation-damage database developed or used by Dr. M. S. S. Khan.",
+    "Scientific software, coupled simulation workflows, user guides, the Defect Property Database (DPDB), and Fe–Cr radiation-damage results from Dr. M. S. S. Khan.",
   alternates: { canonical: "/software" },
   openGraph: {
     title: "Scientific Software & Data · Particle Solid Lab",
     description:
-      "Monte Carlo simulation, scattering libraries, three-dimensional geometry, coupled defect-evolution workflows, and reproducible user guides.",
+      "Monte Carlo simulation, scattering libraries, three-dimensional geometry, the Defect Property Database (DPDB), and reproducible user guides.",
     url: "/software",
   },
 };
@@ -84,13 +84,13 @@ export default function SoftwarePage() {
       <section className="content-section tint" id="elemental-database">
         <div className="shell">
           <SectionIntro
-            eyebrow="Research data preview"
-            title="Radiation damage properties, linked to their sources"
-            text="Explore literature values for Fe, Mo and W with method and condition labels, DOI references, and available source page images. The original JSON records remain downloadable for simulation workflows."
+            eyebrow="Research database"
+            title="Defect Property Database (DPDB)"
+            text="Explore literature-supported defect and elemental properties for Fe, Mo and W, with method and condition labels, DOI references, and available source page images. The original JSON records remain downloadable for simulation workflows."
           />
           <div className="button-row">
             <a className="button button-primary" href="/database/">
-              Explore the elemental database
+              Explore DPDB
             </a>
           </div>
           <p className="content-notice">

@@ -8,7 +8,7 @@ const academicLinks = [
   { href: "/research", label: "Research" },
   { href: "/publications", label: "Publications" },
   { href: "/software", label: "Software" },
-  { href: "/database/", label: "Database" },
+  { href: "/database/", label: "DPDB" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
