@@ -1,0 +1,108 @@
+{
+  "Bi": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.38/0.20/.39(bcc),-0.01/-0.14/0.02(fcc),0.21/0.08/0.26(hcp)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "0.38/0.20/.39(bcc),-0.01/-0.14/0.02(fcc),0.21/0.08/0.26(hcp)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "0.38/0.20/.39(bcc),-0.01/-0.14/0.02(fcc),0.21/0.08/0.26(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 9
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.48(bcc)/0.67(hcp-ab)/0.70(hcp-c)[-E_f],0.06(bcc)/0.36(hcp-ab)/0.41(hcp-c)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "0.48(bcc)/0.67(hcp-ab)/0.70(hcp-c)[-E_f],0.06(bcc)/0.36(hcp-ab)/0.41(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "0.48(bcc)/0.67(hcp-ab)/0.70(hcp-c)[-E_f],0.06(bcc)/0.36(hcp-ab)/0.41(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 3
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "7.22e-4(bcc)/8.96e-4(hcp-ab)/1.125e-3(hcp-c)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "7.22e-4(bcc)/8.96e-4(hcp-ab)/1.125e-3(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "7.22e-4(bcc)/8.96e-4(hcp-ab)/1.125e-3(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "2.809e+28 (Solid density used in the material table)\n2.80877e+28 (Material card at nominal mass density 9.747 g/cm³)\n2.824E22(rhomb)",
+      "reference": "https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.2172/1323135, Reference",
+      "prof_li": {
+        "data": "2.824E22(rhomb)",
+        "reference": "Reference",
+        "added_data": "2.824E22(rhomb)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "23 ± 5 (Averaged displacement threshold, estimated by the authors)",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007",
+      "prof_li": {
+        "data": "23+-5",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "2.18 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n3.7182(bcc)\n3.6695(fcc)\n3.713(hcp)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "3.7182(bcc)/3.6695(fcc)/3.713(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "3.7182(bcc)\n3.6695(fcc)\n3.713(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

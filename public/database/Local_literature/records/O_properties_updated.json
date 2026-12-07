@@ -1,0 +1,68 @@
+{
+  "O": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "5.804e+28(Solid α-O₂ in equilibrium with vapor, 20 K)/5.796e+28(Solid α-O₂ in equilibrium with vapor, 22 K)/5.692e+28(Solid β-O₂ in equilibrium with vapor, 30 K)/5.141e+28(Solid γ-O₂ in equilibrium with vapor, 50 K)/5.084e+28(Solid γ-O₂ in equilibrium with vapor, 54.361 K), 4.918e+28(Saturated liquid O₂, 54.3507 K and 0.00015 MPa)/4.0487e+23(Saturated vapor O₂, 54.3507 K and 0.00015 MPa)/4.298e+28(Saturated liquid O₂, 90 K and 0.09943 MPa)/1.6555e+26(Saturated vapor O₂, 90 K and 0.09943 MPa), 4.92e25(Oxygen gas reference at 0.001308 g/cm³)\n5.014e+25 (Diatomic gas, 20 °C and 1 atm)\n4.295e+28 (Cryogenic liquid at normal boiling point)\n4.92e+25 (Material card at nominal mass density 0.001308 g/cm³)\n5.368E22",
+      "reference": "https://doi.org/10.1063/1.555582, https://doi.org/10.6028/jres.074A.011, https://doi.org/10.2172/1323135, https://doi.org/10.1006/adnd.2001.0861, Reference",
+      "prof_li": {
+        "data": "5.368E22",
+        "reference": "Reference",
+        "added_data": "5.368E22",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "2.60 (Solid at 0 K and 1 atm, isolated ground-state neutral atom reference)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70"
+    },
+    "Surface binding energy (eV)": {
+      "data": "0.0786+-0.0013(Pure ¹⁶O₂ multilayer ice, eV per O₂ molecule), 0.0774+-0.0026(O₂ multilayer grown on nonporous amorphous water ice, eV per O₂ molecule)/0.0807+-0.0034(O₂ multilayer grown on crystalline water ice, eV per O₂ molecule)/0.0771+-0.0031(O₂ multilayer grown on amorphous olivine-type silicate, eV per O₂ molecule)",
+      "reference": "https://doi.org/10.1051/0004-6361:20066272, https://doi.org/10.1111/j.1365-2966.2011.20351"
+    }
+  }
+}

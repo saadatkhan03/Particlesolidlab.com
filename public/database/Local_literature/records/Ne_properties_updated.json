@@ -1,0 +1,68 @@
+{
+  "Ne": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.04 (HCP basal-plane hop, relaxed elemental model)\n0.04 (HCP out-of-plane hop, relaxed elemental model)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "3.593e+28(Liquid neon, reference density), 3.70108e+28(Saturated liquid neon at 25 K)/1.5225e+26(Saturated vapor neon at 25 K)/3.60021e+28(Saturated liquid neon at 27 K)/2.7786e+26(Saturated vapor neon at 27 K), 4.5e+28(Solid fcc neon, low-pressure equilibrium reference), 2.69e25(Neon gas reference, assigned mass density 8.999 × 10⁻⁴ g/cm³)\n4.582e28 (FCC Ne, equilibrium at 0 K, Aziz HFD-B model)\n2.502e+25 (Gas, 20 °C and 1 atm)\n5.222e+28 (HCP, relaxed elemental model)\n3.593E22",
+      "reference": "https://doi.org/10.1006/adnd.2001.0861, https://wpw.bnl.gov/rgupta/wp-content/uploads/sites/9/2023/02/section5.pdf, https://doi.org/10.1103/PhysRevB.73.024107, https://doi.org/10.2172/1323135, https://doi.org/10.1103/PhysRevB.77.024310, https://doi.org/10.1088/1367-2630/16/1/015018, Reference",
+      "prof_li": {
+        "data": "3.593E22",
+        "reference": "Reference",
+        "added_data": "3.593E22",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "0.0200 ± 0.0004(Solid ²⁰Ne, 0 K extrapolation)/0.0203 ± 0.0004(Solid ²²Ne, 0 K extrapolation)\n0.020613 (FCC Ne, equilibrium at 0 K, Aziz HFD-B model)\n0.01 (HCP, relaxed elemental model)",
+      "reference": "https://doi.org/10.1103/PhysRevB.3.3434, https://doi.org/10.1103/PhysRevB.77.024310, https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Surface binding energy (eV)": {
+      "data": "0.022(Solid neon surface, electron-sputtering model), 0.02(Solid neon, sublimation-energy proxy in electron erosion model)",
+      "reference": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/7753547/ris_r_951.pdf#page=22, https://doi.org/10.1103/PhysRevB.34.93"
+    }
+  }
+}

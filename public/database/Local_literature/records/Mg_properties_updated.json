@@ -1,0 +1,124 @@
+{
+  "Mg": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.87(Modeled FCC Mg, unstrained)/0.83(Modeled FCC Mg, unstrained), 0.82(FCC Mg, monovacancy)/0.78(HCP Mg, monovacancy), 0.80(HCP Mg, compiled monovacancy value), 0.840(HCP Mg, monovacancy), 0.89(HCP Mg, monovacancy)/0.83(HCP Mg, monovacancy)/0.79(HCP Mg, monovacancy), 0.755(HCP Mg, monovacancy)/0.883(HCP Mg, monovacancy)/0.580(FCC Mg, monovacancy)/0.893(FCC Mg, monovacancy), 0.93(HCP Mg, low-hydrogen sample), 0.79(HCP Mg, monovacancy, 0 GPa)/0.49(BCC Mg, monovacancy, 0 GPa)\n0.80 (HCP elemental reference, compiled value)\n0.83 / 0.82 (FCC vacancy, previous DFT, as cited in Table 1)\n0.87 / 0.87 / 0.88 / 0.89 / 0.87 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, DFT-PBE)\n0.70 (hcp)\n0.78 (hcp)\n0.79 (hcp)\n0.81(hcp)\n0.57 (bcc)\n0.53 (bcc)\n0.57(bcc)\n0.89 (fcc)\n0.83 (fcc)\n0.89(fcc)\n0.83 (hcp)\n0.73 (hcp)\n0.80 (hcp)\n0.8(hcp)",
+      "reference": "https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-102865-0.00001-7, https://doi.org/10.1103/qmfp-j51l, https://doi.org/10.1103/PhysRevB.85.245102, https://doi.org/10.1016/j.dib.2020.105381, https://doi.org/10.2320/matertrans.MRA2008082, https://doi.org/10.1038/s41524-025-01903-z, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, https://doi.org/10.1016/j.jnucmat.2020.152253, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "0.70/0.78/0.79/0.81(hcp),0.80(hcp),0.57/0.53/0.57(bcc),0.89/0.83/0.89(fcc),0.83/0.73/0.80/0.8(hcp),0.87/0.83/0.82(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "0.70 (hcp)\n0.78 (hcp)\n0.79 (hcp)\n0.81(hcp)\n0.57 (bcc)\n0.53 (bcc)\n0.57(bcc)\n0.89 (fcc)\n0.83 (fcc)\n0.89(fcc)\n0.83 (hcp)\n0.73 (hcp)\n0.80 (hcp)\n0.8(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 13
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "2.120(HCP Mg, crowdion)/2.130(HCP Mg, basal octahedral)/2.180(HCP Mg, basal split)/2.230(HCP Mg, split)/2.270(HCP Mg, octahedral), 2.89(HCP Mg, basal octahedral, 0 GPa)/3.34(HCP Mg, basal tetrahedral, 0 GPa)/2.48(BCC Mg, octahedral, 0 GPa)/2.00(BCC Mg, tetrahedral, 0 GPa)",
+      "reference": "https://doi.org/10.1103/qmfp-j51l, https://doi.org/10.1038/s41524-025-01903-z"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "0.127(HCP Mg, neighbor shell 1)/0.095(HCP Mg, neighbor shell 2)/0.064(HCP Mg, neighbor shell 3)/0.033(HCP Mg, neighbor shell 4)/0.033(HCP Mg, neighbor shell 5)/0.033(HCP Mg, neighbor shell 6)\n1.37(1nn) (hcp)\n1.36(2nn) (hcp)\n1.52 (hcp)\n1.50 (hcp)\n1.53 (hcp)\n1.52(hcp-Ef)",
+      "reference": "https://doi.org/10.1016/j.jcp.2022.111035, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "1.37(1nn)/1.36(2nn)//1.52/1.50//1.53/1.52(hcp-Ef)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "1.37(1nn) (hcp)\n1.36(2nn) (hcp)\n1.52 (hcp)\n1.50 (hcp)\n1.53 (hcp)\n1.52(hcp-Ef)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 6,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.33(Modeled FCC Mg, unstrained)/0.36(Modeled FCC Mg, unstrained), 0.41(FCC Mg, nearest-neighbor hop)/0.40(HCP Mg, basal jump)/0.42(HCP Mg, out-of-plane jump), 0.50(HCP Mg, compiled monovacancy value), 0.383(HCP Mg, basal vacancy jump)/0.402(HCP Mg, pyramidal vacancy jump)/0.407(HCP Mg, basal vacancy jump)/0.423(HCP Mg, pyramidal vacancy jump)/0.398(FCC Mg, nearest-neighbor vacancy jump)/0.363(FCC Mg, nearest-neighbor vacancy jump)\n0.50 (HCP elemental reference, compiled value)\n0.36 / 0.41 (FCC vacancy, previous DFT, as cited in Table 1)\n0.30 / 0.26 / 0.22 / 0.19 / 0.14 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P1, DFT-PBE/NEB)\n0.35 / 0.37 / 0.38 / 0.38 / 0.38 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P2, DFT-PBE/NEB)\n0.71(bcc) [-E_f]\n1.33(fcc) [-E_f]\n1.28(hcp-ab) [-E_f]\n1.30(hcp-c)[-E_f]\n0.06(bcc)\n0.36(fcc)\n0.40(hcp-ab)\n0.42(hcp-c)\n0.5(expt)",
+      "reference": "https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-102865-0.00001-7, https://doi.org/10.1016/j.dib.2020.105381, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+      "prof_li": {
+        "data": "0.71(bcc)/1.33(fcc)/1.28(hcp-ab)/1.30(hcp-c)[-E_f],0.06(bcc)/0.36(fcc)/0.40(hcp-ab)/0.42(hcp-c)/0.5(expt),0.50(hcp),0.33/0.36/0.41(fcc)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "0.71(bcc) [-E_f]\n1.33(fcc) [-E_f]\n1.28(hcp-ab) [-E_f]\n1.30(hcp-c)[-E_f]\n0.06(bcc)\n0.36(fcc)\n0.40(hcp-ab)\n0.42(hcp-c)\n0.5(expt)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 8
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "0.029(HCP Mg, Stage I self-interstitial migration)\n0.029 (Stage I self-interstitial recovery estimate)",
+      "reference": "https://doi.org/10.1016/B978-0-08-102865-0.00001-7, https://doi.org/10.1016/B978-0-08-056033-5.00001-X",
+      "prof_li": {
+        "data": "0.029",
+        "reference": "https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "7.6e-5(bcc)/6.05e-4(fcc)/1.793e-3(hcp-ab)/1.745e-4(hcp-c)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "7.6e-5(bcc)/6.05e-4(fcc)/1.793e-3(hcp-ab)/1.745e-4(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "7.6e-5(bcc)/6.05e-4(fcc)/1.793e-3(hcp-ab)/1.745e-4(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 4,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "4.30630e28(Elemental Mg reference, mass density 1.738 g/cm³), 4.342e+28(FCC Mg, relaxed equilibrium structure)/4.376e+28(HCP Mg, relaxed equilibrium structure), 4.393e+28(HCP Mg, relaxed lattice, 0 K)\n4.311e+28 (Solid density used in the material table)\n4.3063e+28 (Material card at nominal mass density 1.738 g/cm³)\n4.303E22(hcp)\n3.20 (hcp) (hcp-a0-A)\n5.17 (hcp) (hcp-a0-A)\n3.20 (hcp) (hcp-a0-A)\n5.15 (hcp) (hcp-a0-A)\n3.14 (hcp) (hcp-a0-A)\n5.06 (hcp) (hcp-a0-A)\n3.21 (hcp) (hcp-a0-A)\n5.21(hcp-a0-A)",
+      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.calphad.2004.05.002, https://doi.org/10.1006/adnd.2001.0861, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "4.303E22(hcp),3.20/5.17//3.20/5.15//3.14/5.06//3.21/5.21(hcp-a0-A)",
+        "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "4.303E22(hcp)\n3.20 (hcp) (hcp-a0-A)\n5.17 (hcp) (hcp-a0-A)\n3.20 (hcp) (hcp-a0-A)\n5.15 (hcp) (hcp-a0-A)\n3.14 (hcp) (hcp-a0-A)\n5.06 (hcp) (hcp-a0-A)\n3.21 (hcp) (hcp-a0-A)\n5.21(hcp-a0-A)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 9,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "10.0(HCP Mg, representative tabulated displacement energy), 10 ± 2(Mg, adopted minimum threshold)/20 ± 4(Mg, adopted orientation-averaged threshold)\n10.0 (HCP; orientation-averaged electron-displacement threshold)\n45[20]",
+      "reference": "https://doi.org/10.1016/B978-0-08-102865-0.00001-7, https://doi.org/10.1016/j.nucet.2017.08.007, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.nucet.2017.08.007, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, http://materials.springer.com/lb/docs/sm_lbs_978-3-540-48128-7_13",
+      "prof_li": {
+        "data": "20+-4,10.0,45[20]",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,http://materials.springer.com/lb/docs/sm_lbs_978-3-540-48128-7_13",
+        "added_data": "45[20]",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 2
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "1.49(FCC Mg, cohesion)/1.50(HCP Mg, cohesion), 1.51(HCP Mg, cohesive-energy input)\n1.4528(bcc)\n1.467(fcc)\n1.4796(hcp)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/PhysRevB.85.245102, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "1.4528(bcc)/1.467(fcc)/1.4796(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "1.4528(bcc)\n1.467(fcc)\n1.4796(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "1.5(Mg elemental surface-binding input in a sputtering model)",
+      "reference": "https://doi.org/10.3847/PSJ/acd056"
+    }
+  }
+}

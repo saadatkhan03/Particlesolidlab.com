@@ -1,0 +1,108 @@
+{
+  "Mn": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "1.085 (Elemental FCC / A1 Mn model, vacancy)\n0.810 (Elemental BCC / A2 Mn model, vacancy)\n1.084 (Elemental HCP / A3 Mn model, vacancy)\n2.38 (FCC, relaxed elemental model)\n2.36 (FCC, relaxed elemental model; magnetic solution)\n2.51 (HCP, relaxed elemental model)\n-1.23 (bcc)\n-0.32 (bcc)\n-0.73(bcc)\n2.63 (fcc)\n2.44 (fcc)\n2.64(fcc)\n1,63 (hcp)\n1.61 (hcp)\n1.72 (hcp)",
+      "reference": "https://www.ctcms.nist.gov/potentials/entry/2009--Kim-Y-M-Shin-Y-H-Lee-B-J--Mn/2009--Kim-Y-M--Mn--LAMMPS--ipr1.html, https://doi.org/10.1088/1367-2630/16/1/015018, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "-1.23/-0.32/-0.73(bcc),2.63/2.44/2.64(fcc),1,63/1.61/1.72/(hcp)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "-1.23 (bcc)\n-0.32 (bcc)\n-0.73(bcc)\n2.63 (fcc)\n2.44 (fcc)\n2.64(fcc)\n1,63 (hcp)\n1.61 (hcp)\n1.72 (hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 6
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "1.445 (Elemental FCC / A1 Mn model, relaxed interstitial)\n1.446 (Elemental FCC / A1 Mn model, 100 dumbbell)\n1.848 (Elemental FCC / A1 Mn model, tetrahedral interstitial)\n1.909 (Elemental FCC / A1 Mn model, 111 dumbbell)\n1.596 (Elemental BCC / A2 Mn model, 110 dumbbell)\n1.612 (Elemental HCP / A3 Mn model, relaxed interstitial)\n1.624 (Elemental HCP / A3 Mn model, 0001 dumbbell)",
+      "reference": "https://www.ctcms.nist.gov/potentials/entry/2009--Kim-Y-M-Shin-Y-H-Lee-B-J--Mn/2009--Kim-Y-M--Mn--LAMMPS--ipr1.html"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "-0.009 (Elemental FCC / A1 Mn model, 2nn divacancy)\n-0.027 (Elemental FCC / A1 Mn model, 1nn divacancy)\n-0.103 (Elemental BCC / A2 Mn model, 2nn divacancy)\n-0.167 (Elemental BCC / A2 Mn model, 1nn divacancy)",
+      "reference": "https://www.ctcms.nist.gov/potentials/entry/2009--Kim-Y-M-Shin-Y-H-Lee-B-J--Mn/2009--Kim-Y-M--Mn--LAMMPS--ipr1.html"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.65 (FCC, relaxed elemental model)\n0.69 (FCC, relaxed elemental model; magnetic solution)\n0.43 (HCP basal-plane hop, relaxed elemental model)\n0.11 (HCP out-of-plane hop, relaxed elemental model)\n1.30 (BCC elemental reference, compiled value)\n3.24(fcc) [-E_f]\n3.08(hcp-ab) [-E_f]\n3.03(hcp-c)[-E_f]\n0.46(fcc)\n0.58(hcp-ab)\n0.21(hcp-c)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+      "prof_li": {
+        "data": "3.24(fcc)/3.08(hcp-ab)/3.03(hcp-c)[-E_f],0.46(fcc)/0.58(hcp-ab)/0.21(hcp-c),1.30(bcc)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+        "added_data": "3.24(fcc) [-E_f]\n3.08(hcp-ab) [-E_f]\n3.03(hcp-c)[-E_f]\n0.46(fcc)\n0.58(hcp-ab)\n0.21(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 7
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "1.582e-3(fcc)/7.76e-4(hcp-ab)/1.612e-3(hcp-c)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "1.582e-3(fcc)/7.76e-4(hcp-ab)/1.612e-3(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "1.582e-3(fcc)/7.76e-4(hcp-ab)/1.612e-3(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 3
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "8.19164e+28 (Cubic α-Mn, conventional 58-atom cell)\n8.19274e+28 (Cubic α-Mn, conventional 58-atom cell)\n7.9545e+28 (β-Mn, retained after annealing, diffraction at 25 ± 1 °C)\n≈8.28e+28 (α-Mn, about 100 K)\n≈8.08e+28 (quenched β-Mn, about 100 K)\n8.02159e+28 (Elemental BCC Mn reference crystal in the MEAM parameterization)\n7.98452e+28 (Elemental FCC / A1 Mn model)\n8.02159e+28 (Elemental BCC / A2 Mn model)\n8.156e+28 (Solid density used in the material table)\n8.02944e+28 (Material card at nominal mass density 7.325 g/cm³)\n9.32e+28 (FCC, relaxed elemental model)\n9.328e+28 (FCC, relaxed elemental model; magnetic solution)\n9.407e+28 (HCP, relaxed elemental model)\n8.149E22(complex)",
+      "reference": "https://doi.org/10.6028/NBS.MONO.25-7, https://doi.org/10.6028/NBS.MONO.25-18, https://www.jetp.ras.ru/cgi-bin/dn/e_027_06_0910.pdf, https://www.jetp.ras.ru/cgi-bin/dn/e_027_06_0910.pdf, https://doi.org/10.2320/matertrans.MT-MB2022001, https://www.ctcms.nist.gov/potentials/entry/2009--Kim-Y-M-Shin-Y-H-Lee-B-J--Mn/2009--Kim-Y-M--Mn--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2009--Kim-Y-M-Shin-Y-H-Lee-B-J--Mn/2009--Kim-Y-M--Mn--LAMMPS--ipr1.html, https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, Reference",
+      "prof_li": {
+        "data": "8.149E22(complex)",
+        "reference": "Reference",
+        "added_data": "8.149E22(complex)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "40 (Elemental Mn, tabulated BCC model, conventional displacement-damage input)\n33 ± 7 (Averaged displacement threshold, estimated by the authors)\n40",
+      "reference": "https://www.oecd-nea.org/upload/docs/application/pdf/2020-01/nsc-doc2015-9.pdf, https://doi.org/10.1016/j.nucet.2017.08.007, http://dx.doi.org/10.1016/j.nucet.2017.08.007, 16 metals-The Displacement of Atoms",
+      "prof_li": {
+        "data": "33+-7,40",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007,16 metals-The Displacement of Atoms",
+        "added_data": "40",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 2
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "2.9144 ± 0.0207 (α-Mn reference solid to monatomic gas, extrapolated to 0 K)\n2.90 (Elemental BCC Mn reference crystal in the MEAM parameterization)\n2.92 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n3.76 (FCC, relaxed elemental model)\n3.76 (FCC, relaxed elemental model; magnetic solution)\n3.82 (HCP, relaxed elemental model)\n8.8117(bcc)\n8.8885(fcc)\n8.9197(hcp)",
+      "reference": "https://doi.org/10.1063/1.555794, https://doi.org/10.2320/matertrans.MT-MB2022001, https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "8.8117(bcc)/8.8885(fcc)/8.9197(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "8.8117(bcc)\n8.8885(fcc)\n8.9197(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "2.92 (Elemental manganese sputter target, H/D/T/He/Ar/Kr/Xe bombardment)",
+      "reference": "https://pure.mpg.de/rest/items/item_2140248/component/file_2140247/content"
+    }
+  }
+}

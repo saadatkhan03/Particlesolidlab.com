@@ -1,0 +1,68 @@
+{
+  "He": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.001327+-0.000069(hcp ⁴He, 0 K, 0.0293 atoms Å⁻³, 180 lattice sites), 0.000991+-0.000095(hcp ⁴He, 0.5 K, 0.02862 atoms Å⁻³, 180 lattice sites), 0.001120+-0.000043(hcp ⁴He, 0.2 K, 0.0287 atoms Å⁻³, at melting density), 0.001474+-0.000060(fcc ⁴He, 0.5 K, 0.0294 atoms Å⁻³, 108 lattice sites)/0.001499+-0.000052(fcc ⁴He, 0.75 K, 0.0294 atoms Å⁻³, 108 lattice sites)/0.001560+-0.000060(fcc ⁴He, 1.0 K, 0.0294 atoms Å⁻³, 108 lattice sites)/0.001689+-0.000060(fcc ⁴He, 1.25 K, 0.0294 atoms Å⁻³, 108 lattice sites)/0.001758+-0.000060(fcc ⁴He, 1.5 K, 0.0294 atoms Å⁻³, 108 lattice sites)/0.001767+-0.000060(fcc ⁴He, 1.75 K, 0.0294 atoms Å⁻³, 108 lattice sites)/0.001767+-0.000060(fcc ⁴He, 2.0 K, 0.0294 atoms Å⁻³, 108 lattice sites)/0.000732(bcc ⁴He, T ≤ 0.75 K, 0.0294 atoms Å⁻³, 128 lattice sites)/0.001077(bcc ⁴He, upper temperature range in Fig. 3(b), 0.0294 atoms Å⁻³, 128 lattice sites), 0.001422+-0.000121(hcp ⁴He, 0 K, 0.0276 atoms Å⁻³, lowest modeled density)/0.000905+-0.000103(hcp ⁴He, 0 K, ≈57 bar, matched pressures)\n0.00 (FCC, relaxed elemental model)\n0.00 (HCP, relaxed elemental model)",
+      "reference": "https://doi.org/10.1088/1742-6596/150/3/032090, https://doi.org/10.1016/j.cpc.2008.01.049, https://doi.org/10.1103/PhysRevLett.97.080401, https://doi.org/10.3390/cryst8090344, https://doi.org/10.1103/PhysRevB.82.180506, https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "0.001965+-0.000060(hcp ⁴He, 0.2 K, 0.0287 atoms Å⁻³, at melting density), 0.004136+-0.000431(hcp ⁴He at melting density)",
+      "reference": "https://doi.org/10.1103/PhysRevLett.97.080401, https://doi.org/10.1103/PhysRevLett.93.155303"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "0.000065(hcp ⁴He, 0.02862 atoms Å⁻³, model fitted to 1 K correlations)",
+      "reference": "https://doi.org/10.1016/j.cpc.2008.01.049"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.02 (FCC, relaxed elemental model)\n0.02 (HCP basal-plane hop, relaxed elemental model)\n0.01 (HCP out-of-plane hop, relaxed elemental model)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "2.8677e+28(Solid ⁴He, 0 K, 25.198 bar)/3.0111e+28(Solid ⁴He, 0 K, 40.603 bar)/3.3456e+28(Solid ⁴He, 0 K, 94.18 bar)/3.7638e+28(Solid ⁴He, 0 K, 207.39 bar)/5.0185e+28(Solid ⁴He, 0 K, 1087.0 bar)/7.5277e+28(Solid ⁴He, 0 K, 7.885 kbar), 2.860e+28(hcp ⁴He, 1 K, 24.9 bar, Aziz I)/2.940e+28(hcp ⁴He, 1 K, 33.4 bar, Aziz I)/3.010e+28(hcp ⁴He, 1 K, 41.7 bar, Aziz I)/3.120e+28(hcp ⁴He, 1 K, 57.0 bar, Aziz I)/3.290e+28(hcp ⁴He, 1 K, 85.6 bar, Aziz I)/3.530e+28(hcp ⁴He, 1 K, 140.7 bar, Aziz I), 1.524e+29(hcp ⁴He, room temperature, 156 kbar)/1.757e+29(hcp ⁴He, room temperature, 232 kbar)\n2.502e+25 (Gas, 20 °C and 1 atm)\n1.881e+28 (Cryogenic liquid at normal boiling point)\n6.046e+28 (FCC, relaxed elemental model)\n6.046e+28 (HCP, relaxed elemental model)\n1.894E22",
+      "reference": "https://doi.org/10.1103/PhysRevB.33.3269, https://doi.org/10.3390/e25081114, https://ntrs.nasa.gov/citations/19880021089, https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.1088/1367-2630/16/1/015018, Reference",
+      "prof_li": {
+        "data": "1.894E22",
+        "reference": "Reference",
+        "added_data": "1.894E22",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "0.01 (FCC, relaxed elemental model)\n0.01 (HCP, relaxed elemental model)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

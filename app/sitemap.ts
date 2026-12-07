@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
+import coveredElements from "../public/database/covered-elements.json";
 
 export const dynamic = "force-static";
 
 const siteUrl = "https://www.particlesolidlab.com";
 const lastModified = new Date("2026-07-31");
-const databaseLastModified = new Date("2026-12-05");
+const databaseLastModified = new Date("2026-12-07");
 
 const routes = [
   { path: "", priority: 1, changeFrequency: "monthly" },
@@ -33,6 +34,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/database/Fe_review.html`, lastModified: databaseLastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${siteUrl}/database/Mo/Mo_review.html`, lastModified: databaseLastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${siteUrl}/database/W/W_review.html`, lastModified: databaseLastModified, changeFrequency: "monthly", priority: 0.6 },
+    ...coveredElements.map((symbol) => ({
+      url: `${siteUrl}/database/elements/${symbol}.html`,
+      lastModified: databaseLastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
   ];
   return [...sitePages, ...databasePages];
 }

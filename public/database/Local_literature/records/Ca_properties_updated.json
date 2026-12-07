@@ -1,0 +1,124 @@
+{
+  "Ca": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "1.12 (FCC calcium, monovacancy)\n0.50 (FCC calcium, monovacancy)\n0.95 (FCC calcium, monovacancy)\n1.13 (FCC, relaxed elemental model)\n1.06 (HCP, relaxed elemental model)\n1.16 (FCC vacancy, PBE calculation at zero strain)\n1.16 / 1.13 (FCC vacancy, previous DFT, as cited in Table 1)\n1.16 / 1.16 / 1.16 / 1.15 / 1.14 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, DFT-PBE)\n1.156 (FCC monovacancy, GGA-PBE)\n1.12 (fcc)\n1.16 (fcc)\n1.13(fcc)\n0.92 (bcc)\n0.84 (bcc)\n0.87(bcc)\n1.18 (fcc)\n1.16 (fcc)\n1.21(fcc)\n1.14 (hcp)\n1.05 (hcp)\n1.11(hcp)\n1.065 (fcc)\n1.072 (fcc)\n1.10 (fcc)\n0.552-0.926 (fcc)\n1.13(fcc)",
+      "reference": "https://sites.google.com/site/eampotentials/ca, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1103/PhysRevMaterials.5.013601, https://doi.org/10.1016/j.jnucmat.2020.152253, https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
+      "prof_li": {
+        "data": "1.12/1.16/1.13(fcc),1.156(fcc),0.92/0.84/0.87(bcc),1.18/1.16/1.21(fcc),1.14/1.05/1.11(hcp),1.16/1.16/1.13(fcc),1.065/1.072/1.10/0.552-0.926/1.13(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://doi.org/10.1016/j.pnsc.2019.02.007,https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
+        "added_data": "1.12 (fcc)\n1.16 (fcc)\n1.13(fcc)\n0.92 (bcc)\n0.84 (bcc)\n0.87(bcc)\n1.18 (fcc)\n1.16 (fcc)\n1.21(fcc)\n1.14 (hcp)\n1.05 (hcp)\n1.11(hcp)\n1.065 (fcc)\n1.072 (fcc)\n1.10 (fcc)\n0.552-0.926 (fcc)\n1.13(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 8,
+        "screenshots_linked": 13
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "2.06 (FCC calcium, octahedral site)\n1.88 (FCC calcium, tetrahedral site)\n1.95 (FCC calcium, ⟨111⟩ dumbbell)\n1.93 (FCC calcium, ⟨110⟩ dumbbell)\n1.88 (FCC calcium, ⟨100⟩ dumbbell)\n1.902 (FCC ⟨100⟩d self-interstitial, GGA-PBE)\n2.171 (FCC Octa self-interstitial, GGA-PBE)\n1.995 (FCC ⟨110⟩c self-interstitial, GGA-PBE)\n1.995 (FCC ⟨110⟩d self-interstitial, GGA-PBE)\n2.097 (FCC ⟨111⟩d self-interstitial, GGA-PBE)\n2.156 (FCC Tetra self-interstitial, GGA-PBE)",
+      "reference": "https://sites.google.com/site/eampotentials/ca, https://doi.org/10.1103/PhysRevMaterials.5.013601",
+      "prof_li": {
+        "data": "1.902(fcc)",
+        "reference": "https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "2.06(1nn)/2.23(2nn)//2.15/2.37//2.10/2.28(fcc-Ef),6.406/5.645(fcc)",
+      "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
+      "prof_li": {
+        "data": "2.06(1nn)/2.23(2nn)//2.15/2.37//2.10/2.28(fcc-Ef),6.406/5.645(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
+        "added_data": "2.06(1nn)/2.23(2nn)//2.15/2.37//2.10/2.28(fcc-Ef),6.406/5.645(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 8,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.46 (FCC calcium, monovacancy)\n0.60 (FCC calcium, monovacancy)\n0.47 (FCC, relaxed elemental model)\n0.38 (HCP basal-plane hop, relaxed elemental model)\n0.42 (HCP out-of-plane hop, relaxed elemental model)\n0.39 (FCC vacancy, PBE calculation at zero strain)\n0.44 / 0.47 (FCC vacancy, previous DFT, as cited in Table 1)\n0.37 / 0.33 / 0.30 / 0.26 / 0.23 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P1, DFT-PBE/NEB)\n0.42 / 0.42 / 0.43 / 0.45 / 0.41 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P2, DFT-PBE/NEB)\n1.19(bcc) [-E_f]\n1.75(fcc) [-E_f]\n1.63(hcp-ab) [-E_f]\n1.65(hcp-c)[-E_f]\n0.22(bcc)\n0.44(fcc)\n0.41(hcp-ab)\n0.44(hcp-c)",
+      "reference": "https://sites.google.com/site/eampotentials/ca, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.pnsc.2019.02.007, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "1.19(bcc)/1.75(fcc)/1.63(hcp-ab)/1.65(hcp-c)[-E_f],0.22(bcc)/0.44(fcc)/0.41(hcp-ab)/0.44(hcp-c),0.39/0.44/0.47(fcc)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "1.19(bcc) [-E_f]\n1.75(fcc) [-E_f]\n1.63(hcp-ab) [-E_f]\n1.65(hcp-c)[-E_f]\n0.22(bcc)\n0.44(fcc)\n0.41(hcp-ab)\n0.44(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 4,
+        "screenshots_linked": 7
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "2.40e-4(bcc)/4.66e-4(fcc)/5.97e-4(hcp-ab)/6.65e-4(hcp-c)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "2.40e-4(bcc)/4.66e-4(fcc)/5.97e-4(hcp-ab)/6.65e-4(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "2.40e-4(bcc)/4.66e-4(fcc)/5.97e-4(hcp-ab)/6.65e-4(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 4,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "2.284e+28 (Solid calcium, EAM MD; Table 2 low-temperature density comparison)\n2.524e+28 (Solid calcium, tight-binding MD; Table 2 low-temperature density comparison)\n2.269e+28 (Solid calcium, MEAM MD, earlier calculation; Table 2 low-temperature density comparison)\n2.299e+28 (Solid calcium, experimental reference; Table 2 low-temperature density comparison)\n2.3023e+28 (FCC calcium, crystallography reference)\n2.3685e+28 (FCC calcium, static GGA-PBE lattice)\n2.2919e+28 (FCC calcium at 300 K)\n2.329e+28 (Solid density used in the material table)\n2.314e+28 (Material card at nominal mass density 1.54 g/cm³)\n2.371e+28 (FCC, relaxed elemental model)\n2.359e+28 (HCP, relaxed elemental model)\n2.314E22(fcc)\n5.54 (fcc) (fcc-a0-A)\n5.53 (fcc) (fcc-a0-A)\n5.33 (fcc) (fcc-a0-A)\n5.58(fcc-a0-A)",
+      "reference": "https://doi.org/10.17798/bitlisfen.908353, https://doi.org/10.1103/PhysRevMaterials.5.013601, https://doi.org/10.1103/PhysRevMaterials.5.013601, https://sites.google.com/site/eampotentials/ca, https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "2.314E22(fcc),5.54/5.53/5.33/5.58(fcc-a0-A)",
+        "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "2.314E22(fcc)\n5.54 (fcc) (fcc-a0-A)\n5.53 (fcc) (fcc-a0-A)\n5.33 (fcc) (fcc-a0-A)\n5.58(fcc-a0-A)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "23 ± 5 (Averaged displacement threshold, estimated by the authors)",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007",
+      "prof_li": {
+        "data": "23+-5",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "1.84 (FCC calcium, EAM MD)\n1.73 (FCC calcium, tight-binding MD)\n1.84 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n1.91 (FCC, relaxed elemental model)\n1.91 (HCP, relaxed elemental model)\n1.87 (FCC, experimental reference with zero-point correction)\n1.87 (FCC, SCAN static lattice)\n1.98 (FCC, SCAN-L static lattice)\n1.8997(bcc)\n1.9165(fcc)\n1.9135(hcp)",
+      "reference": "https://doi.org/10.17798/bitlisfen.908353, https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "1.8997(bcc)/1.9165(fcc)/1.9135(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "1.8997(bcc)\n1.9165(fcc)\n1.9135(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "1.83 (Elemental Ca target, Ca self-ion sputtering at normal incidence)",
+      "reference": "https://pure.mpg.de/rest/items/item_2140248/component/file_2140247/content"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "Cl": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.0773 (Solid molecular Cl₂, vacancy at one Cl₂ lattice site)",
+      "reference": "https://doi.org/10.1515/zna-1986-1-272"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.0355 ± 0.0031 (Solid molecular Cl₂, vacancy at one Cl₂ lattice site)",
+      "reference": "https://doi.org/10.1515/zna-1986-1-272"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "5.46e25(Gaseous Cl₂ reference, assigned mass density 0.003214 g/cm³), 2.674e+28(Liquid Cl₂ reference, table convention is the normal boiling point at 1 atm), 2.96e+28(Liquid Cl₂, 172.17 K triple-point liquid), 3.465e+28(Orthorhombic molecular Cl₂, historical low-pressure crystal reference)/3.543e+28(Orthorhombic molecular Cl₂ inclusions, 95 K and estimated internal pressure of 0.6 GPa), 4.093e+28(Orthorhombic molecular Cl₂ (Cmce), crystallisation at 1.15(30) GPa)/1.117e+29(Incommensurate chlorine (i-oF4 parent cell), observed by X-ray diffraction at 223 GPa)/1.188e+29(Atomic orthorhombic chlorine (Immm), 266(10) GPa)\n5.087e+25 (Diatomic gas, 20 °C and 1 atm)\n5.46e+25 (Material card at nominal mass density 0.003214 g/cm³)\n3.220E22",
+      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.1002/aic.17326, https://doi.org/10.1088/0953-8984/19/24/246210, https://doi.org/10.1038/s41467-019-09108-x, Reference",
+      "prof_li": {
+        "data": "3.220E22",
+        "reference": "Reference",
+        "added_data": "3.220E22",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "1.3963(Crystalline elemental Cl₂, 0 K atomization to monatomic Cl gas, energy per Cl atom)",
+      "reference": "https://ansamcalchemicals.com/wp-content/uploads/2023/07/Pamphlet%2072%20-%20Properties%20of%20Chlorine%20in%20SI%20Units.pdf"
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

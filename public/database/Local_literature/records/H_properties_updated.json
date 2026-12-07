@@ -1,0 +1,68 @@
+{
+  "H": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.01284+-0.00009(fcc; para-H2; one molecular vacancy; 0.02600 molecules Å⁻³; N=107)/0.01293+-0.00017(hcp; para-H2; one molecular vacancy; 0.02600 molecules Å⁻³; N=179)/0.01327+-0.00017(fcc; para-H2; one molecular vacancy; 0.02600 molecules Å⁻³; N=255)/0.01293+-0.00026(fcc; para-H2; one molecular vacancy; 0.02600 molecules Å⁻³; N=499)",
+      "reference": "https://doi.org/10.1103/PhysRevB.69.024203"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "5.2020e+28(fcc; para-H2; 0 K; calculated equilibrium; converted)/5.2060e+28(hcp; para-H2; 0 K; calculated equilibrium; converted), 5.237e28+-4.6e25(hcp; para-H2; 4.2 K; 0 kbar; converted)/5.304e28+-7.0e25(hcp; para-H2; 4.2 K; 0.0276(6) kbar; converted)/5.306e28+-7.0e25(hcp; para-H2; 4.2 K; 0.0235(6) kbar; converted)/5.353e28+-7.1e25(hcp; para-H2; 4.2 K; 0.0488(6) kbar; converted)/5.492e28+-5.0e25(hcp; para-H2; 4.2 K; 0.1024(6) kbar; converted)/5.533e28+-2.5e25(hcp; para-H2; 4.2 K; 0.1294(6) kbar; converted)/5.771e28+-5.5e25(hcp; para-H2; 8.3 K; 0.253(1) kbar; converted)/5.774e28+-5.5e25(hcp; para-H2; 8.5 K; 0.252(1) kbar; converted)/5.971e28+-5.9e25(hcp; para-H2; 8.6 K; 0.381(2) kbar; converted)/6.108e28+-3.1e25(hcp; para-H2; 10.0 K; 0.488(2) kbar; converted)/6.998e28+-12.2e25(hcp; para-H2; 17.3 K; 1.40(4) kbar; converted)/7.903e28+-15.6e25(hcp; para-H2; 16.6 K; 3.00(4) kbar; converted)/8.628e28+-18.5e25(hcp; para-H2; 16.6 K; 4.80(4) kbar; converted)/9.337e28+-21.7e25(hcp; para-H2; 16.0 K; 7.0(1) kbar; converted)/9.889e28+-48.7e25(hcp; para-H2; 16.5 K; 9.4(2) kbar; converted)/10.501e28+-64.1e25(hcp; para-H2; 16.8 K; 11.9(2) kbar; converted)/10.725e28+-66.9e25(hcp; para-H2; 16.2 K; 13.8(3) kbar; converted)/11.019e28+-70.6e25(hcp; para-H2; 16.5 K; 15.1(4) kbar; converted)/11.373e28+-64.4e25(hcp; para-H2; 16.4 K; 16.9(4) kbar; converted)/12.253e28+-74.8e25(hcp; para-H2; 25.5 K; 24.0(4) kbar; converted), 7.227e28+-4.3e25(hcp; para-H2; helium-temperature experiment; 1.77 kbar; run 1; converted)/6.066e28+-4.3e25(hcp; para-H2; helium-temperature experiment; 0.453 kbar; run 1; converted)/5.273e28+-3.9e25(hcp; para-H2; helium-temperature experiment; 0.013 kbar; run 1; converted)/7.362e28+-4.5e25(hcp; para-H2; helium-temperature experiment; 1.98 kbar; run 2; converted)/5.236e28+-4.8e25(hcp; para-H2; helium-temperature experiment; 0 kbar; run 2; converted), 5.0940e+28(fcc; para-H2; 4.2 K; calculated equilibrium; converted)/5.0920e+28(hcp; para-H2; 4.2 K; calculated equilibrium; converted)\n5.004e+25 (Diatomic gas, 20 °C and 1 atm)\n4.23e+28 (Cryogenic liquid at normal boiling point)\n4.271E22",
+      "reference": "https://doi.org/10.1103/PhysRevB.69.024203, https://www.jetp.ras.ru/cgi-bin/dn/e_057_01_0228.pdf, https://www.jetp.ras.ru/cgi-bin/dn/e_077_03_0509.pdf, https://doi.org/10.1063/1.5131329, https://doi.org/10.1006/adnd.2001.0861, Reference",
+      "prof_li": {
+        "data": "4.271E22",
+        "reference": "Reference",
+        "added_data": "4.271E22",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "2.243 (Solid para-H₂, 0 K, estimate per H atom for isolated H gas reference)",
+      "reference": "https://doi.org/10.1103/PhysRevB.69.024203"
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

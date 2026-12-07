@@ -1,0 +1,140 @@
+{
+  "Al": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.62(FCC Al, unstrained)/0.63 / 0.61(FCC Al, unstrained)/0.60–0.80(FCC Al, unstrained), 0.61(FCC Al, monovacancy)/0.62(HCP Al, monovacancy), 0.67(FCC Al, representative monovacancy formation), 0.67 ± 0.03(FCC Al, monovacancy)/0.638(FCC Al, monovacancy), 0.65 ± 0.01(FCC Al, high-purity foil, quenched from 530–800 K), 0.67(FCC Al, monovacancy)/0.66 ± 0.02(FCC Al, monovacancy), 0.582(FCC Al, monovacancy)/0.690(FCC Al, monovacancy)/0.813(FCC Al, monovacancy)/0.509(HCP Al, monovacancy)/0.690(HCP Al, monovacancy)/0.710(HCP Al, monovacancy), 0.66(FCC Al, pure-Al monovacancy formation enthalpy)\n0.67 (FCC elemental reference, compiled value)\n0.580 (Elemental vacancy, compiled DFT values)\n0.64 / 0.71 / 0.77 / 0.75 / 0.75 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, DFT-PBE)\n0.51 (fcc)\n0.61 (fcc)\n0.64 (fcc)\n0.66(fcc)\n0.25 (bcc)\n0.23 (bcc)\n0.30(bcc)\n0.68 (fcc)\n0.63 (fcc)\n0.74 (fcc)\n0.7(fcc)\n0.63 (hcp)\n0.57 (hcp)\n0.69(hcp)\n0.60-0.80(fcc)\n0.485 (fcc)\n0.348 (fcc)\n0.66 (fcc)\n0.79 (fcc)\n0.778-1.017 (fcc)\n0.61(fcc)\n0.66(fcc)",
+      "reference": "https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-102865-0.00001-7, https://doi.org/10.1103/PhysRevMaterials.5.013601, https://doi.org/10.2320/matertrans.43.186, https://doi.org/10.1103/PhysRevB.85.134109, https://doi.org/10.1016/j.dib.2020.105381, https://doi.org/10.1016/j.dib.2018.09.092, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, https://doi.org/10.1146/annurev-matsci-071312-121626, https://doi.org/10.1016/j.jnucmat.2020.152253, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272, https://linkinghub.elsevier.com/retrieve/pii/S0364591618301172",
+      "prof_li": {
+        "data": "0.51/0.61/0.64/0.66(fcc),0.67(fcc),0.67+-0.03(fcc),0.638(fcc),0.25/0.23/0.30(bcc),0.68/0.63/0.74/0.7(fcc),0.63/0.57/0.69(hcp),0.62/0.63/0.61/0.60-0.80(fcc),0.485/0.348/0.66/0.79/0.778-1.017/0.61(fcc),0.66(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601,https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://doi.org/10.1016/j.pnsc.2019.02.007,https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272,https://linkinghub.elsevier.com/retrieve/pii/S0364591618301172",
+        "added_data": "0.51 (fcc)\n0.61 (fcc)\n0.64 (fcc)\n0.66(fcc)\n0.25 (bcc)\n0.23 (bcc)\n0.30(bcc)\n0.68 (fcc)\n0.63 (fcc)\n0.74 (fcc)\n0.7(fcc)\n0.63 (hcp)\n0.57 (hcp)\n0.69(hcp)\n0.60-0.80(fcc)\n0.485 (fcc)\n0.348 (fcc)\n0.66 (fcc)\n0.79 (fcc)\n0.778-1.017 (fcc)\n0.61(fcc)\n0.66(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 13,
+        "screenshots_linked": 15
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "3.0(FCC Al, self-interstitial formation)/2.587(FCC Al, 〈100〉 dumbbell)/2.812(FCC Al, octahedral)/2.902(FCC Al, 〈110〉 crowdion)/2.902(FCC Al, 〈110〉 dumbbell)/3.083(FCC Al, 〈111〉 dumbbell)/3.118(FCC Al, tetrahedral)",
+      "reference": "https://doi.org/10.1103/PhysRevMaterials.5.013601",
+      "prof_li": {
+        "data": "3.0(fcc),2.587(fcc)",
+        "reference": "https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601,https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 2
+      }
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "0.175 ± 0.025(FCC Al, divacancy binding enthalpy), −0.10(FCC Al, first-neighbor pair)/−0.03(FCC Al, first-neighbor pair), 0.28(FCC Al, pure-Al vacancy-pair binding parameter)\n1.05(1nn) (fcc)\n0.95(2nn) (fcc)\n1.20 (fcc)\n1.11 (fcc)\n1.28 (fcc)\n1.18(fcc-Ef)\n13.352 (fcc)\n7.263(fcc)\n0.28(fcc)",
+      "reference": "https://doi.org/10.2320/matertrans.43.186, https://doi.org/10.1103/PhysRevB.85.134109, https://doi.org/10.1016/j.dib.2018.09.092, https://doi.org/10.1016/j.jnucmat.2020.152253, https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272, https://linkinghub.elsevier.com/retrieve/pii/S0364591618301172",
+      "prof_li": {
+        "data": "1.05(1nn)/0.95(2nn)//1.20/1.11//1.28/1.18(fcc-Ef),13.352/7.263(fcc),0.28(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272,https://linkinghub.elsevier.com/retrieve/pii/S0364591618301172",
+        "added_data": "1.05(1nn) (fcc)\n0.95(2nn) (fcc)\n1.20 (fcc)\n1.11 (fcc)\n1.28 (fcc)\n1.18(fcc-Ef)\n13.352 (fcc)\n7.263(fcc)\n0.28(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 9,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.62(FCC Al, unstrained)/0.57 / 0.58(FCC Al, unstrained)/0.55–0.70(FCC Al, unstrained), 0.58(FCC Al, nearest-neighbor vacancy hop)/0.41(HCP Al, basal vacancy hop)/0.46(HCP Al, out-of-plane vacancy hop), 0.61(FCC Al, representative monovacancy migration), 0.61 ± 0.02(FCC Al, monovacancy jump), 0.60(FCC Al, vacancy hop)/0.62(FCC Al, vacancy migration), 0.565(FCC Al, nearest-neighbor jump)/0.633(FCC Al, nearest-neighbor jump)/0.423(HCP Al, basal jump)/0.448(HCP Al, pyramidal jump)/0.502(HCP Al, basal jump)/0.523(HCP Al, pyramidal jump)\n0.61 (FCC elemental reference, compiled value)\n0.57 (Elemental vacancy, compiled DFT values)\n0.61 / 0.58 / 0.53 / 0.50 / 0.45 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P1, DFT-PBE/NEB)\n0.66 / 0.68 / 0.69 / 0.70 / 0.71 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P2, DFT-PBE/NEB)\n0.61 (FCC vacancy migration barrier used in tracer-diffusion comparison)\n1.36(fcc)[-E_f]\n0.57(fcc)\n0.61(expt) (fcc)\n0.62\n0.58 (fcc)\n0.55-0.70(fcc)",
+      "reference": "https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-102865-0.00001-7, https://doi.org/10.2320/matertrans.43.186, https://doi.org/10.1103/PhysRevB.85.134109, https://doi.org/10.1016/j.dib.2020.105381, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, https://doi.org/10.1146/annurev-matsci-071312-121626, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, https://doi.org/10.1016/j.matchar.2023.113149",
+      "prof_li": {
+        "data": "1.36(fcc)[-E_f],0.57(fcc)/0.61(expt),0.61(fcc),0.62,0.62/0.57/0.58/0.55-0.70(fcc)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,https://doi.org/10.1016/j.matchar.2023.113149,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "1.36(fcc)[-E_f]\n0.57(fcc)\n0.61(expt) (fcc)\n0.62\n0.58 (fcc)\n0.55-0.70(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 4
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "0.112(FCC Al, Stage I self-interstitial migration)/0.115(FCC Al, Stage I self-interstitial migration), 0.1168(FCC Al, 〈100〉 dumbbell)/0.1101(FCC Al, 〈100〉 dumbbell)/0.1119(FCC Al, 〈100〉 dumbbell)/0.115 ± 0.025(FCC Al, 〈100〉 dumbbell)\n0.112/0.115 (Stage I self-interstitial recovery estimate)\n0.084 (Lowest-energy self-interstitial configuration in the cited calculation)\n0.115/0.112 (FCC self-interstitial, experimental literature values cited by the authors)\n0.12",
+      "reference": "https://doi.org/10.1016/B978-0-08-102865-0.00001-7, https://arxiv.org/abs/1611.07631, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, https://doi.org/10.1146/annurev-matsci-071312-121626, https://doi.org/10.1103/PhysRevMaterials.5.013601, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, https://doi.org/10.1016/j.matchar.2023.113149",
+      "prof_li": {
+        "data": "0.112,0.115,0.12",
+        "reference": "https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,https://doi.org/10.1016/j.matchar.2023.113149",
+        "added_data": "0.12",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 2
+      }
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "6.0e-6(FCC Al, single-vacancy diffusivity)\n8.51e-4(fcc)\n4.7E-6(fcc)\n1.08E-6(fcc)",
+      "reference": "https://doi.org/10.2320/matertrans.43.186, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+      "prof_li": {
+        "data": "8.51e-4(fcc),4.7E-6(fcc),1.08E-6(fcc)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+        "added_data": "8.51e-4(fcc)\n4.7E-6(fcc)\n1.08E-6(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "5.0e-6(FCC Al, Stage I single self-interstitial diffusivity)\n5e-06 (Self-interstitial diffusion, Stage I recovery estimate)",
+      "reference": "https://doi.org/10.1016/B978-0-08-102865-0.00001-7, https://doi.org/10.1016/B978-0-08-056033-5.00001-X",
+      "prof_li": {
+        "data": "5.0E-6",
+        "reference": "https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "6.0230e+28(FCC Al, experimental reference structure), 6.02380e28(Elemental Al, mass density 2.6989 g/cm³)\n6.024e+28 (Solid density used in the material table)\n6.0238e+28 (Material card at nominal mass density 2.6989 g/cm³)\n6.072e+28 (FCC, relaxed elemental model)\n6.013e+28 (HCP, relaxed elemental model)\n6.031E22(fcc)\n4.05 (fcc) (fcc-a0-A)\n4.04 (fcc) (fcc-a0-A)\n3.98 (fcc) (fcc-a0-A)\n4.05(fcc-a0-A)",
+      "reference": "https://doi.org/10.1103/PhysRevMaterials.5.013601, https://doi.org/10.2172/1323135, https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.1088/1367-2630/16/1/015018, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "6.031E22(fcc),4.05/4.04/3.98/4.05(fcc-a0-A)",
+        "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "6.031E22(fcc)\n4.05 (fcc) (fcc-a0-A)\n4.04 (fcc) (fcc-a0-A)\n3.98 (fcc) (fcc-a0-A)\n4.05(fcc-a0-A)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "15.3(FCC Al, tabulated displacement energy), 16 ± 3(Elemental Al, minimum displacement threshold)/27 ± 5(Elemental Al, orientation-averaged threshold), 16(FCC Al, minimum displacement energy)/25(FCC Al, recommended effective displacement energy)\n15.3 (FCC; orientation-averaged electron-displacement threshold)\n66+-12\n28[27]\n25\n16",
+      "reference": "https://doi.org/10.1016/B978-0-08-102865-0.00001-7, https://doi.org/10.1016/j.nucet.2017.08.007, https://indico.ictp.it/event/a07178/session/34/contribution/20/material/0/0.pdf, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.nucet.2017.08.007, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, http://materials.springer.com/lb/docs/sm_lbs_978-3-540-48128-7_13, 16 metals-The Displacement of Atoms, https://doi.org/10.1016/j.matchar.2023.113149",
+      "prof_li": {
+        "data": "27+-5,15.3,66+-12/28[27],25,16",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,http://materials.springer.com/lb/docs/sm_lbs_978-3-540-48128-7_13,16 metals-The Displacement of Atoms,https://doi.org/10.1016/j.matchar.2023.113149",
+        "added_data": "66+-12\n28[27]\n25\n16",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 4,
+        "screenshots_linked": 2
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "3.403 ± 0.001(FCC Al, cohesive energy per atom)/3.43(FCC Al, cohesive energy per atom), 3.353(FCC Al, cohesive energy per atom)\n3.52 (FCC Al, static lattice, positive atomization energy per atom)\n3.43 (FCC, relaxed elemental model)\n3.40 (HCP, relaxed elemental model)\n3.43 (FCC, experimental reference with zero-point correction)\n3.57 (FCC, SCAN static lattice)\n3.6012(bcc)\n3.6967(fcc)\n3.6672(hcp)",
+      "reference": "https://doi.org/10.1103/PhysRevB.85.134109, https://doi.org/10.1103/PhysRevB.85.245102, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "3.6012(bcc)/3.6967(fcc)/3.6672(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "3.6012(bcc)\n3.6967(fcc)\n3.6672(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "3.41(Al elemental surface-binding input in a sputtering model)",
+      "reference": "https://doi.org/10.3847/PSJ/acd056"
+    }
+  }
+}

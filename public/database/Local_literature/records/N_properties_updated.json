@@ -1,0 +1,68 @@
+{
+  "N": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "4.41e+28(Solid α-N₂, zero-pressure equilibrium at 0 K (model))/5.00e+28(Solid γ-N₂, equilibrium at 0.4 GPa in the model), 3.7285e+28(Saturated liquid N₂, 63.151 K and 0.012523 MPa)/2.8991e+25(Saturated vapor N₂, 63.151 K and 0.012523 MPa)/3.4657e+28(Saturated liquid N₂, 77.355 K and 0.101325 MPa)/1.9830e+26(Saturated vapor N₂, 77.355 K and 0.101325 MPa), 5.38e25(Nitrogen, gaseous-density MCNP reference at 0.0012506 g/cm³)\n5.009e+25 (Diatomic gas, 20 °C and 1 atm)\n3.47e+28 (Cryogenic liquid at normal boiling point)\n5.38e+25 (Material card at nominal mass density 0.0012506 g/cm³)\n4.411E22",
+      "reference": "https://doi.org/10.1103/PhysRevB.12.5878, https://doi.org/10.1063/1.1349047, https://doi.org/10.2172/1323135, https://doi.org/10.1006/adnd.2001.0861, Reference",
+      "prof_li": {
+        "data": "4.411E22",
+        "reference": "Reference",
+        "added_data": "4.411E22",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "4.92 (Solid at 0 K and 1 atm, isolated ground-state neutral atom reference)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70"
+    },
+    "Surface binding energy (eV)": {
+      "data": "0.0689+-0.0022(Pure N₂ ice, thermal desorption energy in eV per N₂ molecule), 0.0664+-0.0059(Pure ¹⁵N₂ ice, 5.3 ML equivalent, thermal desorption energy in eV per N₂ molecule)",
+      "reference": "https://doi.org/10.1051/0004-6361:20054051, https://doi.org/10.3847/2041-8205/816/2/L28"
+    }
+  }
+}

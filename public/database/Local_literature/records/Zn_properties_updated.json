@@ -1,0 +1,124 @@
+{
+  "Zn": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.47 (HCP, relaxed elemental model)\n0.54 (HCP elemental reference, compiled value)\n0.310 (HCP monovacancy, GGA-PBE)\n0.39 (HCP monovacancy, GGA-PBE)\n0.31 (hcp)\n0.31 (hcp)\n0.34 (hcp)\n0.54(hcp)\n-0.37 (bcc)\n-0.26 (bcc)\n-0.30(bcc)\n0.39 (fcc)\n0.34 (fcc)\n0.43(fcc)\n0.53 (hcp)\n0.48 (hcp)\n0.52 (hcp)\n0.54(hcp)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, https://doi.org/10.1103/qmfp-j51l, https://doi.org/10.1016/j.jnucmat.2020.152253, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "0.31/0.31/0.34/0.54(hcp),0.54(hcp),-0.37/-0.26/-0.30(bcc),0.39/0.34/0.43(fcc),0.53/0.48/0.52/0.54(hcp)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "0.31 (hcp)\n0.31 (hcp)\n0.34 (hcp)\n0.54(hcp)\n-0.37 (bcc)\n-0.26 (bcc)\n-0.30(bcc)\n0.39 (fcc)\n0.34 (fcc)\n0.43(fcc)\n0.53 (hcp)\n0.48 (hcp)\n0.52 (hcp)\n0.54(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 10
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "1.240 (HCP O self-interstitial, GGA-PBE)\n1.250 (HCP C self-interstitial, GGA-PBE)\n1.370 (HCP S self-interstitial, GGA-PBE)\n2.970 (HCP BO self-interstitial, GGA-PBE)\n3.070 (HCP BS self-interstitial, GGA-PBE)\n1.46 (HCP O self-interstitial, GGA-PBE)\n1.66 (HCP S self-interstitial, GGA-PBE)\n3.31 (HCP BO self-interstitial, GGA-PBE)\n3.36 (HCP C self-interstitial, GGA-PBE)\n3.44 (HCP BS self-interstitial, GGA-PBE)",
+      "reference": "https://doi.org/10.1103/qmfp-j51l"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "0.77(1nn)/0.73(2nn)//0.77/0.73//0.81/0.78(hcp-Ef)",
+      "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "0.77(1nn)/0.73(2nn)//0.77/0.73//0.81/0.78(hcp-Ef)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "0.77(1nn)/0.73(2nn)//0.77/0.73//0.81/0.78(hcp-Ef)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 6,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.34 (HCP basal-plane hop, relaxed elemental model)\n0.20 (HCP out-of-plane hop, relaxed elemental model)\n0.42 (HCP elemental reference, compiled value)\n0.79(fcc) [-E_f]\n0.68(hcp-ab) [-E_f]\n0.66(hcp-c)[-E_f]\n0.29(fcc)\n0.26(hcp-ab)\n0.23(hcp-c)\n0.42(expt)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+      "prof_li": {
+        "data": "0.79(fcc)/0.68(hcp-ab)/0.66(hcp-c)[-E_f],0.29(fcc)/0.26(hcp-ab)/0.23(hcp-c)/0.42(expt),0.42(hcp)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+        "added_data": "0.79(fcc) [-E_f]\n0.68(hcp-ab) [-E_f]\n0.66(hcp-c)[-E_f]\n0.29(fcc)\n0.26(hcp-ab)\n0.23(hcp-c)\n0.42(expt)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 6,
+        "screenshots_linked": 2
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "0.015 (Stage I self-interstitial recovery estimate)",
+      "reference": "https://doi.org/10.1016/B978-0-08-056033-5.00001-X",
+      "prof_li": {
+        "data": "0.015",
+        "reference": "https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "1.434e-3(fcc)/8.3e-10(hcp-ab)/9.6e-10(hcp-c)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "1.434e-3(fcc)/8.3e-10(hcp-ab)/9.6e-10(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "1.434e-3(fcc)/8.3e-10(hcp-ab)/9.6e-10(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "6.569e+28 (Solid density used in the material table)\n6.57133e+28 (Material card at nominal mass density 7.134 g/cm³)\n6.566e+28 (HCP, relaxed elemental model)\n6.576E22(hcp)\n2.63 (hcp) (hcp-a0-A)\n2.64 (hcp) (hcp-a0-A)\n2.55 (hcp) (hcp-a0-A)\n2.66(hcp-a0-A)",
+      "reference": "https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "6.576E22(hcp),2.63/2.64/2.55/2.66(hcp-a0-A)",
+        "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "6.576E22(hcp)\n2.63 (hcp) (hcp-a0-A)\n2.64 (hcp) (hcp-a0-A)\n2.55 (hcp) (hcp-a0-A)\n2.66(hcp-a0-A)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "29 ± 6 (Averaged displacement threshold, adopted by the authors)\n12.0 (HCP; orientation-averaged electron-displacement threshold)\n44[29]",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.nucet.2017.08.007, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, http://materials.springer.com/lb/docs/sm_lbs_978-3-540-48128-7_13",
+      "prof_li": {
+        "data": "29+-6,12.0,44[29]",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,http://materials.springer.com/lb/docs/sm_lbs_978-3-540-48128-7_13",
+        "added_data": "44[29]",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 2
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "1.35 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n1.10 (HCP, relaxed elemental model)\n1.0269(bcc)\n1.0885(fcc)\n1.1183(hcp)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "1.0269(bcc)/1.0885(fcc)/1.1183(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "1.0269(bcc)\n1.0885(fcc)\n1.1183(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "Si": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "3.72(Diamond Si, monovacancy)/3.73(Diamond Si, monovacancy)/3.67(Diamond Si, monovacancy), 3.69(Diamond Si, neutral lattice vacancy, P = 0, intrinsic Fermi level)/3.87(Diamond Si, −1 lattice vacancy, P = 0, intrinsic Fermi level)/4.07(Diamond Si, +1 lattice vacancy, P = 0, intrinsic Fermi level)\n0.08 (HCP, relaxed elemental model)\n3.17 / 3.29 (Elemental vacancy, compiled DFT values)\n0.47 (bcc)\n0.39 (bcc)\n0.54(bcc)\n-0.06 (fcc)\n-0.11 (fcc)\n0.02(fcc)\n0.03 (hcp)\n-0.01 (hcp)\n0.11(hcp)\n4.1\n3.8\n3.6\n4.4\n3.5\n3.75\n3.85",
+      "reference": "https://doi.org/10.1038/s41524-021-00559-9, https://doi.org/10.1103/PhysRevB.72.195206, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1146/annurev-matsci-071312-121626, http://dx.doi.org/10.1016/j.actamat.2016.02.031, http://journals.jps.jp/doi/10.7566/JPSCP.1.012033, https://www.nature.com/articles/s41524-021-00559-9",
+      "prof_li": {
+        "data": "0.47/0.39/0.54(bcc),-0.06/-0.11/0.02(fcc),0.03/-0.01/0.11(hcp),4.1/3.8/3.6/4.4/3.5/3.75/3.85,3.72/3.73/3.67",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://journals.jps.jp/doi/10.7566/JPSCP.1.012033,https://www.nature.com/articles/s41524-021-00559-9",
+        "added_data": "0.47 (bcc)\n0.39 (bcc)\n0.54(bcc)\n-0.06 (fcc)\n-0.11 (fcc)\n0.02(fcc)\n0.03 (hcp)\n-0.01 (hcp)\n0.11(hcp)\n4.1\n3.8\n3.6\n4.4\n3.5\n3.75\n3.85",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 7,
+        "screenshots_linked": 12
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "3.55(Diamond Si, dumbbell self-interstitial)/3.59(Diamond Si, dumbbell self-interstitial)/3.66(Diamond Si, dumbbell self-interstitial)/3.36(Diamond Si, hexagonal self-interstitial)/3.48(Diamond Si, hexagonal self-interstitial)/3.72(Diamond Si, hexagonal self-interstitial)/3.47(Diamond Si, tetrahedral self-interstitial)/3.58(Diamond Si, tetrahedral self-interstitial)/3.91(Diamond Si, tetrahedral self-interstitial), 3.73(Diamond Si, neutral split 〈110〉, P = 0, intrinsic Fermi level)/3.79(Diamond Si, neutral hexagonal, P = 0, intrinsic Fermi level)/4.06(Diamond Si, neutral tetrahedral, P = 0, intrinsic Fermi level)/3.68(Diamond Si, +2 tetrahedral, P = 0, intrinsic Fermi level)\n3.3\n4.7\n4.0\n4.3\n3.6\n4.8",
+      "reference": "https://doi.org/10.1038/s41524-021-00559-9, https://doi.org/10.1103/PhysRevB.72.195206, http://journals.jps.jp/doi/10.7566/JPSCP.1.012033, https://www.nature.com/articles/s41524-021-00559-9",
+      "prof_li": {
+        "data": "3.3/4.7/4.0/4.3/3.6/4.8,3.36/3.48/3.66",
+        "reference": "http://journals.jps.jp/doi/10.7566/JPSCP.1.012033,https://www.nature.com/articles/s41524-021-00559-9",
+        "added_data": "3.3\n4.7\n4.0\n4.3\n3.6\n4.8",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 6,
+        "screenshots_linked": 3
+      }
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "1.60(Diamond Si, neutral divacancy relative to two neutral vacancies)",
+      "reference": "https://doi.org/10.1103/PhysRevB.58.1106"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "1.78(Diamond Si, C₁h ground-state pair, 120-site cell)/1.86(Diamond Si, C₁h ground-state pair, 120-site cell)/2.02(Diamond Si, C₁h ground-state pair, 72-site cell)/2.10(Diamond Si, C₁h ground-state pair, 72-site cell)/1.30(Diamond Si, C₂v metastable pair, 120-site cell)/1.36(Diamond Si, C₂v metastable pair, 120-site cell)/1.46(Diamond Si, C₂v metastable pair, 72-site cell)/1.53(Diamond Si, C₂v metastable pair, 72-site cell)",
+      "reference": "https://doi.org/10.1103/PhysRevLett.83.1990"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.45(Diamond Si, neutral monovacancy), 0.12(Diamond Si, isolated vacancy)/1.27(Diamond Si, isolated vacancy)\n0.40 ± 0.02 (Diamond-cubic Si, neutral vacancy first-neighbor hop)\n0.04 (HCP basal-plane hop, relaxed elemental model)\n0.26 (HCP out-of-plane hop, relaxed elemental model)\n0.4 (Elemental vacancy, compiled DFT values)\n0.45",
+      "reference": "https://doi.org/10.1063/1.4863225, https://webdoc.sub.gwdg.de/ebook/serien/e/sfb611/155.pdf, https://doi.org/10.1103/PhysRevB.70.064104, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1146/annurev-matsci-071312-121626, http://journals.jps.jp/doi/10.7566/JPSCP.1.012033",
+      "prof_li": {
+        "data": "0.45",
+        "reference": "http://journals.jps.jp/doi/10.7566/JPSCP.1.012033",
+        "added_data": "0.45",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "0.06(Diamond Si, neutral 〈110〉 split to hexagonal, n-type), 0.78(Diamond Si, isolated self-interstitial)/1.85(Diamond Si, isolated self-interstitial)\n0.18 (Lowest-energy self-interstitial configuration in the cited calculation)\n0.49",
+      "reference": "https://doi.org/10.1103/PhysRevB.72.195206, https://webdoc.sub.gwdg.de/ebook/serien/e/sfb611/155.pdf, https://doi.org/10.1146/annurev-matsci-071312-121626, http://journals.jps.jp/doi/10.7566/JPSCP.1.012033",
+      "prof_li": {
+        "data": "0.49",
+        "reference": "http://journals.jps.jp/doi/10.7566/JPSCP.1.012033",
+        "added_data": "0.49",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "1.2e-7(Diamond Si, neutral monovacancy), 1.26e-8(Diamond Si, isolated vacancy)/5.5e-5(Diamond Si, isolated vacancy)\n3.141e-7 (Diamond-cubic Si, neutral vacancy first-neighbor hop)",
+      "reference": "https://doi.org/10.1063/1.4863225, https://webdoc.sub.gwdg.de/ebook/serien/e/sfb611/155.pdf, https://doi.org/10.1103/PhysRevB.70.064104"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "1.45e-6(Diamond Si, isolated self-interstitial)/2.13e-4(Diamond Si, isolated self-interstitial)",
+      "reference": "https://webdoc.sub.gwdg.de/ebook/serien/e/sfb611/155.pdf"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "4.99602e28(Elemental Si, reference mass density 2.330 g/cm³), 4.9940e+28(Diamond Si, conventional cubic cell, eight lattice atoms)\n4.994e+28 (Solid density used in the material table)\n4.99602e+28 (Material card at nominal mass density 2.330 g/cm³)\n6.969e+28 (HCP, relaxed elemental model)\n4.977E22(diamond)",
+      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1103/PhysRevB.85.245102, https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.1088/1367-2630/16/1/015018, Reference",
+      "prof_li": {
+        "data": "4.977E22(diamond)",
+        "reference": "Reference",
+        "added_data": "4.977E22(diamond)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "13 ± 3(Elemental Si, adopted minimum threshold)/37 ± 7(Elemental Si, estimated orientation-averaged threshold), 20.5 ± 1.5(Diamond Si, 〈100〉 stable Frenkel pair)/19.5 ± 1.5(Diamond Si, 〈100〉 stable Frenkel pair)/12.5 ± 1.5(Diamond Si, 〈111〉 B stable Frenkel pair)/36 ± 2 stat ± 2 syst(Diamond Si, orientation average for stable Frenkel pairs), 14.8(Diamond Si, averaged over a 30° cone around 〈111〉)/11.1(Diamond Si, averaged over a 20° cone around 〈100〉), 15(Monocrystalline Si, adopted SRIM displacement parameter)\n~20\n25\n30",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007, https://doi.org/10.1103/PhysRevB.78.045202, https://www.osti.gov/biblio/6384129, https://doi.org/10.1080/00295450.2019.1613850, http://dx.doi.org/10.1016/j.nucet.2017.08.007, https://link.aps.org/doi/10.1103/PhysRevB.49.16953, http://www.edpsciences.org/10.1051/rphysap:01979001403048100, http://aip.scitation.org/doi/10.1063/1.1735310",
+      "prof_li": {
+        "data": "37+-7,~20,25,30",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007,https://link.aps.org/doi/10.1103/PhysRevB.49.16953,http://www.edpsciences.org/10.1051/rphysap:01979001403048100,http://aip.scitation.org/doi/10.1063/1.1735310",
+        "added_data": "~20\n25\n30",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "4.63(Diamond Si, cohesive energy per atom)\n4.60 (Diamond-cubic Si, static lattice, positive atomization energy per atom)\n4.04 (HCP, relaxed elemental model)\n4.68 (Diamond-cubic, experimental reference with zero-point correction)\n4.69 (Diamond-cubic, SCAN static lattice)\n4.8468(bcc)\n4.8272(fcc)\n4.861(hcp)",
+      "reference": "https://doi.org/10.1103/PhysRevB.85.245102, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "4.8468(bcc)/4.8272(fcc)/4.861(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "4.8468(bcc)\n4.8272(fcc)\n4.861(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "4.66(Elemental Si input to a compound sputtering model)\n4.66 (Sputtering surface barrier estimated from standard sublimation enthalpy at 298.15 K)",
+      "reference": "https://doi.org/10.3847/PSJ/acd056, https://doi.org/10.1016/j.nimb.2022.02.012"
+    }
+  }
+}

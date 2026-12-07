@@ -1,0 +1,92 @@
+{
+  "Ge": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "2.3 (Elemental vacancy, compiled DFT values)\n-0.62 (bcc)\n-0.72 (bcc)\n-0.46(bcc)\n0.19 (fcc)\n0.12 (fcc)\n0.21(fcc)\n0.26 (hcp)\n0.19 (hcp)\n0.29(hcp)",
+      "reference": "https://doi.org/10.1146/annurev-matsci-071312-121626, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "-0.62/-0.72/-0.46(bcc),0.19/0.12/0.21(fcc),0.26/0.19/0.29(hcp)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "-0.62 (bcc)\n-0.72 (bcc)\n-0.46(bcc)\n0.19 (fcc)\n0.12 (fcc)\n0.21(fcc)\n0.26 (hcp)\n0.19 (hcp)\n0.29(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 9
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "4.415e+28 (Solid density used in the material table)\n4.41373e+28 (Material card at nominal mass density 5.323 g/cm³)\n4.437E22(diamond)",
+      "reference": "https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.2172/1323135, Reference",
+      "prof_li": {
+        "data": "4.437E22(diamond)",
+        "reference": "Reference",
+        "added_data": "4.437E22(diamond)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "35 ± 7 (Averaged displacement threshold, estimated by the authors)\n20+-5",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007, http://dx.doi.org/10.1016/j.nucet.2017.08.007, http://www.edpsciences.org/10.1051/rphysap:0198000150101500",
+      "prof_li": {
+        "data": "35+-7,20+-5",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007,http://www.edpsciences.org/10.1051/rphysap:0198000150101500",
+        "added_data": "20+-5",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "3.85 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n3.89 (Diamond-cubic, experimental reference with zero-point correction)\n3.94 (Diamond-cubic, SCAN static lattice)\n3.82 (Diamond-cubic, SCAN-L static lattice)\n4.1302(bcc)\n4.1376(fcc)\n4.1404(hcp)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "4.1302(bcc)/4.1376(fcc)/4.1404(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "4.1302(bcc)\n4.1376(fcc)\n4.1404(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "Xe": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.01 (FCC, relaxed elemental model)\n0.01 (HCP, relaxed elemental model)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.09 (FCC, relaxed elemental model)\n0.07 (HCP basal-plane hop, relaxed elemental model)\n0.08 (HCP out-of-plane hop, relaxed elemental model)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "2.516e+25 (Gas, 20 °C and 1 atm)\n1.355e+28 (Cryogenic liquid at normal boiling point)\n2.7e+25 (Material card at nominal mass density 0.005887 g/cm³)\n1.247e+28 (FCC, relaxed elemental model)\n1.256e+28 (HCP, relaxed elemental model)\n1.403E22",
+      "reference": "https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, Reference",
+      "prof_li": {
+        "data": "1.403E22",
+        "reference": "Reference",
+        "added_data": "1.403E22",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "0.16 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n0.03 (FCC, relaxed elemental model)\n0.03 (HCP, relaxed elemental model)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

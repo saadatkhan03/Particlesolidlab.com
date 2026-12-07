@@ -1,0 +1,124 @@
+{
+  "Na": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.37(FCC Na, strain-free)/0.40(FCC Na, earlier literature DFT comparator), 0.38(FCC Na, relaxed equilibrium structure), 0.3415(BCC Na, monovacancy), 0.334(BCC Na, zero applied stress or experimental comparator)/0.335(BCC Na, zero applied stress or experimental comparator)/0.34(BCC Na, zero applied stress or experimental comparator), 0.3324(BCC Na, unrelaxed)\n0.34 (BCC elemental reference, compiled value)\n0.40 / 0.38 (FCC vacancy, previous DFT, as cited in Table 1)\n0.38 / 0.38 / 0.38 / 0.39 / 0.40 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, DFT-PBE)\n0.34 (bcc)\n0.35 (bcc)\n0.37 (bcc)\n0.34(bcc)\n0.35 (bcc)\n0.34 (bcc)\n0.36 (bcc)\n0.34(bcc)\n0.42 (fcc)\n0.40 (fcc)\n0.43(fcc)\n0.42 (hcp)\n0.40 (hcp)\n0.43(hcp)\n0.351 (bcc)\n0.312 (bcc)\n0.369(bcc)",
+      "reference": "https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/PhysRevMaterials.3.013605, https://doi.org/10.1103/PhysRevMaterials.3.063601, https://doi.org/10.61343/jcm.v3i02.154, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, https://doi.org/10.1016/j.jnucmat.2020.152253, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.mtla.2023.101718",
+      "prof_li": {
+        "data": "0.34/0.35/0.37/0.34(bcc),0.34(bcc),0.35/0.34/0.36/0.34(bcc),0.42/0.40/0.43(fcc),0.42/0.40/0.43(hcp),0.351/0.312/0.369(bcc),0.37/0.40/0.38(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://doi.org/10.1016/j.mtla.2023.101718,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "0.34 (bcc)\n0.35 (bcc)\n0.37 (bcc)\n0.34(bcc)\n0.35 (bcc)\n0.34 (bcc)\n0.36 (bcc)\n0.34(bcc)\n0.42 (fcc)\n0.40 (fcc)\n0.43(fcc)\n0.42 (hcp)\n0.40 (hcp)\n0.43(hcp)\n0.351 (bcc)\n0.312 (bcc)\n0.369(bcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 8,
+        "screenshots_linked": 13
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "0.5211(BCC Na, 〈111〉 dumbbell)/0.5213(BCC Na, 〈111〉 crowdion)/0.5488(BCC Na, 〈110〉 dumbbell)/0.5901(BCC Na, tetrahedral)/0.6768(BCC Na, 〈100〉 dumbbell)/0.6722(BCC Na, octahedral)\n0.517 (bcc)\n0.539 (bcc)\n0.724(bcc)",
+      "reference": "https://doi.org/10.1103/PhysRevMaterials.3.013605, https://doi.org/10.1016/j.mtla.2023.101718",
+      "prof_li": {
+        "data": "0.517/0.539/0.724(bcc)",
+        "reference": "https://doi.org/10.1016/j.mtla.2023.101718",
+        "added_data": "0.517 (bcc)\n0.539 (bcc)\n0.724(bcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "0.0494(BCC Na, first-nearest neighbor, unrelaxed)/0.043(BCC Na, second-nearest neighbor, unrelaxed)\n0.70(1nn) (bcc)\n0.58(2nn) (bcc)\n0.73 (bcc)\n0.60 (bcc)\n0.77 (bcc)\n0.64(bcc-Ef)",
+      "reference": "https://doi.org/10.61343/jcm.v3i02.154, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "0.70(1nn)/0.58(2nn)//0.73/0.60//0.77/0.64(bcc-Ef)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "0.70(1nn) (bcc)\n0.58(2nn) (bcc)\n0.73 (bcc)\n0.60 (bcc)\n0.77 (bcc)\n0.64(bcc-Ef)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 6,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.15(FCC Na, strain-free)/0.06(FCC Na, earlier literature DFT comparator), 0.14(FCC Na, relaxed equilibrium structure), 0.053(BCC Na, zero applied stress or experimental comparator)/0.030(BCC Na, zero applied stress or experimental comparator)/0.054(BCC Na, zero applied stress or experimental comparator)\n0.03 (BCC elemental reference, compiled value)\n0.06 / 0.14 (FCC vacancy, previous DFT, as cited in Table 1)\n0.14 / 0.12 / 0.10 / 0.08 / 0.07 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P1, DFT-PBE/NEB)\n0.16 / 0.15 / 0.16 / 0.14 / 0.14 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P2, DFT-PBE/NEB)\n0.47(bcc) [-E_f]\n0.51(fcc) [-E_f]\n0.62(hcp-ab) [-E_f]\n0.62(hcp-c)[-E_f]\n0.09(bcc)\n0.06(fcc)\n0.11(hcp-ab)\n0.13(hcp-c)\n0.03(expt)\n0.15 (fcc)\n0.14(fcc)",
+      "reference": "https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/PhysRevMaterials.3.063601, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+      "prof_li": {
+        "data": "0.47(bcc)/0.51(fcc)/0.62(hcp-ab)/0.62(hcp-c)[-E_f],0.09(bcc)/0.06(fcc)/0.11(hcp-ab)/0.13(hcp-c)/0.03(expt),0.03(bcc),0.15/0.06/0.14(fcc)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "0.47(bcc) [-E_f]\n0.51(fcc) [-E_f]\n0.62(hcp-ab) [-E_f]\n0.62(hcp-c)[-E_f]\n0.09(bcc)\n0.06(fcc)\n0.11(hcp-ab)\n0.13(hcp-c)\n0.03(expt)\n0.15 (fcc)\n0.14(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 7,
+        "screenshots_linked": 6
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "0.8E-7(m^2 S-1)(bcc)",
+      "reference": "https://doi.org/10.1016/j.mtla.2023.101718",
+      "prof_li": {
+        "data": "0.8E-7(m^2 S-1)(bcc)",
+        "reference": "https://doi.org/10.1016/j.mtla.2023.101718",
+        "added_data": "0.8E-7(m^2 S-1)(bcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "8.7e-5(bcc)/2.04e-4(fcc)/1.282e-3(hcp-ab)/1.268e-3(hcp-c)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "8.7e-5(bcc)/2.04e-4(fcc)/1.282e-3(hcp-ab)/1.268e-3(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "8.7e-5(bcc)/2.04e-4(fcc)/1.282e-3(hcp-ab)/1.268e-3(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 4,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "2.54352e28(Elemental Na reference, assigned mass density 0.971 g/cm³), 2.707e+28(BCC Na, DFT equilibrium lattice), 2.705e+28(BCC Na, DFT equilibrium lattice), 2.851e+28(FCC Na, modeled relaxed lattice), 2.5e+28(Elemental Na, at or near room temperature), 2.41e+28(Saturated Na liquid, 400 K)/3.25e+16(Saturated Na vapor, 400 K)/2.05e+28(Saturated Na liquid, 1000 K)/1.58e+24(Saturated Na vapor, 1000 K)\n2.544e+28 (Solid density used in the material table)\n2.54352e+28 (Material card at nominal mass density 0.971 g/cm³)\n2.541E22(bcc)\n4.21 (bcc) (bcc-a0-A)\n4.19 (bcc) (bcc-a0-A)\n4.06 (bcc) (bcc-a0-A)\n4.22(bcc-a0-A)",
+      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1103/PhysRevMaterials.3.013605, https://doi.org/10.1103/PhysRevMaterials.3.063601, https://doi.org/10.1088/1367-2630/16/1/015018, https://www.nist.gov/system/files/documents/srd/SRD71UsersGuideV1-2.pdf, https://doi.org/10.2172/94649, https://doi.org/10.1006/adnd.2001.0861, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "2.541E22(bcc),4.21/4.19/4.06/4.22(bcc-a0-A)",
+        "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "2.541E22(bcc)\n4.21 (bcc) (bcc-a0-A)\n4.19 (bcc) (bcc-a0-A)\n4.06 (bcc) (bcc-a0-A)\n4.22(bcc-a0-A)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "17 ± 4(Elemental Na, orientation-averaged threshold)/7 ± 4(Elemental Na, minimum threshold)",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007",
+      "prof_li": {
+        "data": "17+-4",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "1.11(FCC Na, relaxed equilibrium structure), 1.143 ± 0.010(BCC Na cohesion per atom relative to isolated atoms)/1.129 ± 0.006(BCC Na cohesion per atom relative to isolated atoms)\n0.99 (BCC Na, static lattice, positive atomization energy per atom)\n1.12 (BCC, experimental reference with zero-point correction)\n1.04 (BCC, SCAN static lattice)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/PhysRevLett.100.126404, https://doi.org/10.1103/PhysRevB.98.115161"
+    },
+    "Surface binding energy (eV)": {
+      "data": "1.11(Elemental Na input to the sputtering model)",
+      "reference": "https://doi.org/10.3847/PSJ/acd056"
+    }
+  }
+}

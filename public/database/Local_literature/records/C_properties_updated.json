@@ -1,0 +1,92 @@
+{
+  "C": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "5.72(Diamond, V²⁺, Fermi level at valence band edge)/6.15(Diamond, V⁺, Fermi level at valence band edge)/7.14(Diamond, V⁰, Fermi level at valence band edge)/9.19(Diamond, V⁻, Fermi level at valence band edge)/14.05(Diamond, V²⁻, Fermi level at valence band edge), 7.6(AB graphite, α site directly above an atom in an adjacent sheet)/8.0(AB graphite, β site at a hollow above and below), 8.2(Graphite, monovacancy)\n8.2 (Graphite vacancy, compiled DFT values)\n7.0 ± 0.5 (Graphite monovacancy, Thrower and Mayer values)\n-15.00 (bcc)\n-12.00 (bcc)\n-6.54(bcc)\n-1.01 (fcc)\n-0.99 (fcc)\n-0.95(fcc)\n-186.72 (hcp)\n-107.24 (hcp)\n-149.28(hcp)",
+      "reference": "https://doi.org/10.1103/PhysRevB.89.075203, https://doi.org/10.1103/PhysRevB.72.184109, https://doi.org/10.1038/nmat876, https://doi.org/10.1146/annurev-matsci-071312-121626, https://doi.org/10.1088/0034-4885/62/8/201, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "-15.00/-12.00/-6.54(bcc),-1.01/-0.99/-0.95(fcc),-186.72/-107.24/-149.28(hcp)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "-15.00 (bcc)\n-12.00 (bcc)\n-6.54(bcc)\n-1.01 (fcc)\n-0.99 (fcc)\n-0.95(fcc)\n-186.72 (hcp)\n-107.24 (hcp)\n-149.28(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 8
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "6.5(Unsheared graphite, spiro E interlayer configuration)/6.3(Unsheared graphite, free F interlayer configuration), 11.7(Diamond, C₁ᵢ(a) neutral split interstitial)/14.1(Diamond, C₁ᵢ(b) neutral interstitial configuration)\n7.0 ± 1.5 (Graphite self-interstitial, Thrower and Mayer values)",
+      "reference": "https://doi.org/10.1103/PhysRevB.72.184109, https://doi.org/10.1103/kxgc-k5lq, https://doi.org/10.1088/0034-4885/62/8/201"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "4.20(Diamond, neutral divacancy relative to two neutral monovacancies), 1.9(Graphite, first-neighbor cross-plane ββ pair in AB stacking)/3.0(Graphite, interplanar pair with one bond in AA stacking)/3.3(Graphite, interplanar pair with three bonds in AA stacking), 2.82(Diamond, neutral divacancy binding)",
+      "reference": "https://doi.org/10.1103/PhysRevB.89.075203, https://doi.org/10.1038/nmat876, https://arxiv.org/abs/2610.26301"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "5.49(Diamond, C₂ᵢ(a) neutral pair binding)/3.98(Diamond, C₂ᵢ(c) neutral pair binding)",
+      "reference": "https://arxiv.org/abs/2610.26301"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "2.8(Diamond, neutral vacancy V⁰)/3.5(Diamond, negatively charged vacancy V⁻)/2.6(Diamond, neutral vacancy V⁰, corrected at 1000 K), 1.7(Graphite, isolated vacancy hopping), 2.85(Diamond, neutral isolated monovacancy hop), 2.1(Diamond, monovacancy hop)\n1.7 (Graphite vacancy, compiled DFT values)\n3.1 ± 0.2 (Graphite monovacancy, basal-plane migration)\n>5.5 (Graphite monovacancy, migration along the c axis)\n2.8(diamond-Vc0)\n3.2(diamond-Vc-/2.3/2.5/3.5))",
+      "reference": "https://doi.org/10.1103/PhysRevB.89.075203, https://doi.org/10.1038/nmat876, https://arxiv.org/abs/2610.26301, https://doi.org/10.1038/s41524-025-01605-6, https://doi.org/10.1146/annurev-matsci-071312-121626, https://doi.org/10.1088/0034-4885/62/8/201, https://doi.org/10.1016/j.diamond.2023.110691",
+      "prof_li": {
+        "data": "2.8(diamond-Vc0)/3.2(diamond-Vc-/2.3/2.5/3.5))",
+        "reference": "https://doi.org/10.1016/j.diamond.2023.110691",
+        "added_data": "2.8(diamond-Vc0)\n3.2(diamond-Vc-/2.3/2.5/3.5))",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 2,
+        "screenshots_linked": 0
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "1.7(Unsheared graphite, interlayer self-interstitial, fully relaxed reference), 1.84(Diamond, isolated split interstitial hop), 1.8(Diamond, carbon self-interstitial)\n<0.1 (Graphite self-interstitial, basal-plane migration)\n>5 (Graphite self-interstitial, migration along the c axis)",
+      "reference": "https://doi.org/10.1103/PhysRevB.72.184109, https://arxiv.org/abs/2610.26301, https://doi.org/10.1038/s41524-025-01605-6, https://doi.org/10.1088/0034-4885/62/8/201"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "3.6e-10(Diamond, near-surface vacancy diffusion)",
+      "reference": "https://doi.org/10.1016/j.diamond.2012.02.009"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "1.052932e29(Natural carbon, reference mass density 2.1 g/cm³), 1.133e+29(HOPG graphite, nominal target specification)/1.770e+29(CVD diamond, nominal target specification)/8.674e+28(Amorphous carbon, nominal target specification), 1.130e+29(Graphite, SRIM-2013 model target), 1.763e+29(Diamond, cubic lattice parameter 3.567 Å)\n1.136e+29 (Carbon (compact) reference)\n8.524e+28 (Carbon (graphite) reference)\n1.052932e+29 (Material card at nominal mass density 2.1 g/cm³)\n1.130E23(diamond)",
+      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1016/j.nimb.2015.07.114, https://doi.org/10.1016/j.net.2022.12.007, https://doi.org/10.1103/PhysRevB.89.075203, https://doi.org/10.1006/adnd.2001.0861, Reference",
+      "prof_li": {
+        "data": "1.130E23(diamond)",
+        "reference": "Reference",
+        "added_data": "1.130E23(diamond)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "69+-14(Elemental C, orientation-averaged threshold estimate)/25+-5(Elemental C, adopted minimum threshold), 25(Graphite, room temperature, simulated displacement threshold)/30(Graphite, 900 K, simulated displacement threshold)",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007, https://doi.org/10.1016/j.carbon.2015.11.040",
+      "prof_li": {
+        "data": "69+-14",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "0(Graphite, SRIM collision-cascade lattice binding setting)\n7.44 (Diamond-cubic C, static lattice, positive atomization energy per atom)\n7.55 (Diamond-cubic, experimental reference with zero-point correction)\n7.55 (Diamond-cubic, SCAN static lattice)",
+      "reference": "https://doi.org/10.1016/j.nimb.2021.06.018, https://doi.org/10.1103/PhysRevB.98.115161"
+    },
+    "Surface binding energy (eV)": {
+      "data": "7.41(Graphite, RDS-BASIC input for He or Ar bombardment)/7.41(Graphite, SRIM-2013 input for He or Ar bombardment)\n7.37 (Amorphous carbon sputtering, sublimation-based surface barrier used in the SBE model)\n4.5 (Amorphous carbon sputtering, effective surface barrier fitted to sputter yield)",
+      "reference": "https://doi.org/10.1016/j.net.2022.12.007, https://doi.org/10.1016/j.nimb.2022.02.012"
+    }
+  }
+}

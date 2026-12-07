@@ -1,0 +1,124 @@
+{
+  "Li": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.61(Unstrained fcc Li)/0.62(fcc Li, 1% uniaxial tensile strain)/0.62(fcc Li, 2% uniaxial tensile strain)/0.62(fcc Li, 3% uniaxial tensile strain)/0.62(fcc Li, 4% uniaxial tensile strain)/0.61(fcc Li, 5% uniaxial tensile strain), 0.4887(bcc Li, relaxed vacancy), 0.60(fcc Li, calculated equilibrium structure)/0.63(hcp Li, calculated equilibrium structure), 0.3446(bcc Li, unrelaxed vacancy), 0.497(bcc bulk Li, single vacancy), 0.496(bcc Li, single vacancy)\n0.506 (BCC, unstrained GGA-PBE model)\n0.480 (BCC, experimental value cited in the paper)\n0.57 (BCC, earlier LDA calculation cited in the paper)\n0.53 (BCC, earlier LDA calculation cited in the paper)\n0.54 (BCC, earlier LDA calculation cited in the paper)\n0.52 (BCC, earlier LDA calculation cited in the paper)\n0.48 (BCC elemental reference, compiled value)\n0.61 / 0.60 (FCC vacancy, previous DFT, as cited in Table 1)\n0.62 / 0.62 / 0.62 / 0.62 / 0.61 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, DFT-PBE)\n0.48 (bcc)\n0.47 (bcc)\n0.44 (bcc)\n0.48(bcc)\n0.54 (bcc)\n0.52 (bcc)\n0.53 (bcc)\n0.48(bcc)\n0.65 (fcc)\n0.61 (fcc)\n0.62(fcc)\n0.62 (hcp)\n0.60 (hcp)\n0.61(hcp)\n0.494 (bcc)\n0.490 (bcc)\n0.497(bcc)",
+      "reference": "https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1103/PhysRevMaterials.3.013605, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.61343/jcm.v3i02.154, https://doi.org/10.1002/adma.202008081, https://mospace.umsystem.edu/bitstreams/a77e0b85-e195-40ce-b225-9bd8273b7bca/download, https://doi.org/10.1103/PhysRevMaterials.3.063601, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, https://doi.org/10.1016/j.jnucmat.2020.152253, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.mtla.2023.101718",
+      "prof_li": {
+        "data": "0.48/0.47/0.44/0.48(bcc),0.48(bcc),0.54/0.52/0.53/0.48(bcc),0.65/0.61/0.62(fcc),0.62/0.60/0.61(hcp),0.494/0.490/0.497(bcc),0.61/0.61/0.60(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://doi.org/10.1016/j.mtla.2023.101718,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "0.48 (bcc)\n0.47 (bcc)\n0.44 (bcc)\n0.48(bcc)\n0.54 (bcc)\n0.52 (bcc)\n0.53 (bcc)\n0.48(bcc)\n0.65 (fcc)\n0.61 (fcc)\n0.62(fcc)\n0.62 (hcp)\n0.60 (hcp)\n0.61(hcp)\n0.494 (bcc)\n0.490 (bcc)\n0.497(bcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 8,
+        "screenshots_linked": 13
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "0.5810(bcc Li, ⟨111⟩ dumbbell)/0.5823(bcc Li, ⟨111⟩ crowdion)/0.6437(bcc Li, ⟨110⟩ dumbbell)/0.7015(bcc Li, tetrahedral)/0.7888(bcc Li, ⟨100⟩ dumbbell)/0.7911(bcc Li, octahedral), 0.593(bcc bulk Li, ⟨111⟩ split dumbbell), 0.589(bcc Li, ⟨111⟩ split dumbbell)/0.646(bcc Li, ⟨110⟩ split dumbbell)/0.791(bcc Li, ⟨100⟩ split dumbbell)/0.793(bcc Li, octahedral interstitial)\n0.574 (bcc)\n0.546 (bcc)\n0.463(bcc)",
+      "reference": "https://doi.org/10.1103/PhysRevMaterials.3.013605, https://doi.org/10.1002/adma.202008081, https://mospace.umsystem.edu/bitstreams/a77e0b85-e195-40ce-b225-9bd8273b7bca/download, https://doi.org/10.1016/j.mtla.2023.101718",
+      "prof_li": {
+        "data": "0.574/0.546/0.463(bcc)",
+        "reference": "https://doi.org/10.1016/j.mtla.2023.101718",
+        "added_data": "0.574 (bcc)\n0.546 (bcc)\n0.463(bcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "0.0514(bcc Li, 1nn unrelaxed pair)/0.045(bcc Li, 2nn unrelaxed pair)\n0.95(1nn) (bcc)\n0.73(2nn) (bcc)\n0.96 (bcc)\n0.73 (bcc)\n0.64 (bcc)\n0.68(bcc-Ef)",
+      "reference": "https://doi.org/10.61343/jcm.v3i02.154, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "0.95(1nn)/0.73(2nn)//0.96/0.73//0.64/0.68(bcc-Ef)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "0.95(1nn) (bcc)\n0.73(2nn) (bcc)\n0.96 (bcc)\n0.73 (bcc)\n0.64 (bcc)\n0.68(bcc-Ef)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 6,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.16(Unstrained fcc Li)/0.15(fcc Li, 1% uniaxial tensile strain, hop perpendicular to strain)/0.17(fcc Li, 1% uniaxial tensile strain, hop parallel to strain)/0.14(fcc Li, 2% uniaxial tensile strain, hop perpendicular to strain)/0.17(fcc Li, 2% uniaxial tensile strain, hop parallel to strain)/0.12(fcc Li, 3% uniaxial tensile strain, hop perpendicular to strain)/0.18(fcc Li, 3% uniaxial tensile strain, hop parallel to strain)/0.11(fcc Li, 4% uniaxial tensile strain, hop perpendicular to strain)/0.17(fcc Li, 4% uniaxial tensile strain, hop parallel to strain)/0.10(fcc Li, 5% uniaxial tensile strain, hop perpendicular to strain)/0.18(fcc Li, 5% uniaxial tensile strain, hop parallel to strain), 0.13(fcc Li, nearest-neighbor hop)/0.10(hcp Li, basal-plane hop)/0.12(hcp Li, out-of-plane hop), 0.045(bcc bulk Li, single-vacancy hop), 0.086(bcc Li, single-vacancy hop)\n0.053 (BCC, unstrained GGA-PBE model)\n0.038 (BCC, experimental value cited in the paper)\n0.055 (BCC, earlier LDA calculation cited in the paper)\n0.038 (BCC elemental reference, compiled value)\n0.07 / 0.16 (FCC vacancy, previous DFT, as cited in Table 1)\n0.15 / 0.14 / 0.12 / 0.11 / 0.10 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P1, DFT-PBE/NEB)\n0.17 / 0.17 / 0.18 / 0.17 / 0.18 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P2, DFT-PBE/NEB)\n1.4e-5(bcc) [-E_f]\n3.6e-5(fcc) [-E_f]\n3.6e-5(hcp-ab) [-E_f]\n3.7e-5(hcp-c)[-E_f]\n0.05(bcc)\n0.07(fcc)\n0.11(hcp-ab)\n0.13(hcp-c)\n0.038(expt)",
+      "reference": "https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1002/adma.202008081, https://mospace.umsystem.edu/bitstreams/a77e0b85-e195-40ce-b225-9bd8273b7bca/download, https://doi.org/10.1103/PhysRevMaterials.3.063601, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+      "prof_li": {
+        "data": "1.4e-5(bcc)/3.6e-5(fcc)/3.6e-5(hcp-ab)/3.7e-5(hcp-c)[-E_f],0.05(bcc)/0.07(fcc)/0.11(hcp-ab)/0.13(hcp-c)/0.038(expt),0.038(bcc),0.16/0.07/0.16(fcc)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "1.4e-5(bcc) [-E_f]\n3.6e-5(fcc) [-E_f]\n3.6e-5(hcp-ab) [-E_f]\n3.7e-5(hcp-c)[-E_f]\n0.05(bcc)\n0.07(fcc)\n0.11(hcp-ab)\n0.13(hcp-c)\n0.038(expt)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 8
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "0.024(bcc bulk Li, ⟨111⟩ interstitial migration)\n1.7E-7(m^2 s-1)(bcc)",
+      "reference": "https://doi.org/10.1002/adma.202008081, https://doi.org/10.1016/j.mtla.2023.101718",
+      "prof_li": {
+        "data": "1.7E-7(m^2 s-1)(bcc)",
+        "reference": "https://doi.org/10.1016/j.mtla.2023.101718",
+        "added_data": "1.7E-7(m^2 s-1)(bcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "1.4e-5(bcc)/3.6e-5(fcc)/3.6e-5(hcp-ab)/3.7e-5(hcp-c)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "1.4e-5(bcc)/3.6e-5(fcc)/3.6e-5(hcp-ab)/3.7e-5(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "1.4e-5(bcc)/3.6e-5(fcc)/3.6e-5(hcp-ab)/3.7e-5(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 4,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "4.63372e28(Natural Li, reference mass density 0.534 g/cm³), 4.946e+28(fcc Li, calculated equilibrium structure)/4.941e+28(hcp Li, calculated equilibrium structure)\n4.633e+28 (Solid density used in the material table)\n4.63372e+28 (Material card at nominal mass density 0.534 g/cm³)\n4.633E22(bcc)\n3.44 (bcc) (bcc-a0-A)\n3.44 (bcc) (bcc-a0-A)\n3.37 (bcc) (bcc-a0-A)\n3.49(bcc-a0-A)",
+      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1006/adnd.2001.0861, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "4.633E22(bcc),3.44/3.44/3.37/3.49(bcc-a0-A)",
+        "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "4.633E22(bcc)\n3.44 (bcc) (bcc-a0-A)\n3.44 (bcc) (bcc-a0-A)\n3.37 (bcc) (bcc-a0-A)\n3.49(bcc-a0-A)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "19+-4(Elemental Li, orientation-averaged threshold)/9+-7(Elemental Li, minimum threshold)",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007",
+      "prof_li": {
+        "data": "19+-4",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "1.63 (Solid at 0 K and 1 atm, isolated ground-state neutral atom reference)\n1.56 (BCC Li, static lattice, positive atomization energy per atom)\n1.61 (FCC, relaxed elemental model)\n1.61 (HCP, relaxed elemental model)\n1.67 (BCC, experimental reference with zero-point correction)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Surface binding energy (eV)": {
+      "data": "1.67(Pure Li, TRIM.SP sputtering model input)",
+      "reference": "https://doi.org/10.1088/0029-5515/56/1/016022"
+    }
+  }
+}

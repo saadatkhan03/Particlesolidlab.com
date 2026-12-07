@@ -1,0 +1,124 @@
+{
+  "Rh": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "1.57 (FCC, relaxed elemental model)\n1.53 (HCP, relaxed elemental model)\n2.50 (FCC elemental reference, compiled value)\n1.65 (fcc)\n1.71 (fcc)\n2.11 (fcc)\n1.9(fcc)\n1.873(fcc)\n-2.73 (bcc)\n-2.34 (bcc)\n-2.51(bcc)\n2.06 (fcc)\n1.76 (fcc)\n2.01 (fcc)\n2.5(fcc)\n1.66 (hcp)\n1.40 (hcp)\n1.63(hcp)\n1.656 (fcc)\n1.477 (fcc)\n1.517-1.866(fcc)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, https://doi.org/10.1016/j.jnucmat.2020.152253, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
+      "prof_li": {
+        "data": "1.65/1.71/2.11/1.9(fcc),2.50(fcc),1.873(fcc),-2.73/-2.34/-2.51(bcc),2.06/1.76/2.01/2.5(fcc),1.66/1.40/1.63(hcp),1.656/1.477/1.517-1.866(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
+        "added_data": "1.65 (fcc)\n1.71 (fcc)\n2.11 (fcc)\n1.9(fcc)\n1.873(fcc)\n-2.73 (bcc)\n-2.34 (bcc)\n-2.51(bcc)\n2.06 (fcc)\n1.76 (fcc)\n2.01 (fcc)\n2.5(fcc)\n1.66 (hcp)\n1.40 (hcp)\n1.63(hcp)\n1.656 (fcc)\n1.477 (fcc)\n1.517-1.866(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 9,
+        "screenshots_linked": 10
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "6.735(fcc)",
+      "reference": "https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601",
+      "prof_li": {
+        "data": "6.735(fcc)",
+        "reference": "https://link.aps.org/doi/10.1103/PhysRevMaterials.5.013601",
+        "added_data": "6.735(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "3.40(1nn)/3.43(2nn)//3.46/3.54//4.25/4.31(fcc-Ef),4.725/3.994(fcc)",
+      "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
+      "prof_li": {
+        "data": "3.40(1nn)/3.43(2nn)//3.46/3.54//4.25/4.31(fcc-Ef),4.725/3.994(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
+        "added_data": "3.40(1nn)/3.43(2nn)//3.46/3.54//4.25/4.31(fcc-Ef),4.725/3.994(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 8,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "1.79 (FCC, relaxed elemental model)\n1.25 (HCP basal-plane hop, relaxed elemental model)\n1.47 (HCP out-of-plane hop, relaxed elemental model)\n1.50 (FCC elemental reference, compiled value)\n4.19(fcc) [-E_f]\n3.39(hcp-ab) [-E_f]\n3.49(hcp-c)[-E_f]\n1.94(fcc)\n1.56(hcp-ab)\n1.71(hcp-c)\n1.5(expt)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+      "prof_li": {
+        "data": "4.19(fcc)/3.39(hcp-ab)/3.49(hcp-c)[-E_f],1.94(fcc)/1.56(hcp-ab)/1.71(hcp-c)/1.5(expt),1.50(fcc)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub",
+        "added_data": "4.19(fcc) [-E_f]\n3.39(hcp-ab) [-E_f]\n3.49(hcp-c)[-E_f]\n1.94(fcc)\n1.56(hcp-ab)\n1.71(hcp-c)\n1.5(expt)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 4,
+        "screenshots_linked": 4
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "1.2e-2(fcc)/3.473e-3(hcp-ab)/3.854e-3(hcp-c)",
+      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "1.2e-2(fcc)/3.473e-3(hcp-ab)/3.854e-3(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "1.2e-2(fcc)/3.473e-3(hcp-ab)/3.854e-3(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "7.26246e+28 (Material card at nominal mass density 12.41 g/cm³)\n7.077e+28 (FCC, relaxed elemental model)\n7.052e+28 (HCP, relaxed elemental model)\n7.256E22(fcc)\n3.84 (fcc) (fcc-a0-A)\n3.84 (fcc) (fcc-a0-A)\n3.77 (fcc) (fcc-a0-A)\n3.80(fcc-a0-A)",
+      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "7.256E22(fcc),3.84/3.84/3.77/3.80(fcc-a0-A)",
+        "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "7.256E22(fcc)\n3.84 (fcc) (fcc-a0-A)\n3.84 (fcc) (fcc-a0-A)\n3.77 (fcc) (fcc-a0-A)\n3.80(fcc-a0-A)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "51 ± 10 (Averaged displacement threshold, estimated by the authors)",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007",
+      "prof_li": {
+        "data": "51+-10",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "5.75 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n5.63 (FCC, relaxed elemental model)\n5.59 (HCP, relaxed elemental model)\n5.78 (FCC, experimental reference with zero-point correction)\n5.22 (FCC, SCAN static lattice)\n5.65 (FCC, SCAN-L static lattice)\n6.8033(bcc)\n7.139(fcc)\n7.1052(hcp)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "6.8033(bcc)/7.139(fcc)/7.1052(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "6.8033(bcc)\n7.139(fcc)\n7.1052(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

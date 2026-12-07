@@ -1,0 +1,116 @@
+{
+  "Ti": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "1.970 (HCP α-Ti, 96-site cell at zero pressure)\n1.27 (HCP α-Ti, positron annihilation, Hashimoto et al.)\n1.55 (HCP α-Ti, Shestopal experimental estimate)\n1.94 (HCP α-Ti, isolated vacancy)\n1.976 (HCP α-Ti, pure host)\n1.98 (HCP α-Ti, PW91, 36-atom supercell)\n2.08 (HCP α-Ti, LDA, 36-atom supercell)\n2.14 (HCP α-Ti, PBEsol, 36-atom supercell)\n2.10 (HCP α-Ti, PBEsol, 72-atom supercell)\n2.74 (HCP α-Ti, Ti1, monovacancy, 0 K)\n1.78 (HCP α-Ti, Ti2, monovacancy, 0 K)\n1.73 (HCP α-Ti, Ti3, monovacancy, 0 K)\n1.95 (FCC, relaxed elemental model)\n2.06 (HCP, relaxed elemental model)\n1.97 / 2.13 (Elemental vacancy, compiled DFT values)\n1.87 (FCC vacancy, PBE calculation at zero strain)\n1.95 / 1.95 (FCC vacancy, previous DFT, as cited in Table 1)\n1.87 / 1.86 / 1.85 / 1.85 / 1.84 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, DFT-PBE)\n2.030 (HCP monovacancy, GGA-PBE)\n1.90 (hcp)\n1.99 (hcp)\n2.01 (hcp)\n1.55(hcp)\n-0.18 (bcc)\n-0.27 (bcc)\n2.82(bcc)\n2.06 (fcc)\n1.95 (fcc)\n2.07(fcc)\n2.07 (hcp)\n2.09 (hcp)\n2.16 (hcp)\n1.5(hcp)",
+      "reference": "https://doi.org/10.1080/14786430903019032, https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1063/1.4921780, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1146/annurev-matsci-071312-121626, https://doi.org/10.1016/j.pnsc.2019.02.007, https://doi.org/10.1103/qmfp-j51l, https://doi.org/10.1016/j.jnucmat.2020.152253, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "1.90/1.99/2.01/1.55(hcp),-0.18/-0.27/2.82(bcc),2.06/1.95/2.07(fcc),2.07/2.09/2.16/1.5(hcp),1.87/1.95/1.95(fcc)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "1.90 (hcp)\n1.99 (hcp)\n2.01 (hcp)\n1.55(hcp)\n-0.18 (bcc)\n-0.27 (bcc)\n2.82(bcc)\n2.06 (fcc)\n1.95 (fcc)\n2.07(fcc)\n2.07 (hcp)\n2.09 (hcp)\n2.16 (hcp)\n1.5(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 5,
+        "screenshots_linked": 12
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "2.13 (HCP α-Ti, octahedral (O))\n2.53 (HCP α-Ti, crowdion (C))\n2.48 (HCP α-Ti, split (S))\n2.25 (HCP α-Ti, basal octahedral (BO))\n2.45 (HCP α-Ti, basal split (BS), 97 atoms)\n2.168 (HCP α-Ti, O)\n2.176 (HCP α-Ti, T, initial configuration 2)\n3.190 (HCP α-Ti, T, initial configuration 3)\n1.913 (HCP α-Ti, BO)\n1.911 (HCP α-Ti, CB)\n2.514 (HCP α-Ti, CN)\n2.189 (HCP α-Ti, DC)\n2.084 (HCP α-Ti, DB)\n2.30 (HCP α-Ti, Ti1, octahedral interstitial, 0 K)\n2.30 (HCP α-Ti, Ti1, basal octahedral interstitial, 0 K)\n2.36 (HCP α-Ti, Ti1, basal split interstitial, 0 K)\n3.15 (HCP α-Ti, Ti1, split interstitial, 0 K)\n2.17 (HCP α-Ti, Ti2, octahedral interstitial, 0 K)\n2.28 (HCP α-Ti, Ti2, basal octahedral interstitial, 0 K)\n2.37 (HCP α-Ti, Ti2, basal split interstitial, 0 K)\n2.79 (HCP α-Ti, Ti2, split interstitial, 0 K)\n2.23 (HCP α-Ti, Ti3, octahedral interstitial, 0 K)\n2.29 (HCP α-Ti, Ti3, basal octahedral interstitial, 0 K)\n2.35 (HCP α-Ti, Ti3, basal split interstitial, 0 K)\n3.01 (HCP α-Ti, Ti3, split interstitial, 0 K)\n2.380 (HCP BO self-interstitial, GGA-PBE)\n2.520 (HCP O self-interstitial, GGA-PBE)\n2.560 (HCP BS self-interstitial, GGA-PBE)\n2.740 (HCP S self-interstitial, GGA-PBE)",
+      "reference": "https://doi.org/10.1080/14786430903019032, https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1103/qmfp-j51l"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "0.10 (HCP α-Ti, in-plane Dv1)\n0.12 (HCP α-Ti, out-of-plane Dv2)\n−0.32 (HCP α-Ti, basal-to-basal Dv3)\n3.65(1nn) (hcp)\n3.70(2nn) (hcp)\n3.80 (hcp)\n3.84 (hcp)\n3.84 (hcp)\n3.92(hcp-Ef)",
+      "reference": "https://doi.org/10.1080/14786430903019032, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "3.65(1nn)/3.70(2nn)//3.80/3.84//3.84/3.92(hcp-Ef)",
+        "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "3.65(1nn) (hcp)\n3.70(2nn) (hcp)\n3.80 (hcp)\n3.84 (hcp)\n3.84 (hcp)\n3.92(hcp-Ef)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 6,
+        "screenshots_linked": 0
+      }
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.413 (HCP α-Ti, basal jump)\n0.427 (HCP α-Ti, out-of-plane jump)\n0.44 (HCP α-Ti, PW91, basal jump)\n0.55 (HCP α-Ti, PW91, out-of-plane jump)\n0.33 (HCP α-Ti, LDA, basal jump)\n0.46 (HCP α-Ti, LDA, out-of-plane jump)\n0.40 (HCP α-Ti, PBEsol, basal jump)\n0.52 (HCP α-Ti, PBEsol, out-of-plane jump)\n0.72 ± 0.02 (HCP α-Ti, Ti1)\n0.30 ± 0.01 (BCC β-Ti, Ti1)\n0.49 ± 0.01 (HCP α-Ti, Ti2)\n0.24 ± 0.01 (BCC β-Ti, Ti2)\n0.41 ± 0.01 (HCP α-Ti, Ti3)\n0.24 ± 0.01 (BCC β-Ti, Ti3)\n0.19 ± 0.02 (BCC β-Ti, isolated vacancy, 1200–1600 K)\n0.13 ± 0.03 (Metastable BCC Ti model below about 1200 K, monovacancy)\n0.45 (FCC, relaxed elemental model)\n0.49 (HCP basal-plane hop, relaxed elemental model)\n0.59 (HCP out-of-plane hop, relaxed elemental model)\n0.47 / 0.61 (Elemental vacancy, compiled DFT values; B = basal, NB = nonbasal)\n0.44 (FCC vacancy, PBE calculation at zero strain)\n0.32 / 0.45 (FCC vacancy, previous DFT, as cited in Table 1)\n0.43 / 0.42 / 0.40 / 0.38 / 0.36 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P1, DFT-PBE/NEB)\n0.45 / 0.46 / 0.45 / 0.42 / 0.42 (FCC vacancy, 1%, 2%, 3%, 4%, 5% strain, path P2, DFT-PBE/NEB)\n2.48(fcc) [-E_f]\n2.76(hcp-ab) [-E_f]\n2.83(hcp-c)[-E_f]\n0.32(fcc)\n0.47(hcp-ab)\n0.57(hcp-c)\n0.45(fcc)",
+      "reference": "https://doi.org/10.1063/1.4921780, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1103/PhysRevB.83.224104, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1103/PhysRevLett.123.105501, https://doi.org/10.1038/s41524-026-02376-4, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1146/annurev-matsci-071312-121626, https://doi.org/10.1016/j.pnsc.2019.02.007, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "2.48(fcc)/2.76(hcp-ab)/2.83(hcp-c)[-E_f],0.32(fcc)/0.47(hcp-ab)/0.57(hcp-c),0.44/0.32/0.45(fcc)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://doi.org/10.1016/j.pnsc.2019.02.007",
+        "added_data": "2.48(fcc) [-E_f]\n2.76(hcp-ab) [-E_f]\n2.83(hcp-c)[-E_f]\n0.32(fcc)\n0.47(hcp-ab)\n0.57(hcp-c)\n0.45(fcc)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 6
+      }
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "≈0.20 (HCP α-Ti, octahedral to octahedral via basal octahedral along c)\n0.07 ± 0.01 (HCP α-Ti, Ti1)\n0.11 ± 0.01 (BCC β-Ti, Ti1)\n0.08 ± 0.01 (HCP α-Ti, Ti2)\n0.10 ± 0.01 (BCC β-Ti, Ti2)\n0.11 ± 0.01 (HCP α-Ti, Ti3)\n0.13 ± 0.01 (BCC β-Ti, Ti3)\n0.14 ± 0.03 (Metastable BCC Ti model below about 1200 K, single self-interstitial)",
+      "reference": "https://doi.org/10.1080/14786430903019032, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1063/1.4964654, https://doi.org/10.1038/s41524-026-02376-4"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "6.2e-8 (BCC β-Ti, isolated vacancy, 1200–1600 K)\n(3.0 ± 1.3)e-8 (Metastable BCC Ti model below about 1200 K, monovacancy)\n4.6e-5(fcc)\n1.00e-4(hcp-ab)\n1.02e-4(hcp-c)",
+      "reference": "https://doi.org/10.1103/PhysRevLett.123.105501, https://doi.org/10.1038/s41524-026-02376-4, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "4.6e-5(fcc)/1.00e-4(hcp-ab)/1.02e-4(hcp-c)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "4.6e-5(fcc)\n1.00e-4(hcp-ab)\n1.02e-4(hcp-c)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "(7.8 ± 2.8)e-8 (Metastable BCC Ti model below about 1200 K, single self-interstitial)",
+      "reference": "https://doi.org/10.1038/s41524-026-02376-4"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "6.2773e+28 (HCP α-Ti, LDA)\n5.9028e+28 (HCP α-Ti, PW91)\n5.8422e+28 (HCP α-Ti, PBE)\n5.6617e+28 (HCP α-Ti, experimental comparator, Ref. 58)\n5.5805e+28 (BCC β-Ti at 1800 K, AIMD)\n≈5.3677e+28 (BCC β-Ti at 1800 K, experimental extrapolation)\n5.712e+28 (Solid density used in the material table)\n5.67405e+28 (Material card at nominal mass density 4.51 g/cm³)\n5.797e+28 (FCC, relaxed elemental model)\n5.784e+28 (HCP, relaxed elemental model)\n5.681E22(hcp)\n2.92 (hcp) (hcp-a0-A)\n4.62 (hcp) (hcp-a0-A)\n2.92 (hcp) (hcp-a0-A)\n4.63 (hcp) (hcp-a0-A)\n2.86 (hcp) (hcp-a0-A)\n4.52 (hcp) (hcp-a0-A)\n2.95 (hcp) (hcp-a0-A)\n4.68(hcp-a0-A)",
+      "reference": "https://doi.org/10.1038/s41524-018-0068-9, https://doi.org/10.1038/s41524-026-02376-4, https://doi.org/10.1038/s41524-026-02376-4, https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "prof_li": {
+        "data": "5.681E22(hcp),2.92/4.62//2.92/4.63//2.86/4.52//2.95/4.68(hcp-a0-A)",
+        "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
+        "added_data": "5.681E22(hcp)\n2.92 (hcp) (hcp-a0-A)\n4.62 (hcp) (hcp-a0-A)\n2.92 (hcp) (hcp-a0-A)\n4.63 (hcp) (hcp-a0-A)\n2.86 (hcp) (hcp-a0-A)\n4.52 (hcp) (hcp-a0-A)\n2.95 (hcp) (hcp-a0-A)\n4.68(hcp-a0-A)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 9,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "21 ± 1 (High-purity HCP α-Ti, 0.3–0.5 MeV incident electrons)\n30 ± 2 (High-purity HCP α-Ti, 0.5–2.5 MeV incident electrons)\n30 ± 6 (Averaged displacement threshold, adopted by the authors)\n20.8 (HCP; orientation-averaged electron-displacement threshold)\n30\n30",
+      "reference": "https://doi.org/10.1016/S0022-3115(99)00109-9, https://doi.org/10.1016/j.nucet.2017.08.007, https://doi.org/10.1016/B978-0-08-056033-5.00001-X, http://dx.doi.org/10.1016/j.nucet.2017.08.007, https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub, http://materials.springer.com/lb/docs/sm_lbs_978-3-540-48128-7_13, 16 metals-The Displacement of Atoms",
+      "prof_li": {
+        "data": "30+-6,20.8,30,30",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007,https://www.sciencedirect.com/science/article/pii/B9780128035818000011?via%3Dihub,http://materials.springer.com/lb/docs/sm_lbs_978-3-540-48128-7_13,16 metals-The Displacement of Atoms",
+        "added_data": "30\n30",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 2,
+        "screenshots_linked": 2
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "5.346 (HCP α-Ti, Ti1, 0 K)\n5.247 (HCP α-Ti, Ti2, 0 K)\n5.402 (HCP α-Ti, Ti3, 0 K)\n4.85 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n5.43 (FCC, relaxed elemental model)\n5.49 (HCP, relaxed elemental model)\n4.88 (HCP, experimental reference with zero-point correction)\n4.92 (HCP, SCAN static lattice)\n4.83 (HCP, SCAN-L static lattice)\n7.7002(bcc)\n7.7498(fcc)\n.8069(hcp)",
+      "reference": "https://doi.org/10.1063/1.4964654, https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "prof_li": {
+        "data": "7.7002(bcc)/7.7498(fcc)/.8069(hcp)",
+        "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
+        "added_data": "7.7002(bcc)\n7.7498(fcc)\n.8069(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 3,
+        "screenshots_linked": 0
+      }
+    },
+    "Surface binding energy (eV)": {
+      "data": "4.89 (Elemental Ti target, Ti self-ion sputtering at normal incidence)\n4.84 (Ti target surface binding parameter in SDTrimSP)",
+      "reference": "https://pure.mpg.de/rest/items/item_2140248/component/file_2140247/content, https://doi.org/10.1016/j.nimb.2016.08.017"
+    }
+  }
+}

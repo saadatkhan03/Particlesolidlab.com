@@ -1,0 +1,84 @@
+{
+  "B": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "4.7(α-rhombohedral B, monovacancy, dilute extrapolation)/4.86(α-rhombohedral B, polar site, 12-site primitive cell)/4.86(α-rhombohedral B, equatorial site, 12-site primitive cell)/4.77(α-rhombohedral B, polar site, 36-site conventional cell)/4.77(α-rhombohedral B, equatorial site, 36-site conventional cell), 0.84(α-tetragonal B, missing B from a 4c site)\n-8.49 (bcc)\n-5.02 (bcc)\n-4.85(bcc)\n-3.41 (fcc)\n-3.20 (fcc)\n-2.72(fcc)\n-2.26 (hcp)\n-2.55 (hcp)\n-2.36(hcp)",
+      "reference": "https://doi.org/10.1088/1742-6596/176/1/012004, https://doi.org/10.1103/PhysRevB.93.104101, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "-8.49/-5.02/-4.85(bcc),-3.41/-3.20/-2.72(fcc),-2.26/-2.55/-2.36(hcp)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "-8.49 (bcc)\n-5.02 (bcc)\n-4.85(bcc)\n-3.41 (fcc)\n-3.20 (fcc)\n-2.72(fcc)\n-2.26 (hcp)\n-2.55 (hcp)\n-2.36(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 9
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "6.3(α-rhombohedral B, O-site self-interstitial, dilute extrapolation)/6.90(α-rhombohedral B, O-site self-interstitial, 12-site primitive cell)/6.54(α-rhombohedral B, O-site self-interstitial, 36-site conventional cell), 0.50(α-tetragonal B, additional B in 2×4c + 8h configuration)/1.10(α-tetragonal B, additional B in 3×4c configuration)/1.04(α-tetragonal B, additional B in 2×4c + 8i configuration)",
+      "reference": "https://doi.org/10.1088/1742-6596/176/1/012004, https://doi.org/10.1103/PhysRevB.93.104101"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "0.24(α-tetragonal B, 4c occupancy, DFT-GGA, finite-cell estimate)/-0.08(α-tetragonal B, 4c occupancy, DFT-LDA, finite-cell estimate)",
+      "reference": "https://doi.org/10.1103/PhysRevB.93.104101"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "0.22(α-tetragonal B, 4c occupancy, DFT-GGA, finite-cell estimate)/0.22(α-tetragonal B, 4c occupancy, DFT-LDA, finite-cell estimate)",
+      "reference": "https://doi.org/10.1103/PhysRevB.93.104101"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "0.25(β-rhombohedral B, B16 → B16 interstitial-site hop)/0.5(β-rhombohedral B, B19 → B20 interstitial-site hop)",
+      "reference": "https://doi.org/10.1103/PhysRevB.81.020102"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "1.303465e29(Natural B, reference mass density 2.34 g/cm³), 1.370e+29(α-rhombohedral B, experimental mass density), 1.309e+29(β-rhombohedral B, 106-atom hR111 occupancy model)/1.321e+29(β-rhombohedral B, 107-atom hR141 occupancy model)/1.323e+29(β-rhombohedral B, 108-atom hR141 occupancy model), 1.4108e+29(γ-B₂₈ after quench, measured at ambient conditions)\n1.32e+29 (Solid density used in the material table)\n1.303465e+29 (Material card at nominal mass density 2.34 g/cm³)\n1.309E23(rhomb)",
+      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1088/1742-6596/176/1/012004, https://doi.org/10.1103/PhysRevB.77.064113, https://doi.org/10.1038/nature07736, https://doi.org/10.1006/adnd.2001.0861, Reference",
+      "prof_li": {
+        "data": "1.309E23(rhomb)",
+        "reference": "Reference",
+        "added_data": "1.309E23(rhomb)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "46+-9(Elemental B, orientation-averaged threshold estimate)/19+-5(Elemental B, minimum threshold estimate)",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007",
+      "prof_li": {
+        "data": "46+-9",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "5.81 (Solid at 0 K and 1 atm, isolated ground-state neutral atom reference)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70"
+    },
+    "Surface binding energy (eV)": {
+      "data": "5.14(Elemental B surface, deuterium bombardment)/5.15(Elemental B surface, boron self-bombardment)",
+      "reference": "https://doi.org/10.1039/D5RA05589J"
+    }
+  }
+}

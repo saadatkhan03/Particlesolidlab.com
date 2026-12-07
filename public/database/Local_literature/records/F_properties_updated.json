@@ -1,0 +1,68 @@
+{
+  "F": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "6.286e+28(Pure solid α-F₂ at 10 K)/5.743e+28(Pure solid β-F₂ at 48 K), 5.403e+28(Saturated liquid F₂, 53.4811 K and 0.00025 MPa)/6.9e+23(Saturated vapor F₂, 53.4811 K and 0.00025 MPa)/5.365e+28(Saturated liquid F₂, 55.572 K)/4.763e+28(Saturated liquid F₂, 84.950 K and 0.101325 MPa)/1.785e+26(Saturated vapor F₂, 84.950 K and 0.101325 MPa), 5.38e25(Fluorine gas reference, assigned mass density 0.001696 g/cm³)\n5.008e+25 (Diatomic gas, 20 °C and 1 atm)\n4.777e+28 (Cryogenic liquid at normal boiling point)\n5.38e+25 (Material card at nominal mass density 0.001696 g/cm³)\n5.368E22",
+      "reference": "https://doi.org/10.1002/chem.201805298, https://doi.org/10.6028/NBS.TN.392, https://doi.org/10.2172/1323135, https://doi.org/10.1006/adnd.2001.0861, Reference",
+      "prof_li": {
+        "data": "5.368E22",
+        "reference": "Reference",
+        "added_data": "5.368E22",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "0.0904(Solid α-F₂, calculated molecular crystal cohesion, eV per F₂ molecule)/0.0865(Solid α-F₂, molecular crystal cohesion extrapolated to 0 K, eV per F₂ molecule)",
+      "reference": "https://doi.org/10.1002/chem.201805300"
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

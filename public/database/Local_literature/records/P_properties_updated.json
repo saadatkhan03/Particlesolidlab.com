@@ -1,0 +1,84 @@
+{
+  "P": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "1.42(Monolayer black phosphorus (phosphorene), neutral (5|9) monovacancy)/0.97(Bilayer black phosphorus, neutral (5|9) monovacancy facing vacuum), 1.81(Monolayer black phosphorus (phosphorene), neutral (5|9) monovacancy), 1.65(Monolayer black phosphorus (phosphorene), neutral relaxed (5|9) monovacancy)\n0.47 (bcc)\n-0.05 (bcc)\n0.52(bcc)\n-0.56 (fcc)\n-0.91 (fcc)\n-0.76(fcc)\n-0.05 (hcp)\n-1.12 (hcp)\n-0.05(hcp)",
+      "reference": "https://doi.org/10.1103/PhysRevMaterials.4.054004, https://doi.org/10.1039/C8NR06640J, https://doi.org/10.1021/acs.jpcc.3c05713, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "0.47/-0.05/0.52(bcc),-0.56/-0.91/-0.76(fcc),-0.05/-1.12/-0.05(hcp)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "0.47 (bcc)\n-0.05 (bcc)\n0.52(bcc)\n-0.56 (fcc)\n-0.91 (fcc)\n-0.76(fcc)\n-0.05 (hcp)\n-1.12 (hcp)\n-0.05(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 9
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "1.63(Monolayer black phosphorus (phosphorene), neutral P self-interstitial)/1.45(Bilayer black phosphorus, neutral P self-interstitial), 1.91(Monolayer black phosphorus (phosphorene), P self-interstitial)",
+      "reference": "https://doi.org/10.1103/PhysRevMaterials.4.054004, https://doi.org/10.1039/C8NR06640J"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "2.11(Monolayer black phosphorus (phosphorene), (5|7|5|7) vacancy pair relative to two (5|9) vacancies)/1.92(Monolayer black phosphorus (phosphorene), (5|8|5)-A vacancy pair relative to two (5|9) vacancies), ≈1.9(Monolayer black phosphorus (phosphorene), (5|8|5) vacancy pair compared with two separated (5|9) monovacancies)",
+      "reference": "https://doi.org/10.1039/C8NR06640J, https://doi.org/10.1021/acs.jpcc.3c05713"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.25(Monolayer black phosphorus (phosphorene), neutral zigzag vacancy hop, first step)/0.44(Monolayer black phosphorus (phosphorene), neutral zigzag vacancy hop, rate-limiting step), 0.13(Monolayer black phosphorus (phosphorene), zigzag rotation)/0.30(Monolayer black phosphorus (phosphorene), zigzag mirror)/0.39(Monolayer black phosphorus (phosphorene), armchair path)/0.09(Monolayer black phosphorus (phosphorene), zigzag rotation)/0.25(Monolayer black phosphorus (phosphorene), zigzag mirror), <0.1(Bilayer black phosphorus, vacancy between a surface site and an inner site)",
+      "reference": "https://doi.org/10.1039/C8NR06640J, https://doi.org/10.1021/acs.jpcc.3c05713, https://doi.org/10.1038/srep14165"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "5.2549e+28(Orthorhombic black phosphorus, 293 K)/3.8476e+28(β-white phosphorus (P₄), 88 K)/4.6083e+28(Fibrous red phosphorus, 293(2) K)/4.5872e+28(Violet phosphorus (Hittorf’s phosphorus), room temperature), 3.558e+28(α-white phosphorus (P₄), 100 K, crystallographic density)/3.811e+28(δ-white phosphorus (P₄), 100 K, crystallographic density), 3.53857e28(Elemental phosphorus reference, mass density 1.82 g/cm³, allotrope unspecified by report)\n4.277e+28 (Solid density used in the material table)\n3.53857e+28 (Material card at nominal mass density 1.82 g/cm³)\n3.542E22(complex)",
+      "reference": "https://doi.org/10.1038/s41467-020-19168-z, https://doi.org/10.1107/S2052252523009247, https://doi.org/10.2172/1323135, https://doi.org/10.1006/adnd.2001.0861, Reference",
+      "prof_li": {
+        "data": "3.542E22(complex)",
+        "reference": "Reference",
+        "added_data": "3.542E22(complex)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "10 ± 4(Elemental phosphorus, estimated minimum displacement threshold)/20 ± 5(Elemental phosphorus, estimated orientation-averaged displacement threshold), ≈6(Monolayer black phosphorus (phosphorene), pristine sheet, modeled knock-on threshold)",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007, https://doi.org/10.1039/C6NR00179C",
+      "prof_li": {
+        "data": "20+-5",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "3.66(Orthorhombic black phosphorus, bulk cohesive energy per atom)/3.43(Orthorhombic black phosphorus, bulk cohesive energy per atom)",
+      "reference": "https://doi.org/10.1038/srep23151"
+    },
+    "Surface binding energy (eV)": {
+      "data": "5.07(Monolayer black phosphorus (phosphorene), lattice P atom removed to vacuum leaving a relaxed (5|9) vacancy)",
+      "reference": "https://doi.org/10.1039/C8NR06640J"
+    }
+  }
+}

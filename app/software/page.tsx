@@ -86,7 +86,7 @@ export default function SoftwarePage() {
           <SectionIntro
             eyebrow="Research database"
             title="Defect Property Database (DPDB)"
-            text="Explore literature-supported defect and elemental properties for Fe, Mo and W, with method and condition labels, DOI references, and available source page images. The original JSON records remain downloadable for simulation workflows."
+            text="Explore the Defect Property Database across all 118 elements. Research entries are available for 99 elements; each element page shows property counts, reported conditions, source links, and available source-page images. Merged JSON records remain downloadable for simulation workflows."
           />
           <div className="button-row">
             <a className="button button-primary" href="/database/">
@@ -96,8 +96,8 @@ export default function SoftwarePage() {
           <p className="content-notice">
             This is a developing research resource. Values from different
             structures, models, temperatures and definitions are not
-            interchangeable. Fe legacy fields still require additional
-            scientific review; blank fields mean no verified value is present.
+            interchangeable. Image evidence and manual verification are shown
+            separately; blank fields mean no research value has been added.
           </p>
         </div>
       </section>

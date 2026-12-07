@@ -424,32 +424,44 @@ research project.
 
 For a local preview, open the research folder's `localhost.html`, not
 `Preview_sources/preview_template.html` (an unbuilt source file). The generated
-preview embeds Fe, Mo and W values so element tiles work even when opened
-directly from disk. Review pages retain horizontally scrollable tables on
-narrow screens.
+preview embeds the current research records. The public table links to one
+consistent element page for each of the 118 elements. At the December 2026
+refresh, 99 elements have research entries; 19 have intentionally empty
+research sections. Those empty pages use `noindex` and are omitted from the
+sitemap until values are added.
 
 To refresh the website after checking new values and evidence in the research
-folder, run these commands from that folder:
+folder, run the preview builder there:
 
 ```sh
-python3 Preview_sources/style_reviews.py
 python3 Preview_sources/build_preview.py
-python3 Preview_sources/export_for_website.py /Users/saadatkhan/Documents/PostDoc/My_Website/Saadat_Khan_Website/public/database
 ```
 
-Then run `npm run build:github` in the website folder. The export copies the
-review pages, JSON and audit files, and only the evidence screenshots linked
-beside values. It converts those screenshots to smaller WebP images. No
-research PDFs or ZIP archives are included.
+From the website repository, run:
 
-The current source-image links cover Mo and W. Fe has no `Fe/evidence/`
-screenshots yet, so its review retains citations and source pages without an
-image button. Verify permission or a compatible licence for each image before
-publishing new evidence.
+```sh
+python3 scripts/export-dpdb.py /Users/saadatkhan/Documents/PostDoc/Literature/Database_elemental_Properties_json
+npm run build:github
+```
 
-When adding another element, first add its original JSON and review/audit files
-to the research folder. Then update the element-file mapping in
-`Preview_sources/build_preview.py`, the `records` mapping in
-`Preview_sources/preview_template.html`, and the export list in
-`Preview_sources/export_for_website.py`. Rebuild and verify the new tile, its
-review link, JSON download, and screenshot links before publication.
+The exporter needs Python Pillow (`python3 -m pip install Pillow` if missing).
+It reads the 118-element catalog and screenshot manifest, generates the same
+14-property coverage layout for each element, copies the merged JSON downloads,
+and converts linked evidence screenshots to WebP. It does not copy any paper
+PDFs or ZIP archives. The original research JSON files are not modified by
+the website exporter. The generated `covered-elements.json` powers the sitemap;
+only data-bearing element pages are listed there. Preserve the old Fe/Mo/W
+review URLs for existing citations and links.
+
+Each reported research value keeps its source-specific condition and citation.
+The page reports source-image availability separately from Prof. Li's manual
+verification. Values with neither are labeled evidence pending, not verified.
+Confirm permission or a compatible licence for any newly added screenshot
+before running the export for public deployment.
+
+When adding records to another element, update the research source and its
+`Evidence_audit/manifest.json` first. If the source preview builder needs a
+new original JSON file, update its element mapping there. Rebuild the preview,
+rerun the exporter, and check the element tile, counts, download, screenshot
+links, and sitemap before publication. Do not edit generated public files by
+hand; they will be replaced at the next export.

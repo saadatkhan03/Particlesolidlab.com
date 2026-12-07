@@ -1,0 +1,84 @@
+{
+  "S": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "2.23(Orthorhombic α-S₈, negative S₇⁻ single vacancy at the model Fermi level of 2.5 eV)/2.25(Orthorhombic α-S₈, positive S₇⁺ single vacancy at the model Fermi level of 2.5 eV)/≈0.25(Orthorhombic α-S₈, neutral S₇ single vacancy)\n0.05 (bcc)\n0.34 (bcc)\n-0.09(bcc)\n-3.13 (fcc)\n-0.27 (fcc)\n-0.07(fcc)\n0.38 (hcp)\n0.14 (hcp)\n0.36(hcp)",
+      "reference": "https://doi.org/10.1021/acs.chemmater.7b04618, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "prof_li": {
+        "data": "0.05/0.34/-0.09(bcc),-3.13/-0.27/-0.07(fcc),0.38/0.14/0.36(hcp)",
+        "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+        "added_data": "0.05 (bcc)\n0.34 (bcc)\n-0.09(bcc)\n-3.13 (fcc)\n-0.27 (fcc)\n-0.07(fcc)\n0.38 (hcp)\n0.14 (hcp)\n0.36(hcp)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 9
+      }
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "2.23(Orthorhombic α-S₈, positive S₉⁺ single self-interstitial at the model Fermi level of 2.5 eV)/≈0.55(Orthorhombic α-S₈, neutral S₉ single self-interstitial)",
+      "reference": "https://doi.org/10.1021/acs.chemmater.7b04618"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "≈0.3(Orthorhombic α-S₈, neutral S₆ pair relative to two isolated neutral S₇ defects)",
+      "reference": "https://doi.org/10.1021/acs.chemmater.7b04618"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "≈0.1(Orthorhombic α-S₈, neutral S₁₀ pair relative to two isolated neutral S₉ defects)",
+      "reference": "https://doi.org/10.1021/acs.chemmater.7b04618"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.55(Orthorhombic α-S₈, S₇⁻ single vacancy hop between adjacent rings)/1.20(Orthorhombic α-S₈, S₇⁺ single vacancy hop between adjacent rings)",
+      "reference": "https://doi.org/10.1021/acs.chemmater.7b04618"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "1.62(Orthorhombic α-S₈, S₉⁺ single self-interstitial hop between adjacent rings)",
+      "reference": "https://doi.org/10.1021/acs.chemmater.7b04618"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "3.88770e28(Elemental sulfur reference, mass density 2.070 g/cm³, allotrope unspecified by report), 3.8827e28(Orthorhombic α-S₈, ambient-pressure crystal)/3.65e28(Monoclinic β-S₈, temperature unspecified in table), 4.0129e28(Orthorhombic α-S₈, 90 K)\n3.756e+28 (Solid density used in the material table)\n3.8877e+28 (Material card at nominal mass density 2.070 g/cm³)\n3.885E22(orth)",
+      "reference": "https://doi.org/10.2172/1323135, https://pubs.usgs.gov/tei/830/report.pdf, https://doi.org/10.2116/xraystruct.36.1, https://doi.org/10.1006/adnd.2001.0861, Reference",
+      "prof_li": {
+        "data": "3.885E22(orth)",
+        "reference": "Reference",
+        "added_data": "3.885E22(orth)",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "10 ± 3(Elemental sulfur, estimated minimum threshold)/20 ± 4(Elemental sulfur, estimated orientation-averaged threshold)",
+      "reference": "https://doi.org/10.1016/j.nucet.2017.08.007",
+      "prof_li": {
+        "data": "20+-4",
+        "reference": "http://dx.doi.org/10.1016/j.nucet.2017.08.007",
+        "added_data": "",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 0,
+        "screenshots_linked": 1
+      }
+    },
+    "Bulk binding energy (eV)": {
+      "data": "2.847(Orthorhombic α-S₈, 0 K standard atomization enthalpy to monatomic sulfur gas)/2.871(Orthorhombic α-S₈, 298.15 K standard atomization enthalpy to monatomic sulfur gas)",
+      "reference": "https://janaf.nist.gov/pdf/JANAF-FourthEd-1998-Sulfur.pdf"
+    },
+    "Surface binding energy (eV)": {
+      "data": "0.100(Low-temperature condensed elemental sulfur, atomic sulfur (S) ejecta under 44 keV Ar⁺ bombardment)",
+      "reference": "https://gymarkiv.sdu.dk/MFM/kdvs/mfm%2040-49/mfm-43.pdf#page=446"
+    }
+  }
+}

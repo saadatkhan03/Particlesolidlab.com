@@ -1,0 +1,68 @@
+{
+  "Ar": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "0.08231 (FCC solid argon, Glyde, two-body approximation)\n0.09098 (FCC solid argon, Glyde and Venables, two-body 12–6 approximation)\n0.07820 (FCC solid argon, Burton, relaxed two-body static lattice at 0 K)\n0.08253 (FCC solid argon, Burton, with zero-point motion)\n0.07755 (FCC solid argon, Burton, with zero-point and triple-dipole effects)\n0.06195 (FCC solid argon, Burton, also including Jansen forces)\n0.07842 (FCC solid argon, Bennett and Alder, hard-sphere model at melting density)\n0.08968 (FCC solid argon, Squire and Hoover, Monte Carlo two-body potential)\n0.08855 (FCC solid argon, Mukherjee, quasi-thermodynamic triple-point estimate)\n0.08725 (FCC solid argon, Burton and Jura, relaxed static lattice)\n0.07547 (FCC solid argon, Druger, long-range non-pairwise interactions, static unrelaxed lattice)\n0.01 (FCC, relaxed elemental model)",
+      "reference": "https://doi.org/10.2172/4365972, https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "0.00871 (FCC solid argon, vacancy pair)",
+      "reference": "https://doi.org/10.2172/4365972"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "0.06 (FCC, relaxed elemental model)",
+      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "2.69e25 (Gas reference with nominal mass density 0.0017837 g/cm³)\n2.505e+25 (Gas reference)\n2.104e+28 (Liquid at normal boiling point)\n2.632e28 (FCC Ar at 0 K and ambient reference pressure)\n2.670e28 (FCC Ar, low-temperature reference)\n2.67e28 (Solid Ar at 6 K)\n2.590e28 (Model FCC Ar at equilibrium)\n2.670e28 (FCC Ar, reference experimental equilibrium lattice constant)\n2.69e+25 (Material card at nominal mass density 0.0017837 g/cm³)\n2.222e+28 (FCC, relaxed elemental model)\n2.488E22",
+      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.1038/s41598-021-93995-y, https://backend.orbit.dtu.dk/ws/portalfiles/portal/53858874/ris_r_591.pdf#page=120, https://doi.org/10.1088/1367-2630/ac5c19, https://doi.org/10.1088/1367-2630/16/1/015018, Reference",
+      "prof_li": {
+        "data": "2.488E22",
+        "reference": "Reference",
+        "added_data": "2.488E22",
+        "manual_verification": "Manually verified by Prof. Li",
+        "evidence_pending": 1,
+        "screenshots_linked": 0
+      }
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "0.080 (Solid argon at 0 K and 1 atm, isolated neutral atom reference)\n0.02 (FCC, relaxed elemental model)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018"
+    },
+    "Surface binding energy (eV)": {
+      "data": "0.080 (Solid Ar at 0 K, effective sputtering input)",
+      "reference": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/53858874/ris_r_591.pdf#page=120"
+    }
+  }
+}
