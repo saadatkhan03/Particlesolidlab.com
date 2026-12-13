@@ -1,8 +1,8 @@
 {
   "Ac": {
     "Formation energy of single vacancy (eV)": {
-      "data": "1.26 (FCC, relaxed elemental model)\n1.46 (fcc)\n1.49 (fcc)\n1.45(fcc)\n1.69 (bcc)\n-1.25 (bcc)\n1.81(bcc)\n1.48 (fcc)\n1.45 (fcc)\n1.50(fcc)\n1.56 (hcp)\n1.45 (hcp)\n1.57(hcp)\n0.872 (fcc)\n-0.447 (fcc)\n1.103-1.275 (fcc)\n1.26(fcc)",
-      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.jnucmat.2020.152253, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
+      "data": "1.685423 (BCC modeled reference lattice; LDA)\n-1.251851 (BCC modeled reference lattice; PBE)\n1.813590 (BCC modeled reference lattice; PBEsol)\n1.483297 (FCC modeled reference lattice; LDA)\n1.447404 (FCC modeled reference lattice; PBE)\n1.503790 (FCC modeled reference lattice; PBEsol)\n1.562123 (HCP modeled reference lattice; LDA)\n1.447316 (HCP modeled reference lattice; PBE)\n1.572439 (HCP modeled reference lattice; PBEsol)\n1.26 (FCC, relaxed elemental model)\n1.46 (fcc)\n1.49 (fcc)\n1.45(fcc)\n1.69 (bcc)\n-1.25 (bcc)\n1.81(bcc)\n1.48 (fcc)\n1.45 (fcc)\n1.50(fcc)\n1.56 (hcp)\n1.45 (hcp)\n1.57(hcp)\n0.872 (fcc)\n-0.447 (fcc)\n1.103-1.275 (fcc)\n1.26(fcc)",
+      "reference": "https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.jnucmat.2020.152253, http://dx.doi.org/10.1016/j.actamat.2016.02.031, https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
       "prof_li": {
         "data": "1.46/1.49/1.45(fcc),1.69/-1.25/1.81(bcc),1.48/1.45/1.50(fcc),1.56/1.45/1.57(hcp),0.872/-0.447/1.103-1.275/1.26(fcc)",
         "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,https://linkinghub.elsevier.com/retrieve/pii/S0921452622001272",
@@ -33,15 +33,15 @@
       "reference": "Reference"
     },
     "Migration energy of single vacancy (eV)": {
-      "data": "0.45 (FCC, relaxed elemental model)\n1.92(fcc) [-E_f]\n1.97(hcp-ab) [-E_f]\n2.07(hcp-c)[-E_f]\n0.34(fcc)\n0.26(hcp-ab)\n0.40(hcp-c)",
-      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "data": "0.343480 (FCC modeled reference lattice; PBEsol)\n0.263700 (HCP-AB modeled reference lattice; PBEsol)\n0.403850 (HCP-C modeled reference lattice; PBEsol)\n0.45 (FCC, relaxed elemental model)\n1.92(fcc) [-E_f]\n1.97(hcp-ab) [-E_f]\n2.07(hcp-c)[-E_f]\n0.34(fcc)\n0.26(hcp-ab)\n0.40(hcp-c)",
+      "reference": "https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1088/1367-2630/16/1/015018, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
       "prof_li": {
         "data": "1.92(fcc)/1.97(hcp-ab)/2.07(hcp-c)[-E_f],0.34(fcc)/0.26(hcp-ab)/0.40(hcp-c)",
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
         "added_data": "1.92(fcc) [-E_f]\n1.97(hcp-ab) [-E_f]\n2.07(hcp-c)[-E_f]\n0.34(fcc)\n0.26(hcp-ab)\n0.40(hcp-c)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 3,
-        "screenshots_linked": 3
+        "evidence_pending": 0,
+        "screenshots_linked": 6
       }
     },
     "Migration energy of single interstitial (eV)": {
@@ -56,8 +56,8 @@
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
         "added_data": "6.2e-5(fcc)/2.25e-4(hcp-ab)/2.95e-4(hcp-c)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 3,
-        "screenshots_linked": 0
+        "evidence_pending": 0,
+        "screenshots_linked": 3
       }
     },
     "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
@@ -73,15 +73,15 @@
       "reference": "Reference"
     },
     "Atomic density (atom m^-3)": {
-      "data": "2.204e+28 (FCC, relaxed elemental model)\n2.666e+28 (α phase, FCC, atmospheric pressure)\n2.653E22(fcc)\n5.66 (fcc) (fcc-a0-A)\n5.67 (fcc) (fcc-a0-A)\n5.46 (fcc) (fcc-a0-A)\n5.31(fcc-a0-A)",
-      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-056033-5.00008-2, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "data": "2.6530e+28 (Actinium nominal SRIM input)\n2.2705e+28 (FCC actinium, 0 GPa and 0 K)\n2.1515e+28 (FCC actinium, 0 GPa, EMTO)\n2.2725e+28 (FCC actinium, 0 GPa, FPLMTO without zero-point pressure)\n2.6701e+28 ± 1.5e+26 (Elemental FCC actinium; diffraction sample)\n2.1889e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n2.1945e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n2.1991e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n2.204e+28 (FCC, relaxed elemental model)\n2.666e+28 (α phase, FCC, atmospheric pressure)\n2.653E22(fcc)\n5.66 (fcc) (fcc-a0-A)\n5.67 (fcc) (fcc-a0-A)\n5.46 (fcc) (fcc-a0-A)\n5.31(fcc-a0-A)",
+      "reference": "https://github.com/skowrons94/LunaSRIM/blob/14986d2ad99b505a1a5c51a47b4ffe898eef943b/lunasrim/data/ATOMDATA, https://doi.org/10.1063/1.4963086, https://doi.org/10.1063/1.4963086, https://doi.org/10.1063/1.4963086, https://doi.org/10.2172/4397640, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/B978-0-08-056033-5.00008-2, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
       "prof_li": {
         "data": "2.653E22(fcc),5.66/5.67/5.46/5.31(fcc-a0-A)",
         "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
         "added_data": "2.653E22(fcc)\n5.66 (fcc) (fcc-a0-A)\n5.67 (fcc) (fcc-a0-A)\n5.46 (fcc) (fcc-a0-A)\n5.31(fcc-a0-A)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 5,
-        "screenshots_linked": 0
+        "evidence_pending": 4,
+        "screenshots_linked": 1
       }
     },
     "Displacement energy (eV)": {

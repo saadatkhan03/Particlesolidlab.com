@@ -1,0 +1,60 @@
+{
+  "Ds": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "5.63e+28 (Calculated equilibrium bcc solid at zero pressure)\n5.52e+28 (Elemental bulk Ds, DFT)\n5.52e+28 (Elemental bulk Ds, DFT + spin-orbit coupling)\n5.38e+28 (Elemental bulk Ds, exact exchange for correlated electrons (EECE))\n5.35e+28 (Elemental bulk Ds, EECE + spin-orbit coupling)\n5.5112e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n5.5175e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)",
+      "reference": "https://kth.diva-portal.org/smash/get/diva2:606386/FULLTEXT01.pdf, https://doi.org/10.1016/j.ssc.2014.10.025, https://doi.org/10.1016/j.ssc.2014.10.025, https://doi.org/10.1016/j.ssc.2014.10.025, https://doi.org/10.1016/j.ssc.2014.10.025, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/j.cpc.2023.109002"
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "3.9 (Elemental bulk Ds, DFT)\n4.8 (Elemental bulk Ds, DFT + spin-orbit coupling)\n3.1 (Elemental bulk Ds, exact exchange for correlated electrons (EECE))\n3.5 (Elemental bulk Ds, EECE + spin-orbit coupling)",
+      "reference": "https://doi.org/10.1016/j.ssc.2014.10.025"
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

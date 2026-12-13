@@ -29,9 +29,11 @@ def esc(value: object) -> str:
 
 
 def safe_link(url: str, label: str) -> str:
-    if not url.startswith("https://"):
+    if url in {"", "Reference"}:
         return ""
-    return f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(label)}</a>'
+    if url.startswith(("https://", "http://")):
+        return f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(label)}</a>'
+    return f'<span class="muted">{esc(url)}</span>'
 
 
 def image_ref(raw: str) -> str:
@@ -159,7 +161,7 @@ def main() -> None:
     for symbol in covered:
         source_json = SOURCE / "Local_literature" / "records" / f"{symbol}_properties_updated.json"
         shutil.copy2(source_json, download_dir / source_json.name)
-    assert len(covered) == 99 and len(CATALOG["elements"]) == 118
+    assert len(covered) <= 118 and len(CATALOG["elements"]) == 118
     print(f"Exported 118 element pages, {len(covered)} with research values, {len(screenshots)} source screenshots; no PDFs")
 
 

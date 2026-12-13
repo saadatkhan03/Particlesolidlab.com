@@ -5,7 +5,7 @@ export const dynamic = "force-static";
 
 const siteUrl = "https://www.particlesolidlab.com";
 const lastModified = new Date("2026-07-31");
-const databaseLastModified = new Date("2026-12-07");
+const databaseLastModified = new Date("2026-12-13");
 
 const routes = [
   { path: "", priority: 1, changeFrequency: "monthly" },

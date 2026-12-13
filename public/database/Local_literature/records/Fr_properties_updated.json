@@ -1,12 +1,12 @@
 {
   "Fr": {
     "Formation energy of single vacancy (eV)": {
-      "data": "-0.01/9.82(bcc),7.84/-1.92/2.19(fcc),3.48/-0.12/3.73(hcp)",
-      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "data": "-0.013156 (BCC modeled reference lattice; LDA)\n-9.815280 (BCC modeled reference lattice; PBE)\n7.835538 (FCC modeled reference lattice; LDA)\n-1.915976 (FCC modeled reference lattice; PBE)\n2.194570 (FCC modeled reference lattice; PBEsol)\n3.483557 (HCP modeled reference lattice; LDA)\n-0.122604 (HCP modeled reference lattice; PBE)\n3.729519 (HCP modeled reference lattice; PBEsol)\n-0.01 (bcc)\n9.82(bcc)\n7.84 (fcc)\n-1.92 (fcc)\n2.19(fcc)\n3.48 (hcp)\n-0.12 (hcp)\n3.73(hcp)",
+      "reference": "https://doi.org/10.1016/j.actamat.2016.02.031, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
       "prof_li": {
         "data": "-0.01/9.82(bcc),7.84/-1.92/2.19(fcc),3.48/-0.12/3.73(hcp)",
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
-        "added_data": "-0.01/9.82(bcc),7.84/-1.92/2.19(fcc),3.48/-0.12/3.73(hcp)",
+        "added_data": "-0.01 (bcc)\n9.82(bcc)\n7.84 (fcc)\n-1.92 (fcc)\n2.19(fcc)\n3.48 (hcp)\n-0.12 (hcp)\n3.73(hcp)",
         "manual_verification": "Manually verified by Prof. Li",
         "evidence_pending": 1,
         "screenshots_linked": 7
@@ -49,15 +49,15 @@
       "reference": "Reference"
     },
     "Atomic density (atom m^-3)": {
-      "data": "2.700E22",
-      "reference": "Reference",
+      "data": "2.7000e+28 (Francium nominal SRIM input)\n9.344e+27 (BCC francium, 0 GPa and 0 K)\n9.7163e+27 (BCC francium, 0 GPa, EMTO)\n9.3512e+27 (BCC francium, 0 GPa, FPLMTO without zero-point pressure)\n8.6961e+27 (BCC equilibrium reference lattice, model result)\n8.6363e+27 (FCC equilibrium reference lattice, model result)\n8.6264e+27 (HCP equilibrium reference lattice, model result)\n8.5453e+27 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n8.5668e+27 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n2.700E22",
+      "reference": "https://github.com/skowrons94/LunaSRIM/blob/14986d2ad99b505a1a5c51a47b4ffe898eef943b/lunasrim/data/ATOMDATA, https://doi.org/10.1063/1.4963086, https://doi.org/10.1063/1.4963086, https://doi.org/10.1063/1.4963086, https://doi.org/10.1007/978-1-4419-8264-3, https://doi.org/10.1007/978-1-4419-8264-3, https://doi.org/10.1007/978-1-4419-8264-3, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/j.cpc.2023.109002, Reference",
       "prof_li": {
         "data": "2.700E22",
         "reference": "Reference",
         "added_data": "2.700E22",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 1,
-        "screenshots_linked": 0
+        "evidence_pending": 0,
+        "screenshots_linked": 1
       }
     },
     "Displacement energy (eV)": {

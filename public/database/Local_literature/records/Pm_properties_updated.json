@@ -1,15 +1,15 @@
 {
   "Pm": {
     "Formation energy of single vacancy (eV)": {
-      "data": "-1.77/-1.94(bcc),1.70/1.80(fcc),1.56/1.68(hcp)",
-      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "data": "-1.774627 (BCC calculated reference lattice, PBE)\n-1.940970 (BCC calculated reference lattice, PBEsol)\n1.695727 (FCC calculated reference lattice, PBE)\n1.799772 (FCC calculated reference lattice, PBEsol)\n1.557477 (HCP calculated reference lattice, PBE)\n1.675817 (HCP calculated reference lattice, PBEsol)\n-1.77 (bcc)\n-1.94(bcc)\n1.70 (fcc)\n1.80(fcc)\n1.56 (hcp)\n1.68(hcp)",
+      "reference": "https://doi.org/10.1016/j.actamat.2016.02.031, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
       "prof_li": {
         "data": "-1.77/-1.94(bcc),1.70/1.80(fcc),1.56/1.68(hcp)",
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
-        "added_data": "-1.77/-1.94(bcc),1.70/1.80(fcc),1.56/1.68(hcp)",
+        "added_data": "-1.77 (bcc)\n-1.94(bcc)\n1.70 (fcc)\n1.80(fcc)\n1.56 (hcp)\n1.68(hcp)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 6,
-        "screenshots_linked": 0
+        "evidence_pending": 0,
+        "screenshots_linked": 6
       }
     },
     "Formation energy of single interstitial (eV)": {
@@ -25,15 +25,15 @@
       "reference": "Reference"
     },
     "Migration energy of single vacancy (eV)": {
-      "data": "2.31(fcc)/1.99(hcp-ab)/2.12(hcp-c)[-E_f],0.40(fcc)/0.17(hcp-ab)/0.34(hcp-c)",
-      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "data": "0.397760 (FCC calculated reference lattice, PBEsol)\n0.166280 (HCP-AB calculated reference lattice, PBEsol)\n0.340030 (HCP-C calculated reference lattice, PBEsol)\n2.31(fcc) [-E_f]\n1.99(hcp-ab) [-E_f]\n2.12(hcp-c)[-E_f]\n0.40(fcc)\n0.17(hcp-ab)\n0.34(hcp-c)",
+      "reference": "https://doi.org/10.1016/j.actamat.2016.02.031, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
       "prof_li": {
         "data": "2.31(fcc)/1.99(hcp-ab)/2.12(hcp-c)[-E_f],0.40(fcc)/0.17(hcp-ab)/0.34(hcp-c)",
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
-        "added_data": "2.31(fcc)/1.99(hcp-ab)/2.12(hcp-c)[-E_f],0.40(fcc)/0.17(hcp-ab)/0.34(hcp-c)",
+        "added_data": "2.31(fcc) [-E_f]\n1.99(hcp-ab) [-E_f]\n2.12(hcp-c)[-E_f]\n0.40(fcc)\n0.17(hcp-ab)\n0.34(hcp-c)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 3,
-        "screenshots_linked": 3
+        "evidence_pending": 0,
+        "screenshots_linked": 6
       }
     },
     "Migration energy of single interstitial (eV)": {
@@ -48,8 +48,8 @@
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
         "added_data": "4.6e-5(fcc)/5.6e-5(hcp-ab)/8.1e-5(hcp-c)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 3,
-        "screenshots_linked": 0
+        "evidence_pending": 0,
+        "screenshots_linked": 3
       }
     },
     "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
@@ -65,19 +65,19 @@
       "reference": "Reference"
     },
     "Atomic density (atom m^-3)": {
-      "data": "2.635E22(hex)",
-      "reference": "Reference",
+      "data": "2.635e+28 (Nominal elemental promethium SRIM target)\n2.960e+28 ± 1.23e+26 (Solid, isotopically enriched ¹⁴⁷Pm)\n2.9912e+28 (0 GPa and 0 K, estimated from Nd and Sm isotherms)\n2.635E22(hex)",
+      "reference": "https://github.com/skowrons94/LunaSRIM/blob/14986d2ad99b505a1a5c51a47b4ffe898eef943b/lunasrim/data/ATOMDATA, https://doi.org/10.2172/4813025, https://doi.org/10.1063/1.4963086, Reference",
       "prof_li": {
         "data": "2.635E22(hex)",
         "reference": "Reference",
         "added_data": "2.635E22(hex)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 1,
-        "screenshots_linked": 0
+        "evidence_pending": 0,
+        "screenshots_linked": 1
       }
     },
     "Displacement energy (eV)": {
-      "data": "30 ± 5 (Averaged displacement threshold, estimated by the authors)",
+      "data": "30±5 (Estimated elemental average threshold)\n30 ± 5 (Averaged displacement threshold, estimated by the authors)",
       "reference": "https://doi.org/10.1016/j.nucet.2017.08.007",
       "prof_li": {
         "data": "30+-5",
@@ -89,8 +89,8 @@
       }
     },
     "Bulk binding energy (eV)": {
-      "data": "Data",
-      "reference": "Reference"
+      "data": "(3.607) (298.15 K solid → monatomic vapor)",
+      "reference": "https://www.routledge.com/Extractive-Metallurgy-of-Rare-Earths/Krishnamurthy-Gupta/p/book/9781466576346"
     },
     "Surface binding energy (eV)": {
       "data": "Data",

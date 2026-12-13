@@ -81,8 +81,8 @@
       }
     },
     "Bulk binding energy (eV)": {
-      "data": "0(Graphite, SRIM collision-cascade lattice binding setting)\n7.44 (Diamond-cubic C, static lattice, positive atomization energy per atom)\n7.55 (Diamond-cubic, experimental reference with zero-point correction)\n7.55 (Diamond-cubic, SCAN static lattice)",
-      "reference": "https://doi.org/10.1016/j.nimb.2021.06.018, https://doi.org/10.1103/PhysRevB.98.115161"
+      "data": "0(Graphite, SRIM collision-cascade lattice binding setting)\n7.44 (Diamond-cubic C, static lattice, positive atomization energy per atom)\n7.765 (diamond cubic, equilibrium static lattice, scalar-relativistic)\n7.776 (diamond cubic, equilibrium static lattice, spin–orbit coupled)\n7.55 (Diamond-cubic, experimental reference with zero-point correction)\n7.55 (Diamond-cubic, SCAN static lattice)",
+      "reference": "https://doi.org/10.1016/j.nimb.2021.06.018, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1103/PhysRevB.82.155116, https://doi.org/10.1103/PhysRevB.82.155116"
     },
     "Surface binding energy (eV)": {
       "data": "7.41(Graphite, RDS-BASIC input for He or Ar bombardment)/7.41(Graphite, SRIM-2013 input for He or Ar bombardment)\n7.37 (Amorphous carbon sputtering, sublimation-based surface barrier used in the SBE model)\n4.5 (Amorphous carbon sputtering, effective surface barrier fitted to sputter yield)",

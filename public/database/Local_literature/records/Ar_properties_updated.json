@@ -57,8 +57,8 @@
       "reference": "Reference"
     },
     "Bulk binding energy (eV)": {
-      "data": "0.080 (Solid argon at 0 K and 1 atm, isolated neutral atom reference)\n0.02 (FCC, relaxed elemental model)",
-      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018"
+      "data": "0.080 (Solid argon at 0 K and 1 atm, isolated neutral atom reference)\n0.1062 (Monatomic FCC solid at equilibrium)\n0.0969 (Monatomic FCC solid at equilibrium)\n0.0967 (Monatomic FCC solid at equilibrium)\n0.0901 (Monatomic FCC solid at equilibrium)\n0.02 (FCC, relaxed elemental model)",
+      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1051/epjconf/201613107004, https://doi.org/10.1051/epjconf/201613107004, https://doi.org/10.1051/epjconf/201613107004, https://doi.org/10.1051/epjconf/201613107004, https://doi.org/10.1088/1367-2630/16/1/015018"
     },
     "Surface binding energy (eV)": {
       "data": "0.080 (Solid Ar at 0 K, effective sputtering input)",

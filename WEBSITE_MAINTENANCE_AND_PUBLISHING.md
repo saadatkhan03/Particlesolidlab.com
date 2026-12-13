@@ -426,9 +426,9 @@ For a local preview, open the research folder's `localhost.html`, not
 `Preview_sources/preview_template.html` (an unbuilt source file). The generated
 preview embeds the current research records. The public table links to one
 consistent element page for each of the 118 elements. At the December 2026
-refresh, 99 elements have research entries; 19 have intentionally empty
-research sections. Those empty pages use `noindex` and are omitted from the
-sitemap until values are added.
+refresh, all 118 elements have at least one research entry. Data coverage still
+varies greatly by element and property. If an element has no research entries
+in a later refresh, its page uses `noindex` and is omitted from the sitemap.
 
 To refresh the website after checking new values and evidence in the research
 folder, run the preview builder there:
@@ -441,6 +441,7 @@ From the website repository, run:
 
 ```sh
 python3 scripts/export-dpdb.py /Users/saadatkhan/Documents/PostDoc/Literature/Database_elemental_Properties_json
+python3 scripts/validate-dpdb.py
 npm run build:github
 ```
 

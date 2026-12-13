@@ -1,8 +1,8 @@
 {
   "Y": {
     "Formation energy of single vacancy (eV)": {
-      "data": "1.72 (FCC, relaxed elemental model)\n1.87 (HCP, relaxed elemental model)\n1.860 (HCP monovacancy, GGA-PBE)\n1.78 (hcp)\n1.87 (hcp)\n1.73(hcp)\n-1.49 (bcc)\n-0.49 (bcc)\n-0.97(bcc)\n1.87 (fcc)\n1.74 (fcc)\n1.84(fcc)\n1.88 (hcp)\n1.87 (hcp)\n1.93(hcp)",
-      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/qmfp-j51l, https://doi.org/10.1016/j.jnucmat.2020.152253, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "data": "~1.8 (HCP elemental Y, single vacancy)\n1.63 (Elemental hcp Y, monovacancy)\n1.81 (Elemental hcp Y, monovacancy)\n1.69 (Elemental hcp Y, monovacancy)\n1.879 (Elemental fcc Y, vacancy)\n1.888 (Elemental hcp Y, vacancy)\n1.28 (HCP elemental Y)\n1.69 (HCP elemental Y)\n1.25 (HCP elemental Y)\n1.22 (HCP elemental Y)\n1.25 (HCP elemental Y)\n1.85103 (Elemental hcp Y, monovacancy on Wyckoff c site)\n1.51 (FCC)\n1.12 (BCC)\n1.72 (FCC, relaxed elemental model)\n1.87 (HCP, relaxed elemental model)\n1.860 (HCP monovacancy, GGA-PBE)\n1.78 (hcp)\n1.87 (hcp)\n1.73(hcp)\n-1.49 (bcc)\n-0.49 (bcc)\n-0.97(bcc)\n1.87 (fcc)\n1.74 (fcc)\n1.84(fcc)\n1.88 (hcp)\n1.87 (hcp)\n1.93(hcp)",
+      "reference": "https://doi.org/10.1088/1361-648X/ab0255, https://doi.org/10.5445/IR/1000104174, https://doi.org/10.5445/IR/1000104174, https://doi.org/10.5445/IR/1000104174, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://jarvis.nist.gov/optimade/jarvisdft/v1/structures/?filter=chemical_formula_reduced%3D%22Y%22&page_limit=50, https://doi.org/10.1103/PhysRevB.59.11693, https://doi.org/10.1103/PhysRevB.59.11693, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/qmfp-j51l, https://doi.org/10.1016/j.jnucmat.2020.152253, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
       "prof_li": {
         "data": "1.78/1.87/1.73(hcp),-1.49/-0.49/-0.97(bcc),1.87/1.74/1.84(fcc),1.88/1.87/1.93(hcp)",
         "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
@@ -13,40 +13,40 @@
       }
     },
     "Formation energy of single interstitial (eV)": {
-      "data": "2.080 (HCP BO self-interstitial, GGA-PBE)\n2.520 (HCP O self-interstitial, GGA-PBE)\n2.520 (HCP BS self-interstitial, GGA-PBE)\n2.800 (HCP C self-interstitial, GGA-PBE)\n2.960 (HCP S self-interstitial, GGA-PBE)",
-      "reference": "https://doi.org/10.1103/qmfp-j51l"
+      "data": "2.10 (Elemental hcp Y, initially basal octahedral (BO))\n2.17 (Elemental hcp Y, initially basal octahedral (BO))\n2.03 (Elemental hcp Y, initially basal octahedral (BO))\n2.99 (Elemental hcp Y, initially tetrahedral (T))\n2.65 (Elemental hcp Y, initially tetrahedral (T))\n3.26 (Elemental hcp Y, initially tetrahedral (T))\n2.55 (Elemental hcp Y, initially octahedral (O))\n2.93 (Elemental hcp Y, initially octahedral (O))\n2.72 (Elemental hcp Y, initially octahedral (O))\n2.56 (Elemental hcp Y, initially prismatic split (PS))\n2.86 (Elemental hcp Y, initially prismatic split (PS))\n2.69 (Elemental hcp Y, initially prismatic split (PS))\n2.58 (Elemental hcp Y, initially basal split (BS))\n2.17 (Elemental hcp Y, initially basal split (BS))\n2.77 (Elemental hcp Y, initially basal split (BS))\n2.82 (Elemental hcp Y, initially crowdion (C))\n3.25 (Elemental hcp Y, initially crowdion (C))\n3.03 (Elemental hcp Y, initially crowdion (C))\n2.95 (Elemental hcp Y, initially split (S))\n2.36 (Elemental hcp Y, initially split (S))\n3.12 (Elemental hcp Y, initially split (S))\n3.22 (Elemental hcp Y, initially basal tetrahedral (BT))\n4.1 (Elemental hcp Y, initially basal tetrahedral (BT))\n3.67 (Elemental hcp Y, initially basal tetrahedral (BT))\n1.736 (Elemental fcc Y, 100 dumbbell)\n2.110 (Elemental fcc Y, octahedral interstitial)\n2.695 (Elemental fcc Y, tetrahedral interstitial)\n2.807 (Elemental fcc Y, 111 dumbbell)\n2.590 (Elemental hcp Y, relaxed interstitial initially crowdion interstitial)\n2.591 (Elemental hcp Y, 0001 dumbbell)\n2.808 (Elemental hcp Y, relaxed interstitial initially 2110 dumbbell)\n2.44 (HCP elemental Y, Octahedral (O), 4×4×4 k-point grid)\n2.48 (HCP elemental Y, Octahedral (O), 2×2×2 k-point grid)\n2.93 (HCP elemental Y, Octahedral (O))\n3.32 (HCP elemental Y, Octahedral (O))\n2.85 (HCP elemental Y, C-axis split dumbbell (S), 4×4×4 k-point grid)\n2.86 (HCP elemental Y, C-axis split dumbbell (S), 2×2×2 k-point grid)\n3.07 (HCP elemental Y, C-axis split dumbbell (S))\n3.28 (HCP elemental Y, C-axis split dumbbell (S))\n2.73 (HCP elemental Y, Crowdion (C), 4×4×4 k-point grid)\n2.76 (HCP elemental Y, Crowdion (C), 2×2×2 k-point grid)\n2.95 (HCP elemental Y, Crowdion (C))\n3.28 (HCP elemental Y, Crowdion (C))\n2.86 (HCP elemental Y, Tetrahedral (T), 4×4×4 k-point grid)\n2.90 (HCP elemental Y, Tetrahedral (T), 2×2×2 k-point grid)\n3.04 (HCP elemental Y, Tetrahedral (T))\n3.23 (HCP elemental Y, Tetrahedral (T))\n2.07 (HCP elemental Y, Basal octahedral (BO), 4×4×4 k-point grid)\n2.12 (HCP elemental Y, Basal octahedral (BO), 2×2×2 k-point grid)\n2.69 (HCP elemental Y, Basal octahedral (BO))\n3.36 (HCP elemental Y, Basal octahedral (BO))\n2.54 (HCP elemental Y, Basal split dumbbell (BS), 4×4×4 k-point grid)\n2.61 (HCP elemental Y, Basal split dumbbell (BS), 2×2×2 k-point grid)\n2.91 (HCP elemental Y, Basal split dumbbell (BS))\n3.23 (HCP elemental Y, Basal split dumbbell (BS))\n2.07 (HCP elemental Y, Basal crowdion (BC), 4×4×4 k-point grid)\n2.12 (HCP elemental Y, Basal crowdion (BC), 2×2×2 k-point grid)\n2.69 (HCP elemental Y, Basal crowdion (BC))\n3.23 (HCP elemental Y, Basal crowdion (BC))\n3.16 (HCP elemental Y, Basal tetrahedral (BT), 4×4×4 k-point grid)\n3.19 (HCP elemental Y, Basal tetrahedral (BT), 2×2×2 k-point grid)\n2.96 (HCP elemental Y, Basal tetrahedral (BT))\n3.23 (HCP elemental Y, Basal tetrahedral (BT))\n2.080 (HCP BO self-interstitial, GGA-PBE)\n2.520 (HCP O self-interstitial, GGA-PBE)\n2.520 (HCP BS self-interstitial, GGA-PBE)\n2.800 (HCP C self-interstitial, GGA-PBE)\n2.960 (HCP S self-interstitial, GGA-PBE)",
+      "reference": "https://doi.org/10.5445/IR/1000104174, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1103/qmfp-j51l"
     },
     "Binding energy of di-vacancy (eV)": {
-      "data": "3.27(1nn)/3.26(2nn)//3.41/3.40//3.58/3.58(hcp-Ef)",
-      "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "data": "~0.2 (HCP elemental Y, nearest-neighbor vacancy pair; weak orientation dependence)\n0.400 (Elemental fcc Y, 1nn divacancy)\n0.385 (Elemental fcc Y, 2nn divacancy)\n0.337 (HCP elemental Y, divacancy binding, within basal plane)\n0.119 (HCP elemental Y, divacancy binding, within basal plane)\n0.15 (HCP elemental Y, divacancy binding, within basal plane)\n-0.06 (HCP elemental Y, divacancy binding, within basal plane)\n0.329 (HCP elemental Y, divacancy binding, between basal planes)\n0.116 (HCP elemental Y, divacancy binding, between basal planes)\n0.12 (HCP elemental Y, divacancy binding, between basal planes)\n-0.03 (HCP elemental Y, divacancy binding, between basal planes)\n0.42522 (Elemental hcp Y, nearest-neighbor vacancies, Same basal plane)\n0.23741 (Elemental hcp Y, nearest-neighbor vacancies, Adjacent basal planes)\n3.27(1nn) (hcp)\n3.26(2nn) (hcp)\n3.41 (hcp)\n3.40 (hcp)\n3.58 (hcp)\n3.58(hcp-Ef)",
+      "reference": "https://doi.org/10.1088/1361-648X/ab0255, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://doi.org/10.1016/j.jnucmat.2020.152253",
       "prof_li": {
         "data": "3.27(1nn)/3.26(2nn)//3.41/3.40//3.58/3.58(hcp-Ef)",
         "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253",
-        "added_data": "3.27(1nn)/3.26(2nn)//3.41/3.40//3.58/3.58(hcp-Ef)",
+        "added_data": "3.27(1nn) (hcp)\n3.26(2nn) (hcp)\n3.41 (hcp)\n3.40 (hcp)\n3.58 (hcp)\n3.58(hcp-Ef)",
         "manual_verification": "Manually verified by Prof. Li",
         "evidence_pending": 6,
         "screenshots_linked": 0
       }
     },
     "Binding energy of di-interstitial (eV)": {
-      "data": "Data",
-      "reference": "Reference"
+      "data": "0.75481 (Elemental hcp Y, adjacent basal planes, initially c-axis / c-axis)\n0.64692 (Elemental hcp Y, adjacent basal planes, initially c-axis / basal a direction)",
+      "reference": "https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html"
     },
     "Migration energy of single vacancy (eV)": {
-      "data": "0.67 (FCC, relaxed elemental model)\n0.69 (HCP basal-plane hop, relaxed elemental model)\n0.67 (HCP out-of-plane hop, relaxed elemental model)\n2.62(fcc) [-E_f]\n2.69(hcp-ab) [-E_f]\n2.71(hcp-c)[-E_f]\n0.64(fcc)\n0.56(hcp-ab)\n0.59(hcp-c)",
-      "reference": "https://doi.org/10.1088/1367-2630/16/1/015018, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "data": "~0.65 (HCP elemental Y; authors describe comparable barriers within and between basal planes)\n0.67 (FCC, relaxed elemental model)\n0.69 (HCP basal-plane hop, relaxed elemental model)\n0.67 (HCP out-of-plane hop, relaxed elemental model)\n2.62(fcc) [-E_f]\n2.69(hcp-ab) [-E_f]\n2.71(hcp-c)[-E_f]\n0.64(fcc)\n0.56(hcp-ab)\n0.59(hcp-c)",
+      "reference": "https://doi.org/10.1088/1361-648X/ab0255, https://doi.org/10.1088/1367-2630/16/1/015018, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
       "prof_li": {
         "data": "2.62(fcc)/2.69(hcp-ab)/2.71(hcp-c)[-E_f],0.64(fcc)/0.56(hcp-ab)/0.59(hcp-c)",
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
         "added_data": "2.62(fcc) [-E_f]\n2.69(hcp-ab) [-E_f]\n2.71(hcp-c)[-E_f]\n0.64(fcc)\n0.56(hcp-ab)\n0.59(hcp-c)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 3,
-        "screenshots_linked": 3
+        "evidence_pending": 0,
+        "screenshots_linked": 6
       }
     },
     "Migration energy of single interstitial (eV)": {
-      "data": "Data",
-      "reference": "Reference"
+      "data": "~0.4 (HCP elemental Y, lowest barriers for in-plane and interplanar paths)",
+      "reference": "https://doi.org/10.1088/1361-648X/ab0255"
     },
     "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
       "data": "2.16e-4(fcc)/2.27e-4(hcp-ab)/2.12e-4(hcp-c)",
@@ -56,8 +56,8 @@
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
         "added_data": "2.16e-4(fcc)/2.27e-4(hcp-ab)/2.12e-4(hcp-c)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 3,
-        "screenshots_linked": 0
+        "evidence_pending": 0,
+        "screenshots_linked": 3
       }
     },
     "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
@@ -73,15 +73,15 @@
       "reference": "Reference"
     },
     "Atomic density (atom m^-3)": {
-      "data": "3.02713e+28 (Material card at nominal mass density 4.469 g/cm³)\n3.091e+28 (FCC, relaxed elemental model)\n3.047e+28 (HCP, relaxed elemental model)\n3.027E22(hcp)\n3.63 (hcp) (hcp-a0-A)\n5.67 (hcp) (hcp-a0-A)\n3.66 (hcp) (hcp-a0-A)\n5.67 (hcp) (hcp-a0-A)\n3.64 (hcp) (hcp-a0-A)\n5.73 (hcp) (hcp-a0-A)\n3.65 (hcp) (hcp-a0-A)\n5.73(hcp-a0-A)",
-      "reference": "https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "data": "3.027e28 (Condensed elemental yttrium, SRIM input, temperature unspecified)\n3.35401e+28 (BCC, relaxed perfect lattice, LDA)\n3.41159e+28 (FCC, relaxed perfect lattice, LDA)\n3.35474e+28 (HCP, relaxed perfect lattice, LDA)\n3.06235e+28 (BCC, relaxed perfect lattice, PW91)\n3.10802e+28 (FCC, relaxed perfect lattice, PW91)\n3.06072e+28 (HCP, relaxed perfect lattice, PW91)\n3.03692e+28 (BCC, relaxed perfect lattice, PBE)\n3.09458e+28 (FCC, relaxed perfect lattice, PBE)\n3.04974e+28 (HCP, relaxed perfect lattice, PBE)\n3.1961e+28 (BCC, relaxed perfect lattice, PBEsol)\n3.26024e+28 (FCC, relaxed perfect lattice, PBEsol)\n3.20044e+28 (HCP, relaxed perfect lattice, PBEsol)\n3.0269e+28 (HCP, workbook experimental comparator)\n2.8111e+28 ± 2.03e+26 (Liquid elemental Y at the sample melting temperature, Tm = 1796 K)\n2.98505e+28 (Elemental fcc Y, dynamic-relaxed Ko–Lee MEAM crystal)\n3.02438e+28 (Elemental bcc Y, box-relaxed Ko–Lee MEAM crystal)\n3.01447e+28 (Elemental hcp Y, dynamic-relaxed Ko–Lee MEAM crystal)\n2.99866e+28 (Elemental double hcp Y, dynamic-relaxed Ko–Lee MEAM crystal)\n3.029161e+28 (Solid yttrium, historical room-temperature property data)\n3.048127e+28 (Solid yttrium, historical room-temperature property data)\n2.831372e+28 (Liquid elemental Y at melting; regression range 1795–1958 K)\n7.18391e+28 (Elemental oF16 Fddd yttrium at 123 GPa)\n6.54879e+28 (Elemental oF16 Fddd yttrium at 102 GPa)\n3.115375e+28 (Elemental P6_3/mmc Y crystallographic candidate, JVASP-1050)\n3.159072e+28 (Elemental Fm-3m Y crystallographic candidate, JVASP-14836)\n3.114697e+28 (Elemental P6_3/mmc Y crystallographic candidate, JVASP-78421)\n3.276e+28 (FCC)\n3.183e+28 (BCC)\n3.02713e+28 (Material card at nominal mass density 4.469 g/cm³)\n3.091e+28 (FCC, relaxed elemental model)\n3.047e+28 (HCP, relaxed elemental model)\n3.027E22(hcp)\n3.63 (hcp) (hcp-a0-A)\n5.67 (hcp) (hcp-a0-A)\n3.66 (hcp) (hcp-a0-A)\n5.67 (hcp) (hcp-a0-A)\n3.64 (hcp) (hcp-a0-A)\n5.73 (hcp) (hcp-a0-A)\n3.65 (hcp) (hcp-a0-A)\n5.73(hcp-a0-A)",
+      "reference": "https://github.com/skowrons94/LunaSRIM/blob/14986d2ad99b505a1a5c51a47b4ffe898eef943b/lunasrim/data/ATOMDATA, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://jaxa.repo.nii.ac.jp/records/2113, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://doi.org/10.1070/PU1963v006n01ABEH003496, https://doi.org/10.1070/PU1963v006n01ABEH003496, https://doi.org/10.1002/pssa.2210840210, https://doi.org/10.1103/PhysRevB.102.104508, https://doi.org/10.1103/PhysRevB.102.104508, https://jarvis.nist.gov/optimade/jarvisdft/v1/structures/?filter=chemical_formula_reduced%3D%22Y%22&page_limit=50, https://jarvis.nist.gov/optimade/jarvisdft/v1/structures/?filter=chemical_formula_reduced%3D%22Y%22&page_limit=50, https://jarvis.nist.gov/optimade/jarvisdft/v1/structures/?filter=chemical_formula_reduced%3D%22Y%22&page_limit=50, https://doi.org/10.1103/PhysRevB.59.11693, https://doi.org/10.1103/PhysRevB.59.11693, https://doi.org/10.2172/1323135, https://doi.org/10.1088/1367-2630/16/1/015018, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
       "prof_li": {
         "data": "3.027E22(hcp),3.63/5.67//3.66/5.67//3.64/5.73//3.65/5.73(hcp-a0-A)",
         "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
         "added_data": "3.027E22(hcp)\n3.63 (hcp) (hcp-a0-A)\n5.67 (hcp) (hcp-a0-A)\n3.66 (hcp) (hcp-a0-A)\n5.67 (hcp) (hcp-a0-A)\n3.64 (hcp) (hcp-a0-A)\n5.73 (hcp) (hcp-a0-A)\n3.65 (hcp) (hcp-a0-A)\n5.73(hcp-a0-A)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 9,
-        "screenshots_linked": 0
+        "evidence_pending": 6,
+        "screenshots_linked": 3
       }
     },
     "Displacement energy (eV)": {
@@ -97,8 +97,8 @@
       }
     },
     "Bulk binding energy (eV)": {
-      "data": "4.37 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n4.14 (FCC, relaxed elemental model)\n4.16 (HCP, relaxed elemental model)\n4.39 (HCP, experimental reference with zero-point correction)\n4.52 (HCP, SCAN static lattice)\n3.90 (HCP, SCAN-L static lattice)\n6.2577(bcc)\n6.3615(fcc)\n6.3836(hcp)",
-      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "data": "4.35766 (Crystalline Y to isolated neutral gas atoms, 0 K)\n4.33215979 (Elemental fcc Y, dynamic-relaxed Ko–Lee MEAM crystal)\n4.24106626 (Elemental bcc Y, box-relaxed Ko–Lee MEAM crystal)\n4.37070429 (Elemental hcp Y, dynamic-relaxed Ko–Lee MEAM crystal)\n4.35032410 (Elemental double hcp Y, dynamic-relaxed Ko–Lee MEAM crystal)\n4.36 (HCP elemental Y)\n4.31 (HCP elemental Y)\n4.37 (HCP elemental Y)\n4.37 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n4.14 (FCC, relaxed elemental model)\n4.16 (HCP, relaxed elemental model)\n4.39 (HCP, experimental reference with zero-point correction)\n4.52 (HCP, SCAN static lattice)\n3.90 (HCP, SCAN-L static lattice)\n6.2577(bcc)\n6.3615(fcc)\n6.3836(hcp)",
+      "reference": "https://srd.nist.gov/JPCRD/jpcrdS2Vol11.pdf, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://doi.org/10.1063/1674-0068/26/05/526-532, https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1016/j.commatsci.2017.12.030",
       "prof_li": {
         "data": "6.2577(bcc)/6.3615(fcc)/6.3836(hcp)",
         "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
@@ -109,8 +109,8 @@
       }
     },
     "Surface binding energy (eV)": {
-      "data": "Data",
-      "reference": "Reference"
+      "data": "4.24 (Elemental yttrium, default TRIM target surface barrier)\n4.79923 (Elemental hcp Y, (0001) basal, frozen terrace removal)\n4.76868 (Elemental hcp Y, (2 -1 -1 0) prismatic, frozen terrace removal)\n4.74990 (Elemental hcp Y, (0 1 -1 0) prismatic, frozen terrace removal)",
+      "reference": "https://github.com/skowrons94/LunaSRIM/blob/14986d2ad99b505a1a5c51a47b4ffe898eef943b/lunasrim/data/ATOMDATA, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html, https://www.ctcms.nist.gov/potentials/entry/2013--Ko-W-S-Lee-B-J--Y/2013--Ko-W-S--Y--LAMMPS--ipr1.html"
     }
   }
 }

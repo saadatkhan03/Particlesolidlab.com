@@ -97,8 +97,8 @@
       }
     },
     "Bulk binding energy (eV)": {
-      "data": "4.63(Diamond Si, cohesive energy per atom)\n4.60 (Diamond-cubic Si, static lattice, positive atomization energy per atom)\n4.04 (HCP, relaxed elemental model)\n4.68 (Diamond-cubic, experimental reference with zero-point correction)\n4.69 (Diamond-cubic, SCAN static lattice)\n4.8468(bcc)\n4.8272(fcc)\n4.861(hcp)",
-      "reference": "https://doi.org/10.1103/PhysRevB.85.245102, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "data": "4.63(Diamond Si, cohesive energy per atom)\n4.60 (Diamond-cubic Si, static lattice, positive atomization energy per atom)\n4.643 (diamond cubic, equilibrium static lattice, scalar-relativistic)\n4.664 (diamond cubic, equilibrium static lattice, spin–orbit coupled)\n4.04 (HCP, relaxed elemental model)\n4.68 (Diamond-cubic, experimental reference with zero-point correction)\n4.69 (Diamond-cubic, SCAN static lattice)\n4.8468(bcc)\n4.8272(fcc)\n4.861(hcp)",
+      "reference": "https://doi.org/10.1103/PhysRevB.85.245102, https://doi.org/10.1103/PhysRevB.98.115161, https://doi.org/10.1103/PhysRevB.82.155116, https://doi.org/10.1103/PhysRevB.82.155116, https://doi.org/10.1088/1367-2630/16/1/015018, https://doi.org/10.1016/j.commatsci.2017.12.030",
       "prof_li": {
         "data": "4.8468(bcc)/4.8272(fcc)/4.861(hcp)",
         "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",

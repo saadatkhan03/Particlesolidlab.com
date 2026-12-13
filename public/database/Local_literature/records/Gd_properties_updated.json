@@ -1,15 +1,15 @@
 {
   "Gd": {
     "Formation energy of single vacancy (eV)": {
-      "data": "1.67(hcp),1.58/-2.12(bcc),172/1.84(fcc),1.70/1.77(hcp)",
-      "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "data": "1.282 (hcp metal)\n1.578050 (BCC calculated reference lattice, PBE)\n-2.117724 (BCC calculated reference lattice, PBEsol)\n1.720813 (FCC calculated reference lattice, PBE)\n1.840246 (FCC calculated reference lattice, PBEsol)\n1.699434 (HCP calculated reference lattice, PBE)\n1.772357 (HCP calculated reference lattice, PBEsol)\n1.67(hcp)\n1.58 (bcc)\n-2.12(bcc)\n172 (fcc)\n1.84(fcc)\n1.70 (hcp)\n1.77(hcp)",
+      "reference": "https://doi.org/10.12693/APhysPolA.134.549, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.actamat.2016.02.031, https://doi.org/10.1016/j.jnucmat.2020.152253, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
       "prof_li": {
         "data": "1.67(hcp),1.58/-2.12(bcc),172/1.84(fcc),1.70/1.77(hcp)",
         "reference": "https://doi.org/10.1016/j.jnucmat.2020.152253,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
-        "added_data": "1.67(hcp),1.58/-2.12(bcc),172/1.84(fcc),1.70/1.77(hcp)",
+        "added_data": "1.67(hcp)\n1.58 (bcc)\n-2.12(bcc)\n172 (fcc)\n1.84(fcc)\n1.70 (hcp)\n1.77(hcp)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 7,
-        "screenshots_linked": 0
+        "evidence_pending": 2,
+        "screenshots_linked": 5
       }
     },
     "Formation energy of single interstitial (eV)": {
@@ -33,15 +33,15 @@
       "reference": "Reference"
     },
     "Migration energy of single vacancy (eV)": {
-      "data": "2.57(fcc)/2.30(hcp-ab)/2.39(hcp-c)[-E_f],0.60(fcc)/0.39(hcp-ab)/0.51(hcp-c)",
-      "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
+      "data": "0.599290 (FCC calculated reference lattice, PBEsol)\n0.389140 (HCP-AB calculated reference lattice, PBEsol)\n0.509400 (HCP-C calculated reference lattice, PBEsol)\n2.57(fcc) [-E_f]\n2.30(hcp-ab) [-E_f]\n2.39(hcp-c)[-E_f]\n0.60(fcc)\n0.39(hcp-ab)\n0.51(hcp-c)",
+      "reference": "https://doi.org/10.1016/j.actamat.2016.02.031, http://dx.doi.org/10.1016/j.actamat.2016.02.031",
       "prof_li": {
         "data": "2.57(fcc)/2.30(hcp-ab)/2.39(hcp-c)[-E_f],0.60(fcc)/0.39(hcp-ab)/0.51(hcp-c)",
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031,http://dx.doi.org/10.1016/j.actamat.2016.02.031",
-        "added_data": "2.57(fcc)/2.30(hcp-ab)/2.39(hcp-c)[-E_f],0.60(fcc)/0.39(hcp-ab)/0.51(hcp-c)",
+        "added_data": "2.57(fcc) [-E_f]\n2.30(hcp-ab) [-E_f]\n2.39(hcp-c)[-E_f]\n0.60(fcc)\n0.39(hcp-ab)\n0.51(hcp-c)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 3,
-        "screenshots_linked": 3
+        "evidence_pending": 0,
+        "screenshots_linked": 6
       }
     },
     "Migration energy of single interstitial (eV)": {
@@ -56,8 +56,8 @@
         "reference": "http://dx.doi.org/10.1016/j.actamat.2016.02.031",
         "added_data": "1.83e-4(fcc)/7.0e-5(hcp-ab)/8.2e-5(hcp-c)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 3,
-        "screenshots_linked": 0
+        "evidence_pending": 0,
+        "screenshots_linked": 3
       }
     },
     "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
@@ -73,19 +73,19 @@
       "reference": "Reference"
     },
     "Atomic density (atom m^-3)": {
-      "data": "3.02577e+28 (Material card at nominal mass density 7.901 g/cm³)\n3.026E22(hcp)\n3.63 (hcp) (hcp-a0-A)\n5.73 (hcp) (hcp-a0-A)\n3.64 (hcp) (hcp-a0-A)\n5.74 (hcp) (hcp-a0-A)\n3.63 (hcp) (hcp-a0-A)\n5.78(hcp-a0-A)",
-      "reference": "https://doi.org/10.2172/1323135, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
+      "data": "3.026e+28 (Nominal elemental gadolinium SRIM target)\n3.013e+28 (Solid near room temperature)\n2.987e+28 (Solid near room temperature)\n3.0247e+28 (Solid element at 298 K)\n3.0423e+28 (0 GPa and 0 K)\n3.02577e+28 (Material card at nominal mass density 7.901 g/cm³)\n3.026E22(hcp)\n3.63 (hcp) (hcp-a0-A)\n5.73 (hcp) (hcp-a0-A)\n3.64 (hcp) (hcp-a0-A)\n5.74 (hcp) (hcp-a0-A)\n3.63 (hcp) (hcp-a0-A)\n5.78(hcp-a0-A)",
+      "reference": "https://github.com/skowrons94/LunaSRIM/blob/14986d2ad99b505a1a5c51a47b4ffe898eef943b/lunasrim/data/ATOMDATA, https://doi.org/10.1070/PU1963v006n01ABEH003496, https://doi.org/10.1070/PU1963v006n01ABEH003496, https://www.qsl.net/k/kb1uif/downloads/Documents/Electronics%20Books/Handbook%20of%20Engineering%20Tables/1587sec3.pdf#page=71, https://doi.org/10.1063/1.4963086, https://doi.org/10.2172/1323135, Reference, https://doi.org/10.1016/j.jnucmat.2020.152253",
       "prof_li": {
         "data": "3.026E22(hcp),3.63/5.73//3.64/5.74//3.63/5.78(hcp-a0-A)",
         "reference": "Reference,https://doi.org/10.1016/j.jnucmat.2020.152253",
         "added_data": "3.026E22(hcp)\n3.63 (hcp) (hcp-a0-A)\n5.73 (hcp) (hcp-a0-A)\n3.64 (hcp) (hcp-a0-A)\n5.74 (hcp) (hcp-a0-A)\n3.63 (hcp) (hcp-a0-A)\n5.78(hcp-a0-A)",
         "manual_verification": "Manually verified by Prof. Li",
-        "evidence_pending": 7,
-        "screenshots_linked": 0
+        "evidence_pending": 6,
+        "screenshots_linked": 1
       }
     },
     "Displacement energy (eV)": {
-      "data": "35 ± 7 (Averaged displacement threshold, estimated by the authors)",
+      "data": "35±7 (Estimated elemental average threshold)\n35 ± 7 (Averaged displacement threshold, estimated by the authors)",
       "reference": "https://doi.org/10.1016/j.nucet.2017.08.007",
       "prof_li": {
         "data": "35+-7",
@@ -97,8 +97,8 @@
       }
     },
     "Bulk binding energy (eV)": {
-      "data": "4.14 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n4.4549(bcc)\n4.5905(fcc)\n4.5828(hcp)",
-      "reference": "https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1016/j.commatsci.2017.12.030",
+      "data": "4.14 (hcp metal)\n4.13472 (Crystalline element to neutral gaseous atom, 0 K)\n4.12 (298.15 K solid → monatomic vapor)\n4.1349 (0 K, solid to neutral monatomic gas)\n4.14 (Solid at 0 K and 1 atm, relative to isolated neutral ground-state atoms)\n4.4549(bcc)\n4.5905(fcc)\n4.5828(hcp)",
+      "reference": "https://doi.org/10.12693/APhysPolA.134.549, https://srd.nist.gov/JPCRD/jpcrdS2Vol11.pdf, https://www.routledge.com/Extractive-Metallurgy-of-Rare-Earths/Krishnamurthy-Gupta/p/book/9781466576346, https://doi.org/10.6028/NBS.TN.270-7, https://dpbck.ac.in/wp-content/uploads/2022/10/Introduction-to-Solid-State-PhysicsCharles-Kittel.pdf#page=70, https://doi.org/10.1016/j.commatsci.2017.12.030",
       "prof_li": {
         "data": "4.4549(bcc)/4.5905(fcc)/4.5828(hcp)",
         "reference": "https://doi.org/10.1016/j.commatsci.2017.12.030",
@@ -109,8 +109,8 @@
       }
     },
     "Surface binding energy (eV)": {
-      "data": "Data",
-      "reference": "Reference"
+      "data": "3.57 (Nominal elemental gadolinium SRIM target)",
+      "reference": "https://github.com/skowrons94/LunaSRIM/blob/14986d2ad99b505a1a5c51a47b4ffe898eef943b/lunasrim/data/ATOMDATA"
     }
   }
 }

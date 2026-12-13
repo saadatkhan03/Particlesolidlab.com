@@ -41,8 +41,8 @@
       "reference": "Reference"
     },
     "Atomic density (atom m^-3)": {
-      "data": "2.104e+28 (α phase, FCC, atmospheric pressure)",
-      "reference": "https://doi.org/10.1016/B978-0-08-056033-5.00008-2"
+      "data": "4.3437e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n4.3331e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n2.104e+28 (α phase, FCC, atmospheric pressure)",
+      "reference": "https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/B978-0-08-056033-5.00008-2"
     },
     "Displacement energy (eV)": {
       "data": "Data",

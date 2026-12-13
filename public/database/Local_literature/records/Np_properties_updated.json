@@ -49,8 +49,8 @@
       "reference": "Reference"
     },
     "Atomic density (atom m^-3)": {
-      "data": "5.2e+28 (α phase, Orthorhombic, atmospheric pressure)\n5.108e+28 (β phase, Tetragonal, atmospheric pressure)\n4.594e+28 (γ phase, BCC, atmospheric pressure)",
-      "reference": "https://doi.org/10.1016/B978-0-08-056033-5.00008-2"
+      "data": "4.923e+28 (β tetragonal, ²³⁷Np at 586 K, atmospheric pressure)\n5.1645e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n5.1645e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n5.1664e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n5.2e+28 (α phase, Orthorhombic, atmospheric pressure)\n5.108e+28 (β phase, Tetragonal, atmospheric pressure)\n4.594e+28 (γ phase, BCC, atmospheric pressure)",
+      "reference": "https://www.oecd-nea.org/jcms/pl_13530/chemical-thermodynamics-of-neptunium-and-plutonium, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/B978-0-08-056033-5.00008-2"
     },
     "Displacement energy (eV)": {
       "data": "Data",

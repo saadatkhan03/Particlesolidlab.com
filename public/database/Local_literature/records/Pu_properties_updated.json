@@ -81,8 +81,8 @@
       "reference": "Reference"
     },
     "Atomic density (atom m^-3)": {
-      "data": "4.895e+28 (Solid density used in the material table)\n5.002e+28 (α phase, Monoclinic, atmospheric pressure)\n4.461e+28 (β phase, Monoclinic, atmospheric pressure)\n4.32e+28 (γ phase, Orthorhombic, atmospheric pressure)\n4.012e+28 (δ phase, FCC, atmospheric pressure)\n4.039e+28 (δ′ phase, Tetragonal, atmospheric pressure)\n4.159e+28 (ε phase, BCC, atmospheric pressure)",
-      "reference": "https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.1016/B978-0-08-056033-5.00008-2"
+      "data": "3.5667e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n3.5732e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n3.7449e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n4.895e+28 (Solid density used in the material table)\n5.002e+28 (α phase, Monoclinic, atmospheric pressure)\n4.461e+28 (β phase, Monoclinic, atmospheric pressure)\n4.32e+28 (γ phase, Orthorhombic, atmospheric pressure)\n4.012e+28 (δ phase, FCC, atmospheric pressure)\n4.039e+28 (δ′ phase, Tetragonal, atmospheric pressure)\n4.159e+28 (ε phase, BCC, atmospheric pressure)",
+      "reference": "https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1006/adnd.2001.0861, https://doi.org/10.1016/B978-0-08-056033-5.00008-2"
     },
     "Displacement energy (eV)": {
       "data": "Data",

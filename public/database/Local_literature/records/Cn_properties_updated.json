@@ -1,0 +1,60 @@
+{
+  "Cn": {
+    "Formation energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Formation energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Binding energy of di-interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single vacancy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Migration energy of single interstitial (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single vacancy (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Diffusion pre-factor of single interstitial (m^2 s^-1)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single vacancy (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Effective radius of single interstitial (nm)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Atomic density (atom m^-3)": {
+      "data": "2.23e+28 (Elemental bulk Cn, DFT)\n2.84e+28 (Elemental bulk Cn, DFT + spin-orbit coupling)\n2.19e+28 (Elemental bulk Cn, exact exchange for correlated electrons (EECE))\n2.87e+28 (Elemental bulk Cn, EECE + spin-orbit coupling)\n3.336E+28 (²⁸⁵Cn, hcp solid, 0 K)\n3.106E+28 (²⁸⁵Cn, hcp solid, 300 K)\n2.937E+28 (²⁸⁵Cn, liquid, 300 K)\n3.034E+28 (²⁸⁵Cn, hcp solid, 360 K)\n2.806E+28 (²⁸⁵Cn, liquid, 360 K)\n3.115E+28 (²⁸⁵Cn, hcp solid, 300 K)\n2.955E+28 (²⁸⁵Cn, liquid, 300 K)\n2.3189e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n2.3398e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)\n2.3343e+28 (Model monatomic FCC primitive cell at its Birch–Murnaghan equilibrium volume)",
+      "reference": "https://doi.org/10.1016/j.ssc.2014.10.025, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/j.cpc.2023.109002, https://doi.org/10.1016/j.cpc.2023.109002"
+    },
+    "Displacement energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    },
+    "Bulk binding energy (eV)": {
+      "data": "0.1 (Elemental bulk Cn, DFT)\n1.9 (Elemental bulk Cn, DFT + spin-orbit coupling)\n0.1 (Elemental bulk Cn, exact exchange for correlated electrons (EECE))\n1.2 (Elemental bulk Cn, EECE + spin-orbit coupling)\n0.376 ± 0.030 (hcp solid; spin–orbit treatment)\n0.37 ± 0.11 (Adsorption-to-cohesion proxy, bulk estimate)\n0.113 (0 K, hcp lattice, Spin–orbit relativistic PBE)\n0.349 (0 K, hcp lattice, Spin–orbit relativistic PBEsol)\n0.373 (0 K, hcp lattice, Scaled spin–orbit relativistic PBEsol)\n0.513 (0 K, hcp lattice, Spin–orbit relativistic SCAN)\n0.088 (0 K, hcp lattice, Scalar-relativistic PBE)\n0.298 (0 K, hcp lattice, Scalar-relativistic PBEsol)\n0.317 (0 K, hcp lattice, Scaled scalar-relativistic PBEsol)\n0.473 (0 K, hcp lattice, Scalar-relativistic SCAN)\n0.920 (0 K, hcp lattice, Nonrelativistic PBE)\n1.333 (0 K, hcp lattice, Nonrelativistic PBEsol)\n1.198 (0 K, hcp lattice, Nonrelativistic SCAN)",
+      "reference": "https://doi.org/10.1016/j.ssc.2014.10.025, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966, https://doi.org/10.1002/anie.201906966"
+    },
+    "Surface binding energy (eV)": {
+      "data": "Data",
+      "reference": "Reference"
+    }
+  }
+}

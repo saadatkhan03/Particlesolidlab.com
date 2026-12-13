@@ -57,8 +57,8 @@
       "reference": "Reference"
     },
     "Bulk binding energy (eV)": {
-      "data": "0.0200 ± 0.0004(Solid ²⁰Ne, 0 K extrapolation)/0.0203 ± 0.0004(Solid ²²Ne, 0 K extrapolation)\n0.020613 (FCC Ne, equilibrium at 0 K, Aziz HFD-B model)\n0.01 (HCP, relaxed elemental model)",
-      "reference": "https://doi.org/10.1103/PhysRevB.3.3434, https://doi.org/10.1103/PhysRevB.77.024310, https://doi.org/10.1088/1367-2630/16/1/015018"
+      "data": "0.0200 ± 0.0004(Solid ²⁰Ne, 0 K extrapolation)/0.0203 ± 0.0004(Solid ²²Ne, 0 K extrapolation)\n0.020613 (FCC Ne, equilibrium at 0 K, Aziz HFD-B model)\n0.0313 (Monatomic FCC solid at equilibrium)\n0.0236 (Monatomic FCC solid at equilibrium)\n0.0229 (Monatomic FCC solid at equilibrium)\n0.0222 (Monatomic FCC solid at equilibrium)\n0.01 (HCP, relaxed elemental model)",
+      "reference": "https://doi.org/10.1103/PhysRevB.3.3434, https://doi.org/10.1103/PhysRevB.77.024310, https://doi.org/10.1051/epjconf/201613107004, https://doi.org/10.1051/epjconf/201613107004, https://doi.org/10.1051/epjconf/201613107004, https://doi.org/10.1051/epjconf/201613107004, https://doi.org/10.1088/1367-2630/16/1/015018"
     },
     "Surface binding energy (eV)": {
       "data": "0.022(Solid neon surface, electron-sputtering model), 0.02(Solid neon, sublimation-energy proxy in electron erosion model)",
