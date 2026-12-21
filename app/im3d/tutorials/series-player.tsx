@@ -57,17 +57,34 @@ function matchingTime(i: number, source: Language, target: Language, time: numbe
   return to + (time-from) / (oldEnd-from) * (newEnd-to);
 }
 
+type Quality = "auto" | "360" | "720" | "1080";
+type Playback = {
+  url: string;
+  time: number;
+  play: boolean;
+  captions: boolean;
+  speed: number;
+  volume: number;
+  muted: boolean;
+};
+function playlistFor(index: number, language: Language, quality: Quality) {
+  return base + "streams/" + number(index) + "-" + language + "/" +
+    (quality === "auto" ? "master.m3u8" : quality + "/index.m3u8");
+}
+
 export default function SeriesPlayer() {
   const [lang, setLang] = useState<Language>("en");
   const [i, setIndex] = useState(0);
   const [auto, setAuto] = useState(false);
+  const [quality, setQuality] = useState<Quality>("auto");
+  const [request, setRequest] = useState<Playback | null>(null);
   const [failed, setFailed] = useState(false);
+  const [height, setHeight] = useState(0);
   const video = useRef<HTMLVideoElement>(null);
-  const pending = useRef({ time: 0, play: false, captions: false, speed: 1 });
   const english = lang === "en";
   const t = (en: string, zh: string) => english ? en : zh;
-  const filename = "im3d-" + number(i) + "-" + lang + ".mp4";
-  const mp4 = base + "media/" + filename;
+  const playlist = playlistFor(i, lang, quality);
+  const activated = request?.url === playlist;
   const vtt = base + "captions/" + number(i) + "-" + lang + ".vtt";
   const currentPack = packs[i < 3 ? 0 : i < 5 ? 1 : 2];
   const explorer = base + "explore.html?lang=" + lang;
@@ -79,67 +96,112 @@ export default function SeriesPlayer() {
       const episode = Number(params.get("ep"));
       setIndex(Number.isInteger(episode) && episode >= 1 && episode <= episodes.length ? episode - 1 : 0);
       setLang(params.get("lang") === "zh" ? "zh" : "en");
+      setRequest(null);
+      setHeight(0);
+      setFailed(false);
     };
     readLocation();
     window.addEventListener("popstate", readLocation);
     return () => window.removeEventListener("popstate", readLocation);
   }, []);
 
-  function choose(next: number, language: Language, play: boolean, time = 0) {
+  function choose(next: number, language: Language, play: boolean, time = 0, resolution = quality) {
     const el = video.current;
     if (!el) return;
-    if (next === i && language === lang) {
+    const url = playlistFor(next, language, resolution);
+    if (url === playlist && activated && !failed && el.readyState >= 1) {
       el.currentTime = time;
       if (play) void el.play().catch(() => {});
     } else {
-      pending.current = {
-        time, play, speed: el.playbackRate,
-        captions: Array.from(el.textTracks).some(track =>
-          (track.kind === "captions" || track.kind === "subtitles") && track.mode === "showing"
-        ),
-      };
+      const captions = Array.from(el.textTracks).some(track =>
+        (track.kind === "captions" || track.kind === "subtitles") && track.mode === "showing"
+      );
+      setRequest(play || activated ? {
+        url, play, time, captions, speed: el.playbackRate, muted: el.muted, volume: el.volume,
+      } : null);
       el.pause();
       setFailed(false);
+      setHeight(0);
+      setQuality(resolution);
       setIndex(next);
       setLang(language);
-      window.history.replaceState(window.history.state, "", "?ep=" + (next + 1) + "&lang=" + language);
+      if (next !== i || language !== lang) {
+        window.history.replaceState(window.history.state, "", "?ep=" + (next + 1) + "&lang=" + language);
+      }
     }
     if (play && el.getBoundingClientRect().top < 50) el.scrollIntoView({ block: "start" });
   }
 
-  function switchLanguage(to: Language) {
+  function changeTrack(language: Language, resolution: Quality) {
     const el = video.current;
-    if (!el || lang === to) return;
-    const time = el.ended ? 0 : matchingTime(i, lang, to, el.currentTime);
-    choose(i, to, !el.paused && !el.ended, time);
+    if (!el || (lang === language && resolution === quality)) return;
+    const position = el.ended ? 0 : el.readyState ? el.currentTime : request?.time ?? 0;
+    const time = lang === language ? position : matchingTime(i, lang, language, position);
+    const play = el.readyState ? !el.paused && !el.ended : !!request?.play;
+    choose(i, language, play, time, resolution);
   }
 
+  // No playlist or media is requested until a viewer starts a lesson.
   useEffect(() => {
     const el = video.current;
-    if (!el) return;
-    const { time, play, captions, speed } = pending.current;
-    el.playbackRate = speed;
+    if (!el || !request) return;
+    const { url, play, time, speed, captions, muted, volume } = request;
+    let disposed = false;
+    let engine: import("hls.js").default | undefined;
+    const error = () => { if (!disposed) setFailed(true); };
     const seek = () => {
-      if (time > 0) el.currentTime = Math.min(time, el.duration);
+      if (time > 0) el.currentTime = Number.isFinite(el.duration) ? Math.min(time, el.duration) : time;
+      el.playbackRate = speed;
     };
-    // WebKit can reset the external track while loading embedded MP4 subtitles.
-    const restoreCaptions = () => {
+    const showCaptions = () => {
       const track = el.querySelector("track")?.track;
       if (captions && track) track.mode = "showing";
     };
-    if (el.readyState >= 2) restoreCaptions();
-    else el.addEventListener("loadeddata", restoreCaptions, { once: true });
-    if (el.readyState > 0) seek();
-    else {
-      el.addEventListener("loadedmetadata", seek, { once: true });
-      if (time > 0) el.preload = "metadata";
+    el.muted = muted;
+    el.volume = volume;
+    el.addEventListener("loadedmetadata", seek, { once: true });
+    el.addEventListener("loadeddata", showCaptions, { once: true });
+    el.addEventListener("error", error);
+    async function attach(target: HTMLVideoElement) {
+      const Hls = await import("hls.js/light").then(module => module.default).catch(() => null);
+      if (disposed) return;
+      if (Hls?.isSupported()) {
+        engine = new Hls({
+          startPosition: time,
+          startLevel: 0,
+          maxBufferLength: 20,
+          maxMaxBufferLength: 35,
+          backBufferLength: 20,
+        });
+        engine.on(Hls.Events.ERROR, (_, data) => { if (data.fatal) error(); });
+        engine.loadSource(url);
+        engine.attachMedia(target);
+      } else if (target.canPlayType("application/vnd.apple.mpegurl")) {
+        target.preload = "auto";
+        target.src = url;
+      } else {
+        return error();
+      }
+      if (play && !disposed) {
+        try { await target.play(); }
+        catch (ex) {
+          // Native controls stay available if the browser requires a second tap.
+          if (!(ex instanceof DOMException && ["NotAllowedError", "AbortError"].includes(ex.name))) error();
+        }
+      }
     }
-    if (play) void el.play().catch(() => {});
+    void attach(el).catch(error);
     return () => {
+      disposed = true;
       el.removeEventListener("loadedmetadata", seek);
-      el.removeEventListener("loadeddata", restoreCaptions);
+      el.removeEventListener("loadeddata", showCaptions);
+      el.removeEventListener("error", error);
+      engine?.destroy();
+      el.pause();
+      el.removeAttribute("src");
+      el.load();
     };
-  }, [mp4]);
+  }, [request]);
 
   return (
     <section className={s.course} lang={english ? "en" : "zh-CN"}>
@@ -149,25 +211,52 @@ export default function SeriesPlayer() {
           <h1>{t("IM3D video tutorials", "IM3D 视频教程")}</h1>
         </div>
         <div className={s.languages} role="group" aria-label={t("Narration language", "解说语言")}>
-          <button lang="en" aria-pressed={english} onClick={() => switchLanguage("en")}>English</button>
-          <button lang="zh-CN" aria-pressed={!english} onClick={() => switchLanguage("zh")}>中文</button>
+          <button lang="en" aria-pressed={english} onClick={() => changeTrack("en", quality)}>English</button>
+          <button lang="zh-CN" aria-pressed={!english} onClick={() => changeTrack("zh", quality)}>中文</button>
         </div>
       </header>
       <div className={s.layout}>
         <div className={s.lesson}>
-          <video ref={video} key={mp4} className={s.film} src={mp4} controls playsInline
-            preload="none" poster={poster(i,lang)} aria-label={episodes[i][lang][0]}
-            onError={({ currentTarget }) => {
-              if (currentTarget.src === files + filename) setFailed(true);
-              else currentTarget.src = files + filename;
-            }} onPlaying={() => setFailed(false)}
-            onEnded={() => {if (auto && i < 6) choose(i+1,lang,true);}}>
-            <track kind="captions" srcLang={t("en","zh-CN")} src={vtt} label={languageName} />
-          </video>
-          {failed && <p className={s.error} role="alert">{t("If playback is unavailable, download the MP4 below.", "如果无法在线播放，请下载下方的 MP4 文件。")}</p>}
+          <div className={s.screen} onContextMenu={event => event.preventDefault()}>
+            <video ref={video} key={playlist} className={s.film} controls={activated} playsInline
+              controlsList="nodownload" draggable={false} preload="none"
+              poster={poster(i,lang)} aria-label={episodes[i][lang][0]}
+              onLoadedData={event => setHeight(event.currentTarget.videoHeight)}
+              onResize={event => setHeight(event.currentTarget.videoHeight)}
+              onPlaying={event => {setHeight(event.currentTarget.videoHeight);setFailed(false);}}
+              onEnded={() => {if (auto && i < 6) choose(i+1,lang,true);}}>
+              <track kind="captions" srcLang={t("en","zh-CN")} src={vtt} label={languageName} />
+            </video>
+            {activated && height === 0 && !failed && (
+              <span className={s.loading} role="status">{t("Loading lesson…", "正在加载视频…")}</span>
+            )}
+            {!activated && (
+              <button className={s.start} onClick={() => choose(i,lang,true)}
+                aria-label={t("Play ","播放") + episodes[i][lang][0]}>
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                  <circle cx="32" cy="32" r="30" fill="#061626" fillOpacity=".88" stroke="#ffffff80" />
+                  <path d="M26 19.5L46 32 26 44.5Z" fill="white" stroke="white" strokeWidth="3" strokeLinejoin="round" />
+                </svg>
+              </button>
+            )}
+          </div>
+          {failed && <p className={s.error} role="alert">
+            {t("Playback interrupted. Try a lower quality or ", "播放中断。请降低画质或")}
+            <button onClick={() => choose(i, lang, true, video.current?.currentTime || request?.time || 0)}>
+              {t("retry", "重试")}
+            </button>
+          </p>}
           <div className={s.tools}>
             <span>{t("Episode ","第 ")}{number(i)}{t(""," 集")} &nbsp; / &nbsp; {stamp(chapters[i].duration[lang])}</span>
-            <a href={files + filename} download>{t("Download MP4", "下载 MP4")} ↓</a>
+            <label className={s.quality}>
+              {t("Quality", "画质")}
+              <select value={quality} onChange={event => changeTrack(lang, event.target.value as Quality)}>
+                <option value="auto">{t("Auto","自动")}{height && quality === "auto" ? " · " + height + "p" : ""}</option>
+                <option value="1080">1080p</option>
+                <option value="720">720p</option>
+                <option value="360">360p</option>
+              </select>
+            </label>
             <a href={vtt} download>{t("Captions", "字幕")} ↓</a>
           </div>
           <div aria-live="polite">
@@ -179,7 +268,7 @@ export default function SeriesPlayer() {
             {i < 6 ? <button onClick={() => choose(i+1,lang,true)}>{t("Next lesson", "下一集")} →</button> :
               <a href={explorer}>{t("Explore the results", "查看模拟结果")} →</a>}
           </div>
-          <details key={mp4+"-transcript"} className={s.transcript}>
+          <details key={playlist+"-transcript"} className={s.transcript}>
             <summary>{t("Transcript · Select a line to replay a step", "逐句讲稿 · 点击语句重播相应步骤")}</summary>
             <div>
               {chapters[i][lang].map(([start, line]) => (

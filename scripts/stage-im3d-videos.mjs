@@ -1,44 +1,63 @@
-// GitHub release downloads use application/octet-stream. Stage the original
-// files on Pages for inline playback, keeping the videos out of Git history.
-import { createHash } from "node:crypto";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { join } from "node:path";
-import { setTimeout as sleep } from "node:timers/promises";
+// The existing site is a static export. Keep HLS fragments on a dedicated
+// branch, out of main, source ZIPs and Releases. Never stage the MP4 masters.
+import { execFileSync } from "node:child_process";
+import { cp, mkdtemp, readFile, readdir, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
 
-const source = "https://github.com/saadatkhan03/Particlesolidlab.com/releases/download/im3d-tutorials-v1/";
-const target = "out/im3d/tutorials/media";
-const directory = process.env.IM3D_VIDEO_DIR;
+const repository = "https://github.com/saadatkhan03/Particlesolidlab.com.git";
+const branch = "im3d-streams-v1";
+const revision = "90621727fb11b53e4b719d5fa807cc17c7fd80f9";
+const destination = "out/im3d/tutorials/streams";
+const local = process.env.IM3D_STREAM_DIR;
 
-async function stage(file, expected) {
-  for (let attempt = 1; attempt <= 4; attempt++) {
-    try {
-      let data;
-      if (directory) data = await readFile(join(directory, file));
-      else {
-        const response = await fetch(source + file, { signal: AbortSignal.timeout(120000) });
-        if (!response.ok) throw new Error("HTTP " + response.status);
-        data = Buffer.from(await response.arrayBuffer());
+async function checkStreams(root) {
+  const expected = new Set();
+  for (const language of ["en", "zh"]) {
+    for (let i = 1; i <= 7; i++) {
+      const id = "0" + i + "-" + language;
+      const master = id + "/master.m3u8";
+      const choices = await readFile(join(root, master), "utf8");
+      expected.add(master);
+      let timeline;
+      for (const height of [360, 720, 1080]) {
+        const path = id + "/" + height + "/";
+        if (!choices.includes(height + "/index.m3u8")) throw Error("Missing quality in " + master);
+        const data = await readFile(join(root, path, "index.m3u8"), "utf8");
+        const segments = data.match(/^s\d{3}\.m4s$/gm) ?? [];
+        const durations = data.match(/^#EXTINF:.+$/gm) ?? [];
+        if (!data.includes("#EXT-X-ENDLIST") || !data.includes('URI="init.m4s"') ||
+            segments.length < 2 || durations.length !== segments.length ||
+            (timeline && timeline !== durations.join())) throw Error("Invalid stream " + path);
+        timeline = durations.join();
+        for (const name of ["index.m3u8", "init.m4s", ...segments]) expected.add(path + name);
       }
-      if (createHash("sha256").update(data).digest("hex") !== expected)
-        throw new Error("Checksum mismatch for " + file);
-      await writeFile(join(target, file), data);
-      console.log("Verified", file);
-      return;
-    } catch (error) {
-      if (directory || attempt === 4) throw error;
-      await sleep(1500 * attempt);
     }
   }
+  const entries = await readdir(root, { recursive: true, withFileTypes: true });
+  for (const entry of entries) {
+    if (entry.isDirectory()) continue;
+    const file = join(entry.parentPath, entry.name).slice(root.length + 1);
+    if (!entry.isFile() || !expected.delete(file)) throw Error("Unexpected media file " + file);
+  }
+  if (expected.size) throw Error("Missing stream files " + [...expected].slice(0, 3).join());
+  console.log("Verified 14 adaptive playlists and 42 aligned video streams");
 }
 
-if (directory || process.env.GITHUB_ACTIONS === "true") {
-  await mkdir(target, { recursive: true });
-  const manifest = await readFile(new URL("./im3d-videos.sha256", import.meta.url), "utf8");
-  const entries = manifest.trim().split(/\r?\n/);
-  if (entries.length !== 14) throw new Error("Expected seven IM3D episodes in both languages");
-  for (const line of entries) {
-    const [expected, file] = line.split(/\s+/);
-    if (!/^im3d-0[1-7]-(en|zh)\.mp4$/.test(file)) throw new Error("Invalid filename");
-    await stage(file, expected);
+if (local || process.env.GITHUB_ACTIONS === "true") {
+  const temp = await mkdtemp(join(tmpdir(), "im3d-streams-"));
+  try {
+    let source = local;
+    if (!source) {
+      execFileSync("git", ["clone", "--quiet", "--no-tags", "--single-branch",
+        "--depth", "1", "--branch", branch, repository, temp], { stdio: "inherit" });
+      const head = execFileSync("git", ["-C", temp, "rev-parse", "HEAD"], { encoding: "utf8" });
+      if (head.trim() !== revision) throw Error("Unexpected IM3D stream revision");
+      source = join(temp, "streams");
+    }
+    await checkStreams(resolve(source));
+    await cp(source, destination, { recursive: true });
+  } finally {
+    await rm(temp, { recursive: true, force: true });
   }
 }

@@ -466,3 +466,11 @@ new original JSON file, update its element mapping there. Rebuild the preview,
 rerun the exporter, and check the element tile, counts, download, screenshot
 links, and sitemap before publication. Do not edit generated public files by
 hand; they will be replaced at the next export.
+
+## IM3D video streaming
+
+The tutorial player requests video only after a viewer starts a lesson. Automatic quality uses the master HLS playlist. The other choices load the corresponding variant playlist. The public site is a static stream, so playback controls cannot prevent capture or copying of the segments.
+
+Keep the dedicated `im3d-streams-v1` branch available. The Pages build checks its revision against `scripts/stage-im3d-videos.mjs`, checks the playlists and copies only the streaming tree into the static export. The branch excludes fragments from Git source archives. Keep the original full-length MP4s offline. The public release `im3d-tutorials-v1` is for exercise ZIPs only.
+
+For a local static build with media, set `IM3D_STREAM_DIR` to the absolute path of a checkout's `streams` folder and run `npm run build:github`. Serve the resulting `out/` directory over HTTP. A normal local build skips fetching the video library. When replacing the library, stage a new versioned stream branch and update the branch and commit in the staging script together.

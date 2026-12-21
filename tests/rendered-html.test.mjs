@@ -71,3 +71,14 @@ test("publishes crawl directives", async () => {
   assert.match(sitemap, /https:\/\/www\.particlesolidlab\.com\/research/);
   assert.match(sitemap, /https:\/\/www\.particlesolidlab\.com\/mentoring/);
 });
+
+test("IM3D serves a quality selector without direct video downloads", async () => {
+  const response = await render("/im3d/tutorials");
+  const html = await response.text();
+  assert.match(html, /<video\b[^>]*controlsList="nodownload"/i);
+  for (const quality of ["auto", "360", "720", "1080"]) {
+    assert.ok(html.includes('value="' + quality + '"'), quality);
+  }
+  assert.doesNotMatch(html, /(?:href|src)="[^"]*\.mp4/i);
+  assert.match(html, /06-07-FeNiAl\.zip/);
+});
