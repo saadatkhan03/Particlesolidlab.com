@@ -66,7 +66,8 @@ export default function SeriesPlayer() {
   const pending = useRef({ time: 0, play: false, captions: false, speed: 1 });
   const english = lang === "en";
   const t = (en: string, zh: string) => english ? en : zh;
-  const mp4 = files + "im3d-" + number(i) + "-" + lang + ".mp4";
+  const filename = "im3d-" + number(i) + "-" + lang + ".mp4";
+  const mp4 = base + "media/" + filename;
   const vtt = base + "captions/" + number(i) + "-" + lang + ".vtt";
   const currentPack = packs[i < 3 ? 0 : i < 5 ? 1 : 2];
   const explorer = base + "explore.html?lang=" + lang;
@@ -93,7 +94,9 @@ export default function SeriesPlayer() {
     } else {
       pending.current = {
         time, play, speed: el.playbackRate,
-        captions: Array.from(el.textTracks).some(track => track.mode === "showing"),
+        captions: Array.from(el.textTracks).some(track =>
+          (track.kind === "captions" || track.kind === "subtitles") && track.mode === "showing"
+        ),
       };
       el.pause();
       setFailed(false);
@@ -118,15 +121,24 @@ export default function SeriesPlayer() {
     el.playbackRate = speed;
     const seek = () => {
       if (time > 0) el.currentTime = Math.min(time, el.duration);
-      if (captions && el.textTracks.length) el.textTracks[0].mode = "showing";
     };
+    // WebKit can reset the external track while loading embedded MP4 subtitles.
+    const restoreCaptions = () => {
+      const track = el.querySelector("track")?.track;
+      if (captions && track) track.mode = "showing";
+    };
+    if (el.readyState >= 2) restoreCaptions();
+    else el.addEventListener("loadeddata", restoreCaptions, { once: true });
     if (el.readyState > 0) seek();
     else {
       el.addEventListener("loadedmetadata", seek, { once: true });
       if (time > 0) el.preload = "metadata";
     }
     if (play) void el.play().catch(() => {});
-    return () => el.removeEventListener("loadedmetadata", seek);
+    return () => {
+      el.removeEventListener("loadedmetadata", seek);
+      el.removeEventListener("loadeddata", restoreCaptions);
+    };
   }, [mp4]);
 
   return (
@@ -145,14 +157,17 @@ export default function SeriesPlayer() {
         <div className={s.lesson}>
           <video ref={video} key={mp4} className={s.film} src={mp4} controls playsInline
             preload="none" poster={poster(i,lang)} aria-label={episodes[i][lang][0]}
-            onError={() => setFailed(true)} onPlaying={() => setFailed(false)}
+            onError={({ currentTarget }) => {
+              if (currentTarget.src === files + filename) setFailed(true);
+              else currentTarget.src = files + filename;
+            }} onPlaying={() => setFailed(false)}
             onEnded={() => {if (auto && i < 6) choose(i+1,lang,true);}}>
             <track kind="captions" srcLang={t("en","zh-CN")} src={vtt} label={languageName} />
           </video>
           {failed && <p className={s.error} role="alert">{t("If playback is unavailable, download the MP4 below.", "如果无法在线播放，请下载下方的 MP4 文件。")}</p>}
           <div className={s.tools}>
             <span>{t("Episode ","第 ")}{number(i)}{t(""," 集")} &nbsp; / &nbsp; {stamp(chapters[i].duration[lang])}</span>
-            <a href={mp4} download>{t("Download MP4", "下载 MP4")} ↓</a>
+            <a href={files + filename} download>{t("Download MP4", "下载 MP4")} ↓</a>
             <a href={vtt} download>{t("Captions", "字幕")} ↓</a>
           </div>
           <div aria-live="polite">
