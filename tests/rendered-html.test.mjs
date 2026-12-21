@@ -13,6 +13,7 @@ const routes = [
   "/uncertainty",
   "/fenial",
   "/im3d",
+  "/im3d/tutorials",
   "/mentoring",
 ];
 

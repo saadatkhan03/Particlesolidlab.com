@@ -1,0 +1,123 @@
+WEBVTT
+
+00:00:00.870 --> 00:00:05.257
+Inside this six-hundred-nanometer cube are
+twelve alloy precipitates.
+
+00:00:05.257 --> 00:00:09.517
+Starting with their actual coordinates,
+we'll build two mesh files.
+
+00:00:10.320 --> 00:00:12.554
+Open the supplied table of centers.
+
+00:00:12.554 --> 00:00:15.618
+Each row gives three coordinates for one
+sphere.
+
+00:00:15.618 --> 00:00:17.916
+Here the radius is sixty nanometers.
+
+00:00:18.737 --> 00:00:20.399
+Check the geometry first.
+
+00:00:20.399 --> 00:00:24.191
+Each pair of centers must be at least one
+diameter apart.
+
+00:00:24.191 --> 00:00:27.450
+Then check that every sphere fits inside
+the box.
+
+00:00:28.320 --> 00:00:30.574
+Divide the surface into triangles.
+
+00:00:30.574 --> 00:00:33.292
+Our template approximates one sphere with
+
+00:00:33.292 --> 00:00:36.408
+forty-two vertices and eighty triangular
+faces.
+
+00:00:37.237 --> 00:00:40.079
+Add the center coordinates to each local
+vertex.
+
+00:00:40.079 --> 00:00:44.224
+That places a copy of the sphere at its
+assigned position in the file.
+
+00:00:45.070 --> 00:00:47.036
+Now shift the vertex indices.
+
+00:00:47.036 --> 00:00:50.765
+The first sphere starts at zero, the next
+at forty-two.
+
+00:00:50.765 --> 00:00:54.561
+Add forty-two to each triangle index for
+every new copy.
+
+00:00:55.403 --> 00:00:58.516
+Run this command inside the companion
+folder.
+
+00:00:58.516 --> 00:01:01.491
+The script checks the mesh, then writes the
+
+00:01:01.491 --> 00:01:04.742
+input and both PLY2 files into a new
+directory.
+
+00:01:05.570 --> 00:01:06.866
+Open the first file.
+
+00:01:06.866 --> 00:01:11.271
+Eight and twelve are the vertex and
+triangle counts of the iron box.
+
+00:01:11.271 --> 00:01:13.410
+Eight rows of coordinates follow.
+
+00:01:14.237 --> 00:01:15.740
+Look at the first face.
+
+00:01:15.740 --> 00:01:18.550
+Three tells us the face has three vertices.
+
+00:01:18.550 --> 00:01:21.098
+Six, five, and seven are their indices.
+
+00:01:21.098 --> 00:01:22.667
+Counting starts at zero.
+
+00:01:23.487 --> 00:01:26.102
+The second file holds all twelve spheres.
+
+00:01:26.102 --> 00:01:29.292
+Together they have five hundred and four
+vertices,
+
+00:01:29.292 --> 00:01:32.099
+and nine hundred and sixty triangular
+faces.
+
+00:01:32.903 --> 00:01:34.488
+There's a subtle detail.
+
+00:01:34.488 --> 00:01:37.063
+Flat facets change the enclosed volume.
+
+00:01:37.063 --> 00:01:41.948
+These meshes occupy about four point two
+five percent of the nominal cube.
+
+00:01:42.820 --> 00:01:44.364
+We have two surface files.
+
+00:01:44.364 --> 00:01:47.097
+But which one is iron, and which one is
+alloy?
+
+00:01:47.097 --> 00:01:48.879
+The answer is in another file.

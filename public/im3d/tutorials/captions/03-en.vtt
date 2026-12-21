@@ -1,0 +1,120 @@
+WEBVTT
+
+00:00:00.870 --> 00:00:05.707
+Let's embed a seven-nanometer iron nickel
+aluminum precipitate in iron.
+
+00:00:05.707 --> 00:00:09.386
+A center and a radius are enough to define
+the sphere.
+
+00:00:10.237 --> 00:00:12.856
+Open a fresh copy of the CSG example.
+
+00:00:12.856 --> 00:00:14.555
+Keep the same gold beam.
+
+00:00:14.555 --> 00:00:17.954
+A separate directory protects your bulk
+results.
+
+00:00:18.820 --> 00:00:20.817
+Set the geometry type to one.
+
+00:00:20.817 --> 00:00:24.812
+Set the no-substrate flag to zero to keep
+the iron matrix.
+
+00:00:24.812 --> 00:00:26.809
+Now define the two materials.
+
+00:00:27.653 --> 00:00:30.673
+Material one is pure iron, with one
+element.
+
+00:00:30.673 --> 00:00:33.830
+Material two contains three elements in
+order.
+
+00:00:33.830 --> 00:00:35.682
+Iron, nickel, and aluminum.
+
+00:00:36.487 --> 00:00:39.237
+Use that same order for the atomic
+fractions.
+
+00:00:39.237 --> 00:00:40.887
+Check that they sum to one.
+
+00:00:40.887 --> 00:00:44.310
+Keep the displacement thresholds in the
+same order, too.
+
+00:00:45.153 --> 00:00:46.610
+Find the geometry block.
+
+00:00:46.610 --> 00:00:48.491
+The first one selects a sphere.
+
+00:00:48.491 --> 00:00:52.193
+The two beneath it assigns the sphere to
+the second material.
+
+00:00:52.987 --> 00:00:56.573
+The next four numbers give the three center
+coordinates,
+
+00:00:56.573 --> 00:00:59.264
+followed by the radius, all in nanometers.
+
+00:00:59.264 --> 00:01:01.697
+Our center is fifteen nanometers deep.
+
+00:01:02.570 --> 00:01:06.504
+Along a line through the center, fifteen
+minus seven gives eight.
+
+00:01:06.504 --> 00:01:08.682
+Fifteen plus seven gives twenty-two.
+
+00:01:08.682 --> 00:01:10.800
+Those are our two interface depths.
+
+00:01:11.653 --> 00:01:14.163
+To move the sphere, change its center.
+
+00:01:14.163 --> 00:01:16.937
+To resize it, change just the last number.
+
+00:01:16.937 --> 00:01:20.768
+For this calculation, restore the seven-
+nanometer radius.
+
+00:01:21.570 --> 00:01:25.167
+Keep the remaining control lines and the
+closing record.
+
+00:01:25.167 --> 00:01:29.983
+Save the file, create the output folder,
+and run the same executable again.
+
+00:01:30.820 --> 00:01:33.974
+Here is the profile averaged across the
+target.
+
+00:01:33.974 --> 00:01:36.658
+Only some trajectories cross the sphere.
+
+00:01:36.658 --> 00:01:39.879
+A depth profile alone can hide local
+variations.
+
+00:01:40.737 --> 00:01:42.036
+One sphere is easy.
+
+00:01:42.036 --> 00:01:44.157
+With thousands of precipitates,
+
+00:01:44.157 --> 00:01:47.783
+how can we give IM3D the whole structure in
+one step?

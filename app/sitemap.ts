@@ -19,13 +19,15 @@ const routes = [
   { path: "/uncertainty", priority: 0.8, changeFrequency: "yearly" },
   { path: "/fenial", priority: 0.8, changeFrequency: "yearly" },
   { path: "/im3d", priority: 0.8, changeFrequency: "yearly" },
+  { path: "/im3d/tutorials", priority: 0.8, changeFrequency: "monthly" },
   { path: "/mentoring", priority: 0.5, changeFrequency: "yearly" },
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const sitePages = routes.map(({ path, priority, changeFrequency }) => ({
     url: `${siteUrl}${path}`,
-    lastModified,
+    lastModified: ["/im3d", "/im3d/tutorials", "/software"].includes(path)
+      ? new Date("2026-12-21") : lastModified,
     changeFrequency,
     priority,
   }));

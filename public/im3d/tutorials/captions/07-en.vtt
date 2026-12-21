@@ -1,0 +1,155 @@
+WEBVTT
+
+00:00:00.870 --> 00:00:02.664
+Remember our opening question?
+
+00:00:02.664 --> 00:00:05.176
+Is the most common stopping depth for gold
+
+00:00:05.176 --> 00:00:08.047
+also where we see the most atomic
+displacements?
+
+00:00:08.903 --> 00:00:11.454
+Start with the energy deposition file.
+
+00:00:11.454 --> 00:00:13.535
+Open it in a compatible viewer.
+
+00:00:13.535 --> 00:00:16.958
+Here, each data record represents one
+scoring cell.
+
+00:00:17.820 --> 00:00:21.136
+The first three columns give fractional
+positions.
+
+00:00:21.136 --> 00:00:24.917
+Use the box dimensions in the header to
+locate each cell.
+
+00:00:24.917 --> 00:00:28.830
+Columns four and five contain electronic
+and phonon energy.
+
+00:00:29.653 --> 00:00:31.738
+Map color to column four first.
+
+00:00:31.738 --> 00:00:35.369
+This is electronic energy deposition near
+the surface.
+
+00:00:35.369 --> 00:00:39.000
+Brighter cells accumulated more energy
+during the run.
+
+00:00:39.820 --> 00:00:43.280
+Keep the color scale fixed and switch to
+column five.
+
+00:00:43.280 --> 00:00:47.916
+This is the phonon channel, shown over
+exactly the same spatial window.
+
+00:00:48.737 --> 00:00:53.319
+Take one layer of the three-dimensional map
+and sum every cell across it.
+
+00:00:53.319 --> 00:00:55.641
+Repeat that operation for each depth.
+
+00:00:56.487 --> 00:01:01.814
+Divide each layer's energy by the incident
+ion count and the layer thickness.
+
+00:01:01.814 --> 00:01:06.795
+Convert electronvolts to kiloelectronvolts
+to obtain these two profiles.
+
+00:01:07.653 --> 00:01:09.432
+Sum over the entire target.
+
+00:01:09.432 --> 00:01:14.569
+Per incident gold ion, the electronic
+channel receives about twenty-four point
+
+00:01:14.569 --> 00:01:19.575
+three kiloelectronvolts, and the phonon
+channel about sixty-eight point one.
+
+00:01:20.403 --> 00:01:22.615
+Now open the displacement files.
+
+00:01:22.615 --> 00:01:27.590
+In this build, both material files repeat
+the same total in column four.
+
+00:01:27.590 --> 00:01:29.318
+Use that total only once.
+
+00:01:30.153 --> 00:01:33.297
+These bright regions record displacement
+events.
+
+00:01:33.297 --> 00:01:36.506
+Vacancies and interstitials have their own
+files.
+
+00:01:36.506 --> 00:01:41.549
+A displacement count alone cannot predict
+how many defects survive over time.
+
+00:01:42.403 --> 00:01:43.688
+Sum by depth again.
+
+00:01:43.688 --> 00:01:47.812
+The displacement profile peaks at nine
+point five nanometers,
+
+00:01:47.812 --> 00:01:51.665
+with about seventy events per incident ion
+per nanometer.
+
+00:01:52.487 --> 00:01:54.606
+Finally, switch to implanted gold.
+
+00:01:54.606 --> 00:01:57.910
+Out of a hundred thousand incident ions,
+ninety-three
+
+00:01:57.910 --> 00:02:01.650
+thousand one hundred sixty-seven were
+recorded as implanted.
+
+00:02:02.487 --> 00:02:06.440
+The implantation peak is at fifteen point
+five nanometers.
+
+00:02:06.440 --> 00:02:08.144
+Align the two depth axes.
+
+00:02:08.144 --> 00:02:10.598
+The peaks fall six nanometers apart.
+
+00:02:11.403 --> 00:02:12.635
+There's our answer.
+
+00:02:12.635 --> 00:02:15.680
+In this calculation, the displacement peak
+lies
+
+00:02:15.680 --> 00:02:18.855
+closer to the surface than the implantation
+peak.
+
+00:02:18.855 --> 00:02:22.484
+We're comparing distributions across many
+ion histories.
+
+00:02:23.320 --> 00:02:26.925
+Now change one geometry parameter and keep
+the beam fixed.
+
+00:02:26.925 --> 00:02:31.836
+Use the same analysis to discover where the
+two peaks lie in your own material.

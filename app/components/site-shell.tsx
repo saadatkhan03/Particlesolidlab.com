@@ -81,7 +81,8 @@ export function SiteHeader() {
                     "/uncertainty",
                     "/electron-transport",
                     "/im3d",
-                  ].includes(pathname));
+                    "/im3d/tutorials",
+                  ].includes(pathname.replace(/\/$/, "")));
               return (
                 <Link
                   key={item.href}

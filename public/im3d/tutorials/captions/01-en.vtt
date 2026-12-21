@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.870 --> 00:00:06.393
+A gold ion approaches an iron surface with
+a hundred kiloelectronvolts of energy.
+
+00:00:06.393 --> 00:00:07.688
+Where will it stop?
+
+00:00:08.487 --> 00:00:10.447
+Now consider a second question.
+
+00:00:10.447 --> 00:00:13.798
+Where along its path will it displace the
+most atoms?
+
+00:00:13.798 --> 00:00:15.758
+Will those two depths coincide?
+
+00:00:16.570 --> 00:00:19.524
+A collision transfers energy to an iron
+atom.
+
+00:00:19.524 --> 00:00:23.988
+That recoil can strike other atoms, setting
+off a collision cascade.
+
+00:00:24.820 --> 00:00:28.448
+This is the origin of primary radiation
+damage.
+
+00:00:28.448 --> 00:00:34.547
+IM3D uses Monte Carlo sampling to simulate
+many particle histories in parallel.
+
+00:00:35.403 --> 00:00:39.794
+Using the binary collision approximation,
+it follows energy transfers
+
+00:00:39.794 --> 00:00:44.121
+and records displacements and energy
+deposition in three dimensions.
+
+00:00:44.987 --> 00:00:49.845
+Bulk and layered targets are convenient
+when composition varies only with depth.
+
+00:00:49.845 --> 00:00:53.854
+But two regions at the same depth can have
+different compositions.
+
+00:00:54.653 --> 00:00:56.656
+Look at these two entry points.
+
+00:00:56.656 --> 00:00:57.948
+One path meets iron.
+
+00:00:57.948 --> 00:01:00.468
+The other crosses an alloy precipitate.
+
+00:01:00.468 --> 00:01:03.893
+A three-dimensional model preserves that
+distinction.
+
+00:01:04.737 --> 00:01:10.155
+In IM3D, constructive solid geometry lets
+us describe a sphere directly.
+
+00:01:10.155 --> 00:01:14.745
+For complex interfaces, we can use a
+triangular surface mesh.
+
+00:01:15.570 --> 00:01:18.530
+Here is the iron alloy we actually
+simulated.
+
+00:01:18.530 --> 00:01:21.162
+To answer our two questions, let's start
+
+00:01:21.162 --> 00:01:24.056
+with a calculation you can run in pure
+iron.

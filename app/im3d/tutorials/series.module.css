@@ -1,0 +1,124 @@
+.course {
+  padding: 34px 0 80px;
+  --accent: #086e76;
+}
+.heading, .navTitle, .links, .tools, .explore {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+.heading { margin-bottom: 28px; align-items: flex-end; }
+.heading h1 { font-size: clamp(36px, 4vw, 54px); margin-top: 9px; }
+.languages {
+  background: var(--mist);
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  display: flex;
+  gap: 3px;
+}
+.languages button {
+  padding: 7px 17px;
+  font-weight: 650;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.languages button[aria-pressed=true] { color: white; background: var(--teal); }
+.layout { display: grid; grid-template-columns: minmax(0, 2.14fr) minmax(320px, 1fr); gap: clamp(20px, 3vw, 42px); }
+.lesson { min-width: 0; }
+.film {
+  width: 100%;
+  aspect-ratio: 16/9;
+  display: block;
+  border-radius: var(--radius);
+  background: #071627;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 112px;
+}
+.course h2 { font-size: clamp(27px, 3vw, 35px); margin-bottom: 10px; }
+.course p:not(:global(.eyebrow)) { color: var(--muted); font-size: 16px; }
+.tools { margin: 13px 0 24px; gap: 12px 17px; font-size: 14px; }
+.tools span, .course small {
+  font: 600 12px/1.4 var(--mono);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .045em;
+}
+.tools span { margin-right: auto; }
+.tools a, .links button, .links a, .transcript summary {
+  color: var(--accent);
+  font-weight: 680;
+  cursor: pointer;
+}
+.tools a:hover, .links button:hover, .links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.links { font-size: 15px; margin-top: 18px; }
+.transcript { border-top: 1px solid var(--line); margin-top: 18px; font-size: 15px; }
+.transcript summary { padding: 14px 0; }
+.transcript > div { max-height: 310px; overflow: auto; }
+.transcript button {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 54px 1fr;
+  padding: 9px 12px;
+  text-align: left;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.transcript button span { color: var(--accent); font: 600 13px/1.9 var(--mono); }
+.transcript button:focus-visible, .episode:focus-visible { outline-offset: -3px; }
+.playlist { display: grid; align-self: start; gap: 4px; }
+.navTitle { font-size: 15px; padding: 2px 5px 12px; border-bottom: 1px solid var(--line); margin-bottom: 7px; }
+.navTitle label { cursor: pointer; font-size: 14px; color: var(--muted); display: flex; align-items: center; gap: 7px; }
+.navTitle input { width: 16px; height: 16px; accent-color: var(--teal); }
+.episode {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 10px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 670;
+  line-height: 1.34;
+}
+.episode img { width: 32%; max-width: 104px; height: auto; border-radius: 6px; }
+.episode small { display: block; margin-bottom: 4px; }
+.episode:hover, .transcript button:hover { background: var(--mist); }
+.episode[aria-current=true] { background: #ecf8f8; border-color: #9bcdd0; box-shadow: inset 3px 0 var(--teal); }
+.episode[aria-current=true] small { color: var(--accent); }
+.explore { background: var(--mist); padding: clamp(24px,3vw,42px); margin: 42px 0 54px; border-radius: var(--radius); border: 1px solid var(--line); }
+.explore > div { flex: 1 1 460px; max-width: 730px; }
+.explore h2 { margin-top: 11px; }
+.packs { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; margin-top: 24px; }
+.packs a { padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); }
+.packs a:hover { border-color: var(--teal); box-shadow: var(--shadow); }
+.packs h3 { font-size: 24px; margin: 11px 0 8px; }
+.packs small { color: var(--accent); }
+.course .packs p:not(:global(.eyebrow)) { font-size: 15px; }
+.course .note:not(:global(.eyebrow)) { font-size: 14px; max-width: 900px; margin-top: 19px; }
+.course .error:not(:global(.eyebrow)) { color: #8a491b; margin-top: 14px; }
+@media (max-width: 900px) {
+  .layout { display: block; }
+  .playlist { margin-top: 26px; }
+  .episode { padding: 9px 12px; }
+  .packs { grid-template-columns: 1fr; }
+  .heading { gap: 19px; }
+  .explore { margin: 29px 0 38px; gap: 18px; }
+}
+@media (max-width: 540px) {
+  .course { padding: 24px 0 46px; }
+  .heading { margin-bottom: 18px; }
+  .heading h1 { font-size: 33px; }
+  .tools span { width: 100%; }
+  .tools { justify-content: flex-start; gap: 7px 18px; }
+  .film { border-radius: 10px; }
+  .links { gap: 9px; font-size: 14px; }
+  .languages button { min-height: 39px; }
+}

@@ -106,6 +106,16 @@ export function ProjectPage({ slug }: { slug: ProjectSlug }) {
             </span>
           ))}
         </div>
+        {slug === "im3d" && (
+          <div className="button-row">
+            <Link className="button button-primary" href="/im3d/tutorials">
+              Watch the IM3D tutorials →
+            </Link>
+            <Link className="button button-secondary" href="/im3d/tutorials?lang=zh" lang="zh-CN">
+              观看中文教程
+            </Link>
+          </div>
+        )}
       </PageHero>
 
       <section className="content-section">

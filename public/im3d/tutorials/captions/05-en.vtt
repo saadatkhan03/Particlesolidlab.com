@@ -1,0 +1,122 @@
+WEBVTT
+
+00:00:00.870 --> 00:00:03.808
+The two mesh files describe geometry.
+
+00:00:03.808 --> 00:00:09.048
+Open Config.in to tell IM3D which material
+belongs to each region.
+
+00:00:09.903 --> 00:00:12.378
+Enter the directory we just built.
+
+00:00:12.378 --> 00:00:15.216
+Keep both meshes beside the input file.
+
+00:00:15.216 --> 00:00:17.108
+Check the names carefully.
+
+00:00:17.108 --> 00:00:18.928
+Both extensions are PLY2.
+
+00:00:19.737 --> 00:00:22.170
+Select geometry type two for FETM.
+
+00:00:22.170 --> 00:00:25.534
+Since the iron box is already an explicit
+mesh,
+
+00:00:25.534 --> 00:00:29.255
+switch off the additional substrate in this
+example.
+
+00:00:30.070 --> 00:00:32.311
+Read the material blocks in order.
+
+00:00:32.311 --> 00:00:33.102
+One is iron.
+
+00:00:33.102 --> 00:00:34.222
+Two is the alloy.
+
+00:00:34.222 --> 00:00:39.232
+Material identifiers are separate from the
+atomic numbers of their elements.
+
+00:00:40.070 --> 00:00:41.640
+Find the geometry block.
+
+00:00:41.640 --> 00:00:44.910
+Its first three lines give the search grid
+origin,
+
+00:00:44.910 --> 00:00:48.703
+the number of boxes along each axis, and
+their dimensions.
+
+00:00:49.570 --> 00:00:52.494
+The search grid helps locate nearby
+triangles.
+
+00:00:52.494 --> 00:00:57.832
+The separate grid for scoring energy and
+damage is defined in the structure section.
+
+00:00:58.653 --> 00:01:00.078
+Next come two twos.
+
+00:01:00.078 --> 00:01:02.626
+The first selects the PLY2 format.
+
+00:01:02.626 --> 00:01:06.600
+The second tells the program to read two
+mesh groups.
+
+00:01:07.403 --> 00:01:09.563
+Group one reads the first file.
+
+00:01:09.563 --> 00:01:12.351
+One is the material identifier for iron.
+
+00:01:12.351 --> 00:01:14.371
+Twelve is the triangle count.
+
+00:01:14.371 --> 00:01:16.671
+Check it against the file header.
+
+00:01:17.487 --> 00:01:19.678
+Group two reads the second file.
+
+00:01:19.678 --> 00:01:21.391
+Two identifies the alloy.
+
+00:01:21.391 --> 00:01:26.048
+Nine hundred and sixty counts the faces
+across all twelve particles.
+
+00:01:26.903 --> 00:01:30.752
+Keep unit scaling, zero rotation, and zero
+translation.
+
+00:01:30.752 --> 00:01:33.551
+Build the search grid on your first run.
+
+00:01:33.551 --> 00:01:37.120
+Check the orientation and position of the
+geometry.
+
+00:01:37.987 --> 00:01:43.222
+After launch, check each filename, material
+identifier, and face count in the log.
+
+00:01:43.222 --> 00:01:46.607
+This small pilot is for checking the
+geometry import.
+
+00:01:47.403 --> 00:01:51.954
+If the substrate supplies the iron, the
+alloy can move into the first file.
+
+00:01:51.954 --> 00:01:56.200
+Next we'll use that arrangement for nearly
+five thousand precipitates.

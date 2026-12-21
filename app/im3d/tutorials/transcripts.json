@@ -1,0 +1,744 @@
+[
+  {
+    "en": [
+      [
+        0.0,
+        "A gold ion approaches an iron surface with a hundred kiloelectronvolts of energy. Where will it stop?"
+      ],
+      [
+        8.167,
+        "Now consider a second question. Where along its path will it displace the most atoms? Will those two depths coincide?"
+      ],
+      [
+        16.25,
+        "A collision transfers energy to an iron atom. That recoil can strike other atoms, setting off a collision cascade."
+      ],
+      [
+        24.5,
+        "This is the origin of primary radiation damage. IM3D uses Monte Carlo sampling to simulate many particle histories in parallel."
+      ],
+      [
+        35.083,
+        "Using the binary collision approximation, it follows energy transfers and records displacements and energy deposition in three dimensions."
+      ],
+      [
+        44.667,
+        "Bulk and layered targets are convenient when composition varies only with depth. But two regions at the same depth can have different compositions."
+      ],
+      [
+        54.333,
+        "Look at these two entry points. One path meets iron. The other crosses an alloy precipitate. A three-dimensional model preserves that distinction."
+      ],
+      [
+        64.417,
+        "In IM3D, constructive solid geometry lets us describe a sphere directly. For complex interfaces, we can use a triangular surface mesh."
+      ],
+      [
+        75.25,
+        "Here is the iron alloy we actually simulated. To answer our two questions, let's start with a calculation you can run in pure iron."
+      ]
+    ],
+    "zh": [
+      [
+        0.0,
+        "一颗能量为一百千电子伏的金离子，正飞向铁表面。它会在哪里停下？"
+      ],
+      [
+        7.417,
+        "再想一个问题，沿途哪里的原子位移最多？这两个位置会重合吗？"
+      ],
+      [
+        13.917,
+        "碰撞中，金离子把能量传给铁原子。反冲原子又能撞击其他原子，形成碰撞级联。"
+      ],
+      [
+        22.0,
+        "我们要研究的，就是辐照初期产生的损伤。IM3D 用蒙特卡罗方法模拟大量这样的粒子轨迹。"
+      ],
+      [
+        31.333,
+        "它采用二体碰撞近似，逐次计算能量传递，并在三维空间中统计位移和能量沉积。"
+      ],
+      [
+        39.417,
+        "如果材料只随深度变化，块体或多层模型就很方便。可是在同一深度，也可能存在两种材料。"
+      ],
+      [
+        48.667,
+        "看这两个入射点。一条路径经过铁，另一条穿过合金析出相。这正是三维几何的价值。"
+      ],
+      [
+        57.083,
+        "在 IM3D 中，简单的球可以用 CSG 直接定义。复杂的界面，则可以用 FETM 三角网格来描述。"
+      ],
+      [
+        66.667,
+        "这是我们实际计算的铁基合金。要找到刚才两个问题的答案，先从一次纯铁模拟开始。"
+      ]
+    ],
+    "duration": {
+      "en": 86,
+      "zh": 76
+    }
+  },
+  {
+    "en": [
+      [
+        0.0,
+        "For your first IM3D simulation, let's measure one thing. How deep do gold ions come to rest in pure iron?"
+      ],
+      [
+        8.75,
+        "Copy the supplied bulk example. Put the executable, its matching data directory, and the input file together in the case folder."
+      ],
+      [
+        17.917,
+        "Open Config.in and find the ion beam section. Gold has atomic number seventy-nine. The next entry specifies its atomic mass."
+      ],
+      [
+        28.083,
+        "Enter energy in electronvolts. A hundred kiloelectronvolts becomes a hundred thousand. Set the number of incident ions on a separate line."
+      ],
+      [
+        38.75,
+        "Set the direction to zero, zero, one for normal incidence along positive z. Distribution zero randomizes the entry points across the surface."
+      ],
+      [
+        49.583,
+        "Choose geometry type zero and keep the iron layer in the example. Multiply the cell count by the cell size to find the length along each axis."
+      ],
+      [
+        60.0,
+        "In the material block, check the atomic number and the number density of iron. This example uses a displacement threshold of forty electronvolts."
+      ],
+      [
+        70.417,
+        "Keep the raw counts and switch on energy deposition. In a terminal, create the output directory from inside your case folder."
+      ],
+      [
+        79.167,
+        "Run the command shown to capture the log. When the program returns, read the last five lines and check that the results were saved."
+      ],
+      [
+        88.0,
+        "Open the depth profile. In this output, column one is the bin index, column two counts implanted ions, and column nine counts displacement events."
+      ],
+      [
+        98.75,
+        "The index starts at zero. Add one half, then multiply by the bin thickness. That gives the depth at the center of each layer."
+      ],
+      [
+        107.5,
+        "This curve comes from our pure iron run. How much extra input would it take to put one alloy sphere in the path of the beam?"
+      ]
+    ],
+    "zh": [
+      [
+        0.0,
+        "第一次使用 IM3D，我们只做一件事，算出金离子在纯铁中的注入深度分布。"
+      ],
+      [
+        8.167,
+        "复制配套的块体算例。在同一个目录里，放好可执行程序、配套的数据目录和输入文件。"
+      ],
+      [
+        16.833,
+        "打开 Config.in。先找离子束这一段。金的原子序数是七十九，下面一项是它的原子质量。"
+      ],
+      [
+        25.25,
+        "能量的单位是电子伏。一百千电子伏就填十万。粒子总数在另一行设置，两者别混淆。"
+      ],
+      [
+        33.417,
+        "把方向设为零、零、一，离子沿正向垂直入射。分布选零，让入射点在表面随机分布。"
+      ],
+      [
+        41.167,
+        "几何类型选零。保留算例里的纯铁层。网格数乘以每格尺寸，就是相应方向的计算长度。"
+      ],
+      [
+        49.667,
+        "在材料段，检查铁的原子序数和原子数密度。这里把离位阈能设为四十电子伏。"
+      ],
+      [
+        57.25,
+        "保留原始计数，开启能量沉积输出。然后在算例目录中，创建保存结果的文件夹。"
+      ],
+      [
+        65.167,
+        "执行屏幕上的命令，把运行信息写入日志。程序结束后，查看最后五行，确认结果已经保存。"
+      ],
+      [
+        74.167,
+        "打开深度分布文件。第一列是网格编号，第二列是注入离子数，第九列是位移事件数。"
+      ],
+      [
+        82.25,
+        "编号从零开始。加上零点五，再乘以每格厚度，就能把横坐标换成每一层的中心深度。"
+      ],
+      [
+        90.417,
+        "这条曲线来自刚才的纯铁计算。现在把一个合金球放到离子经过的地方，几何输入会变得多复杂？"
+      ]
+    ],
+    "duration": {
+      "en": 116,
+      "zh": 101
+    }
+  },
+  {
+    "en": [
+      [
+        0.0,
+        "Let's embed a seven-nanometer iron nickel aluminum precipitate in iron. A center and a radius are enough to define the sphere."
+      ],
+      [
+        9.917,
+        "Open a fresh copy of the CSG example. Keep the same gold beam. A separate directory protects your bulk results."
+      ],
+      [
+        18.5,
+        "Set the geometry type to one. Set the no-substrate flag to zero to keep the iron matrix. Now define the two materials."
+      ],
+      [
+        27.333,
+        "Material one is pure iron, with one element. Material two contains three elements in order. Iron, nickel, and aluminum."
+      ],
+      [
+        36.167,
+        "Use that same order for the atomic fractions. Check that they sum to one. Keep the displacement thresholds in the same order, too."
+      ],
+      [
+        44.833,
+        "Find the geometry block. The first one selects a sphere. The two beneath it assigns the sphere to the second material."
+      ],
+      [
+        52.667,
+        "The next four numbers give the three center coordinates, followed by the radius, all in nanometers. Our center is fifteen nanometers deep."
+      ],
+      [
+        62.25,
+        "Along a line through the center, fifteen minus seven gives eight. Fifteen plus seven gives twenty-two. Those are our two interface depths."
+      ],
+      [
+        71.333,
+        "To move the sphere, change its center. To resize it, change just the last number. For this calculation, restore the seven-nanometer radius."
+      ],
+      [
+        81.25,
+        "Keep the remaining control lines and the closing record. Save the file, create the output folder, and run the same executable again."
+      ],
+      [
+        90.5,
+        "Here is the profile averaged across the target. Only some trajectories cross the sphere. A depth profile alone can hide local variations."
+      ],
+      [
+        100.417,
+        "One sphere is easy. With thousands of precipitates, how can we give IM3D the whole structure in one step?"
+      ]
+    ],
+    "zh": [
+      [
+        0.0,
+        "让我们给纯铁加入一个半径七纳米的铁镍铝析出相。只需要给出球心和半径，就能确定它的形状和位置。"
+      ],
+      [
+        10.5,
+        "复制配套的 CSG 算例。在新的目录中保留相同的金离子束，避免覆盖上一次计算。"
+      ],
+      [
+        18.917,
+        "把几何类型设为一。基底选项设为零，保留铁基体。接下来定义两种材料。"
+      ],
+      [
+        25.75,
+        "第一种材料是纯铁，只有一种元素。第二种材料有三种元素，依次是铁、镍、铝。"
+      ],
+      [
+        32.917,
+        "沿用这个顺序输入原子分数。三个数之和应当为一。每种元素的离位阈能也按相同的顺序排列。"
+      ],
+      [
+        41.917,
+        "找到几何描述段。第一个数字一表示球体。下面的二，表示这个球使用第二种材料。"
+      ],
+      [
+        49.5,
+        "接下来四个数依次是球心的三个坐标和半径，单位都是纳米。这里球心深度是十五纳米。"
+      ],
+      [
+        58.167,
+        "沿着穿过球心的直线，十五减七得到八，十五加七得到二十二。这样就能检查两个界面的位置。"
+      ],
+      [
+        67.25,
+        "想移动球体，就改球心坐标。想改变尺寸，只改最后一个数。演示之后，恢复原来的七纳米。"
+      ],
+      [
+        75.833,
+        "保留后面的控制行和结束标记。保存输入文件，创建输出目录，再次运行同一个程序。"
+      ],
+      [
+        84.167,
+        "这是这次计算的横向平均结果。只有一部分轨迹会穿过小球，因此单看深度分布，很难看出局部差异。"
+      ],
+      [
+        94.083,
+        "一个球很简单。如果有几千个析出相，怎样把整个结构一次交给 IM3D？"
+      ]
+    ],
+    "duration": {
+      "en": 109,
+      "zh": 102
+    }
+  },
+  {
+    "en": [
+      [
+        0.0,
+        "Inside this six-hundred-nanometer cube are twelve alloy precipitates. Starting with their actual coordinates, we'll build two mesh files."
+      ],
+      [
+        10.0,
+        "Open the supplied table of centers. Each row gives three coordinates for one sphere. Here the radius is sixty nanometers."
+      ],
+      [
+        18.417,
+        "Check the geometry first. Each pair of centers must be at least one diameter apart. Then check that every sphere fits inside the box."
+      ],
+      [
+        28.0,
+        "Divide the surface into triangles. Our template approximates one sphere with forty-two vertices and eighty triangular faces."
+      ],
+      [
+        36.917,
+        "Add the center coordinates to each local vertex. That places a copy of the sphere at its assigned position in the file."
+      ],
+      [
+        44.75,
+        "Now shift the vertex indices. The first sphere starts at zero, the next at forty-two. Add forty-two to each triangle index for every new copy."
+      ],
+      [
+        55.083,
+        "Run this command inside the companion folder. The script checks the mesh, then writes the input and both PLY2 files into a new directory."
+      ],
+      [
+        65.25,
+        "Open the first file. Eight and twelve are the vertex and triangle counts of the iron box. Eight rows of coordinates follow."
+      ],
+      [
+        73.917,
+        "Look at the first face. Three tells us the face has three vertices. Six, five, and seven are their indices. Counting starts at zero."
+      ],
+      [
+        83.167,
+        "The second file holds all twelve spheres. Together they have five hundred and four vertices, and nine hundred and sixty triangular faces."
+      ],
+      [
+        92.583,
+        "There's a subtle detail. Flat facets change the enclosed volume. These meshes occupy about four point two five percent of the nominal cube."
+      ],
+      [
+        102.5,
+        "We have two surface files. But which one is iron, and which one is alloy? The answer is in another file."
+      ]
+    ],
+    "zh": [
+      [
+        0.0,
+        "在这个六百纳米的立方体里，分布着十二个铁镍铝析出相。我们从这组真实坐标出发，制作两个网格文件。"
+      ],
+      [
+        10.417,
+        "打开配套的球心坐标表。每一行给出一个球心的三个坐标。这里的半径是六十纳米。"
+      ],
+      [
+        18.167,
+        "先检查几何。两个球心之间的距离至少要等于直径。再确认每个球都在盒子里。"
+      ],
+      [
+        25.917,
+        "把球面划分成三角形。这个模板使用四十二个顶点和八十个三角面，来近似一个球。"
+      ],
+      [
+        34.167,
+        "把每个顶点的局部坐标加上球心坐标，就得到了该球在文件中的顶点位置。"
+      ],
+      [
+        41.333,
+        "再给顶点重新编号。第一个球从零开始，第二个从四十二开始。每复制一次，就把面里的编号增加四十二。"
+      ],
+      [
+        51.417,
+        "在配套文件夹内运行这条命令。脚本会检查网格，并在新目录里写出输入文件和两个网格文件。"
+      ],
+      [
+        60.833,
+        "打开第一个文件。最前面的八和十二，分别表示铁盒子的顶点数和三角面数。然后是八行顶点坐标。"
+      ],
+      [
+        70.667,
+        "看第一个面。开头的三表示三个顶点，后面的六、五、七才是顶点编号。编号从零开始。"
+      ],
+      [
+        78.833,
+        "第二个文件包含全部十二个球，共五百零四个顶点，九百六十个三角面。"
+      ],
+      [
+        85.917,
+        "这里还有一个容易忽略的细节。平面近似会改变体积。这组网格实际占比约为百分之四点二五。"
+      ],
+      [
+        94.917,
+        "现在有了两个表面文件。可是哪个代表铁，哪个代表合金？答案写在另一个文件里。"
+      ]
+    ],
+    "duration": {
+      "en": 110,
+      "zh": 104
+    }
+  },
+  {
+    "en": [
+      [
+        0.0,
+        "The two mesh files describe geometry. Open Config.in to tell IM3D which material belongs to each region."
+      ],
+      [
+        9.583,
+        "Enter the directory we just built. Keep both meshes beside the input file. Check the names carefully. Both extensions are PLY2."
+      ],
+      [
+        19.417,
+        "Select geometry type two for FETM. Since the iron box is already an explicit mesh, switch off the additional substrate in this example."
+      ],
+      [
+        29.75,
+        "Read the material blocks in order. One is iron. Two is the alloy. Material identifiers are separate from the atomic numbers of their elements."
+      ],
+      [
+        39.75,
+        "Find the geometry block. Its first three lines give the search grid origin, the number of boxes along each axis, and their dimensions."
+      ],
+      [
+        49.25,
+        "The search grid helps locate nearby triangles. The separate grid for scoring energy and damage is defined in the structure section."
+      ],
+      [
+        58.333,
+        "Next come two twos. The first selects the PLY2 format. The second tells the program to read two mesh groups."
+      ],
+      [
+        67.083,
+        "Group one reads the first file. One is the material identifier for iron. Twelve is the triangle count. Check it against the file header."
+      ],
+      [
+        77.167,
+        "Group two reads the second file. Two identifies the alloy. Nine hundred and sixty counts the faces across all twelve particles."
+      ],
+      [
+        86.583,
+        "Keep unit scaling, zero rotation, and zero translation. Build the search grid on your first run. Check the orientation and position of the geometry."
+      ],
+      [
+        97.667,
+        "After launch, check each filename, material identifier, and face count in the log. This small pilot is for checking the geometry import."
+      ],
+      [
+        107.083,
+        "If the substrate supplies the iron, the alloy can move into the first file. Next we'll use that arrangement for nearly five thousand precipitates."
+      ]
+    ],
+    "zh": [
+      [
+        0.0,
+        "这两个网格文件只有几何信息。现在打开 Config.in，告诉 IM3D 每个区域是什么材料。"
+      ],
+      [
+        9.167,
+        "进入刚才生成的目录。两个网格文件要和输入文件放在一起。核对文件名，两个扩展名都是 PLY2。"
+      ],
+      [
+        19.083,
+        "几何类型设为二，启用 FETM。这里已经用网格画出了铁盒子，因此关闭额外的基底。"
+      ],
+      [
+        27.25,
+        "按材料段的顺序，第一种材料是铁，第二种是铁镍铝合金。材料编号和元素的原子序数含义不同。"
+      ],
+      [
+        36.75,
+        "找到几何描述段。前三行依次给出搜索网格的起点、各方向的格数，以及每格的尺寸。"
+      ],
+      [
+        44.75,
+        "搜索网格帮助程序查找附近的三角面。统计能量和损伤的网格尺寸，则在结构段单独设置。"
+      ],
+      [
+        53.917,
+        "接下来有两个二。第一个二指定文件格式，第二个二表示要读取两组网格。"
+      ],
+      [
+        61.0,
+        "第一组对应第一个文件。一是铁的材料编号，十二是三角面数。再和文件开头核对一次。"
+      ],
+      [
+        69.5,
+        "第二组对应第二个文件。二是合金的材料编号，九百六十是所有球的三角面总数。"
+      ],
+      [
+        77.167,
+        "下面保留单位缩放、零旋转和零平移。首次运行时，建立几何搜索网格。记得核对结构的方向和位置。"
+      ],
+      [
+        87.25,
+        "运行以后，对照日志，逐一核对文件名、材料编号和面数。这次小规模试算只用来检查几何导入。"
+      ],
+      [
+        96.75,
+        "如果铁由基底提供，合金就可以放在第一个文件里。下一集，我们用这种方法模拟近五千个析出相。"
+      ]
+    ],
+    "duration": {
+      "en": 118,
+      "zh": 107
+    }
+  },
+  {
+    "en": [
+      [
+        0.0,
+        "How do particle size and volume fraction change the interfaces an ion encounters? Let's look at our family of iron alloy models."
+      ],
+      [
+        10.0,
+        "Hold the nominal volume fraction at five percent and increase the radius. Fewer particles fit into the same viewing window."
+      ],
+      [
+        18.333,
+        "Now hold the radius at five nanometers and increase the volume fraction. The iron channels between precipitates become narrower."
+      ],
+      [
+        27.333,
+        "We'll follow one separate calculation in detail. Seven-nanometer radius, about twenty-five percent mesh volume fraction, and four thousand nine hundred eighty-one precipitates."
+      ],
+      [
+        39.333,
+        "Open the input for this case. Keep geometry type two. Set the no-substrate flag to zero so that the first material, iron, supplies the matrix."
+      ],
+      [
+        49.75,
+        "Now read just one mesh group. File one is assigned to material two. The last number is the triangle count of the entire alloy mesh."
+      ],
+      [
+        59.75,
+        "Each scoring cell is one nanometer on a side. There are twenty-five hundred layers in depth. We're viewing just the near-surface region."
+      ],
+      [
+        68.667,
+        "Use a hundred thousand gold ions, each starting at a hundred kiloelectronvolts. The beam is normal to the surface with randomized entry points."
+      ],
+      [
+        79.0,
+        "Enable energy deposition and keep the damage tallies and raw counts. That lets us normalize by the incident ion count ourselves."
+      ],
+      [
+        88.667,
+        "This calculation used a project-specific build. For reproduction, check the version, material parameters, and mesh before running and inspecting the log."
+      ],
+      [
+        99.167,
+        "Find the depth profile, then locate the three-dimensional files for implanted ions, displacements, and deposited energy. The companion includes the actual output."
+      ],
+      [
+        110.667,
+        "Open the energy file. All you see are rows of numbers. How do those numbers become a three-dimensional image?"
+      ]
+    ],
+    "zh": [
+      [
+        0.0,
+        "改变析出相尺寸和体积分数，会怎样改变离子遇到的界面？从我们的一组铁基合金模型看起。"
+      ],
+      [
+        9.667,
+        "保持名义体积分数为百分之五，逐渐增大半径。相同大小的观察窗口里，颗粒越来越少。"
+      ],
+      [
+        18.167,
+        "再把半径固定在五纳米，提高体积分数。现在，颗粒之间的铁基体通道变窄了。"
+      ],
+      [
+        25.667,
+        "下面只跟踪一个独立的计算。半径七纳米，网格体积分数约为百分之二十五，共四千九百八十一个析出相。"
+      ],
+      [
+        35.917,
+        "打开这一组的输入文件。几何类型仍然是二。把基底选项设为零，由第一种材料铁来提供基体。"
+      ],
+      [
+        45.0,
+        "现在只读一组网格。第一个文件对应第二种材料。最后这个数，就是整个合金网格的三角面总数。"
+      ],
+      [
+        54.25,
+        "统计网格的每条边长都是一纳米。深度方向有两千五百层。画面只展示靠近表面的区域。"
+      ],
+      [
+        63.0,
+        "使用十万个金离子，每个离子的初始能量是一百千电子伏。入射方向垂直，入射点随机分布。"
+      ],
+      [
+        72.167,
+        "开启能量沉积，保留损伤统计和原始计数。这样，我们就可以自己按入射离子数归一化。"
+      ],
+      [
+        80.417,
+        "这次计算用的是课题组的专用版本。复现时要核对版本、材料参数和网格，再运行程序并检查日志。"
+      ],
+      [
+        90.083,
+        "先看深度分布，再找注入离子、位移和能量沉积的三维文件。配套资料里有这次计算的真实输出。"
+      ],
+      [
+        99.583,
+        "打开能量文件，里面只有一行行数字。这些数字怎样变成一幅三维图？"
+      ]
+    ],
+    "duration": {
+      "en": 119,
+      "zh": 108
+    }
+  },
+  {
+    "en": [
+      [
+        0.0,
+        "Remember our opening question? Is the most common stopping depth for gold also where we see the most atomic displacements?"
+      ],
+      [
+        8.583,
+        "Start with the energy deposition file. Open it in a compatible viewer. Here, each data record represents one scoring cell."
+      ],
+      [
+        17.5,
+        "The first three columns give fractional positions. Use the box dimensions in the header to locate each cell. Columns four and five contain electronic and phonon energy."
+      ],
+      [
+        29.333,
+        "Map color to column four first. This is electronic energy deposition near the surface. Brighter cells accumulated more energy during the run."
+      ],
+      [
+        39.5,
+        "Keep the color scale fixed and switch to column five. This is the phonon channel, shown over exactly the same spatial window."
+      ],
+      [
+        48.417,
+        "Take one layer of the three-dimensional map and sum every cell across it. Repeat that operation for each depth."
+      ],
+      [
+        56.167,
+        "Divide each layer's energy by the incident ion count and the layer thickness. Convert electronvolts to kiloelectronvolts to obtain these two profiles."
+      ],
+      [
+        67.333,
+        "Sum over the entire target. Per incident gold ion, the electronic channel receives about twenty-four point three kiloelectronvolts, and the phonon channel about sixty-eight point one."
+      ],
+      [
+        80.083,
+        "Now open the displacement files. In this build, both material files repeat the same total in column four. Use that total only once."
+      ],
+      [
+        89.833,
+        "These bright regions record displacement events. Vacancies and interstitials have their own files. A displacement count alone cannot predict how many defects survive over time."
+      ],
+      [
+        102.083,
+        "Sum by depth again. The displacement profile peaks at nine point five nanometers, with about seventy events per incident ion per nanometer."
+      ],
+      [
+        112.167,
+        "Finally, switch to implanted gold. Out of a hundred thousand incident ions, ninety-three thousand one hundred sixty-seven were recorded as implanted."
+      ],
+      [
+        122.167,
+        "The implantation peak is at fifteen point five nanometers. Align the two depth axes. The peaks fall six nanometers apart."
+      ],
+      [
+        131.083,
+        "There's our answer. In this calculation, the displacement peak lies closer to the surface than the implantation peak. We're comparing distributions across many ion histories."
+      ],
+      [
+        143.0,
+        "Now change one geometry parameter and keep the beam fixed. Use the same analysis to discover where the two peaks lie in your own material."
+      ]
+    ],
+    "zh": [
+      [
+        0.0,
+        "还记得最初的问题吗？金离子最常停下的深度，和位移最多的深度，究竟是不是同一个位置？"
+      ],
+      [
+        9.25,
+        "从能量沉积文件开始。用支持这种格式的可视化软件打开它。这里每条数据记录对应一个网格单元。"
+      ],
+      [
+        19.0,
+        "前三列是相对坐标。结合文件头中的盒子尺寸，就能定位每个网格。第四列是电子能量，第五列是声子能量。"
+      ],
+      [
+        29.5,
+        "先把颜色映射到第四列。这是靠近表面的电子能量沉积。亮的地方，代表该网格累积的能量更多。"
+      ],
+      [
+        38.75,
+        "保持相同的颜色标尺，切换到第五列。现在显示的是声子通道。两幅图使用完全相同的空间范围。"
+      ],
+      [
+        48.333,
+        "从三维图中取出一层，把这一层所有网格的数值加起来。再对每一层重复这个过程。"
+      ],
+      [
+        56.167,
+        "把每层的能量除以入射离子数和层厚，再把电子伏换成千电子伏，就得到这两条深度曲线。"
+      ],
+      [
+        64.917,
+        "计算整个靶区的总和，每个入射金离子平均向电子通道沉积约二十四点三，向声子通道沉积约六十八点一千电子伏。"
+      ],
+      [
+        76.167,
+        "再看位移文件。这个版本的两个材料文件都在第四列重复记录总数。只取一次，避免重复计数。"
+      ],
+      [
+        85.417,
+        "这些亮点表示发生过原子位移的区域。空位和间隙原子有各自的输出。位移次数不能直接当作长期存留的缺陷数。"
+      ],
+      [
+        96.0,
+        "同样按深度求和。位移峰出现在九点五纳米处。峰值约为每个入射离子每纳米七十次位移。"
+      ],
+      [
+        104.75,
+        "最后，把数据换成注入的金离子。十万个入射离子中，有九万三千一百六十七个被记录为注入离子。"
+      ],
+      [
+        114.167,
+        "注入峰在十五点五纳米。把两条曲线放在同一个深度坐标上，两个峰相距六纳米。"
+      ],
+      [
+        122.083,
+        "这就是开头问题的答案。在这个算例里，位移峰比注入峰更靠近表面。这里比较的是大量离子的统计分布。"
+      ],
+      [
+        132.083,
+        "下一步，只改变一个几何参数，保持束流条件不变。再用同样的方法，看看你自己的材料里，这两个峰在哪里。"
+      ]
+    ],
+    "duration": {
+      "en": 153,
+      "zh": 143
+    }
+  }
+]

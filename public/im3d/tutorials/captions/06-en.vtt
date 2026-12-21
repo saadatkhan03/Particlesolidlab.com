@@ -1,0 +1,120 @@
+WEBVTT
+
+00:00:00.870 --> 00:00:06.374
+How do particle size and volume fraction
+change the interfaces an ion encounters?
+
+00:00:06.374 --> 00:00:09.500
+Let's look at our family of iron alloy
+models.
+
+00:00:10.320 --> 00:00:14.823
+Hold the nominal volume fraction at five
+percent and increase the radius.
+
+00:00:14.823 --> 00:00:17.845
+Fewer particles fit into the same viewing
+window.
+
+00:00:18.653 --> 00:00:23.306
+Now hold the radius at five nanometers and
+increase the volume fraction.
+
+00:00:23.306 --> 00:00:26.861
+The iron channels between precipitates
+become narrower.
+
+00:00:27.653 --> 00:00:30.724
+We'll follow one separate calculation in
+detail.
+
+00:00:30.724 --> 00:00:35.267
+Seven-nanometer radius, about twenty-five
+percent mesh volume fraction,
+
+00:00:35.267 --> 00:00:38.785
+and four thousand nine hundred eighty-one
+precipitates.
+
+00:00:39.653 --> 00:00:41.655
+Open the input for this case.
+
+00:00:41.655 --> 00:00:43.242
+Keep geometry type two.
+
+00:00:43.242 --> 00:00:46.072
+Set the no-substrate flag to zero so that
+
+00:00:46.072 --> 00:00:49.247
+the first material, iron, supplies the
+matrix.
+
+00:00:50.070 --> 00:00:52.130
+Now read just one mesh group.
+
+00:00:52.130 --> 00:00:54.759
+File one is assigned to material two.
+
+00:00:54.759 --> 00:00:59.235
+The last number is the triangle count of
+the entire alloy mesh.
+
+00:01:00.070 --> 00:01:02.786
+Each scoring cell is one nanometer on a
+side.
+
+00:01:02.786 --> 00:01:05.563
+There are twenty-five hundred layers in
+depth.
+
+00:01:05.563 --> 00:01:08.159
+We're viewing just the near-surface region.
+
+00:01:08.987 --> 00:01:14.284
+Use a hundred thousand gold ions, each
+starting at a hundred kiloelectronvolts.
+
+00:01:14.284 --> 00:01:18.509
+The beam is normal to the surface with
+randomized entry points.
+
+00:01:19.320 --> 00:01:24.040
+Enable energy deposition and keep the
+damage tallies and raw counts.
+
+00:01:24.040 --> 00:01:28.136
+That lets us normalize by the incident ion
+count ourselves.
+
+00:01:28.987 --> 00:01:31.997
+This calculation used a project-specific
+build.
+
+00:01:31.997 --> 00:01:35.648
+For reproduction, check the version,
+material parameters,
+
+00:01:35.648 --> 00:01:38.658
+and mesh before running and inspecting the
+log.
+
+00:01:39.487 --> 00:01:43.287
+Find the depth profile, then locate the
+three-dimensional
+
+00:01:43.287 --> 00:01:47.420
+files for implanted ions, displacements,
+and deposited energy.
+
+00:01:47.420 --> 00:01:50.153
+The companion includes the actual output.
+
+00:01:50.987 --> 00:01:52.316
+Open the energy file.
+
+00:01:52.316 --> 00:01:54.341
+All you see are rows of numbers.
+
+00:01:54.341 --> 00:01:57.821
+How do those numbers become a three-
+dimensional image?

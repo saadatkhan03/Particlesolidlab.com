@@ -78,6 +78,9 @@ export default function SoftwarePage() {
           <a className="button button-secondary" href="#guides">
             Download user guides
           </a>
+          <Link className="button button-secondary" href="/im3d/tutorials">
+            IM3D video tutorials →
+          </Link>
         </div>
       </PageHero>
 
@@ -146,6 +149,19 @@ export default function SoftwarePage() {
             title="User guides"
             text="Two downloadable guides record how primary-damage output is prepared, interpreted, and carried into longer-time defect-evolution calculations."
           />
+          <aside className="card im3d-tutorial-invite">
+            <div>
+              <p className="eyebrow">Seven video lessons · English &amp; 中文</p>
+              <h3>Run your first simulation in IM3D</h3>
+              <p>
+                Start with a gold ion in iron. Build a precipitate mesh, then
+                compare the implantation and displacement peaks in three dimensions.
+              </p>
+            </div>
+            <Link className="button button-primary" href="/im3d/tutorials">
+              Start the series →
+            </Link>
+          </aside>
           <div className="grid-2">
             {guides.map((guide) => (
               <article className="card guide-card" key={guide.id}>
