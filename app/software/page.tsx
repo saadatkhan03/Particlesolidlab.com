@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import styles from "./tutorials.module.css";
 import { Figure } from "../components/lightbox";
 import { PageHero, SectionIntro } from "../components/site-shell";
 import { guides, projects, softwareTools } from "../data/site-data";
@@ -149,7 +150,7 @@ export default function SoftwarePage() {
             title="User guides"
             text="Two downloadable guides record how primary-damage output is prepared, interpreted, and carried into longer-time defect-evolution calculations."
           />
-          <aside className="card im3d-tutorial-invite">
+          <aside className={`card ${styles.invite}`}>
             <div>
               <p className="eyebrow">Seven video lessons · English &amp; 中文</p>
               <h3>Run your first simulation in IM3D</h3>

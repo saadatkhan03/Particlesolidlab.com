@@ -2007,15 +2007,3 @@ p {
     transition-duration: 0.001ms !important;
   }
 }
-
-.im3d-tutorial-invite {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 22px;
-  margin-bottom: 24px;
-}
-.im3d-tutorial-invite > div { max-width: 720px; }
-.im3d-tutorial-invite h3 { margin: 12px 0 8px; font-size: 28px; }
-.im3d-tutorial-invite p:last-child { font-size: 16px; color: var(--muted); }
