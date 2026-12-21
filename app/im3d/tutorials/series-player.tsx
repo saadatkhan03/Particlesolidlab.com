@@ -292,14 +292,7 @@ export default function SeriesPlayer() {
           ))}
         </nav>
       </div>
-      <aside className={s.explore}>
-        <div>
-          <p className="eyebrow">{t("Interactive results", "交互式结果")}</p>
-          <h2>{t("Where does the damage peak?", "辐照损伤的峰值在哪里？")}</h2>
-          <p>{t("Pick a point on a depth profile to inspect the corresponding slice of the Fe–Ni–Al simulation. Compare implantation, displacements and the two energy channels.", "选择深度曲线上的任意位置，查看铁镍铝模拟中对应的切片，比较注入离子、原子位移与两个能量通道。")}</p>
-        </div>
-        <a className="button button-primary" href={explorer}>{t("Explore the data", "探索模拟数据")} →</a>
-      </aside>
+      <ResultsPanel key={lang} language={lang} url={explorer} />
       <h2>{t("Practice files", "练习文件")}</h2>
       <div className={s.packs}>
         {packs.map(pack => (
@@ -311,5 +304,74 @@ export default function SeriesPlayer() {
       </div>
       <p className={s.note}>{t("The examples include results you can inspect without installing IM3D. To run a new calculation, use a compatible IM3D build and its matching data tables. The two-mesh exercise tests geometry import only. In that exercise, file1.ply2 describes the iron matrix. In the archived run, iron is the substrate and file1.ply2 describes the precipitates. Check the material IDs in each Config.in. Both language editions use synthetic narration.", "配套文件包含可直接查看的模拟结果。重新计算需要兼容的 IM3D 程序和配套数据表。双网格算例仅演示几何导入，其中 file1.ply2 描述铁基体。存档算例以铁为衬底，file1.ply2 描述析出相。请核对各自 Config.in 中的材料编号。中英文版本均使用合成语音。")}</p>
     </section>
+  );
+}
+
+function ResultsPanel({ language, url }: { language: Language; url: string }) {
+  const chinese = language === "zh";
+  const frame = useRef<HTMLIFrameElement>(null);
+  const [loaded, setLoaded] = useState(false);
+  const [selected, setSelected] = useState("");
+
+  useEffect(() => {
+    const viewer = frame.current;
+    if (!viewer) return;
+    let size: ResizeObserver | undefined;
+    let selection: MutationObserver | undefined;
+    function connect() {
+      size?.disconnect();
+      selection?.disconnect();
+      const doc = viewer?.contentDocument;
+      const content = doc?.querySelector("main");
+      const slider = doc?.querySelector<HTMLInputElement>("#slider");
+      const value = doc?.querySelector("#z");
+      if (!doc || !content || !slider || !value || !value.textContent) return;
+      function fit() {
+        if (viewer && content) viewer.style.height = Math.ceil(content.getBoundingClientRect().height) + 2 + "px";
+      }
+      function update() {
+        const channel = doc?.querySelector('#channels [aria-pressed="true"]')?.id;
+        if (channel && slider) setSelected("&channel=" + encodeURIComponent(channel) + "&bin=" + slider.value);
+      }
+      fit();
+      update();
+      setLoaded(true);
+      if (typeof ResizeObserver !== "undefined") {
+        size = new ResizeObserver(fit);
+        size.observe(content);
+      }
+      selection = new MutationObserver(update);
+      selection.observe(value, { childList: true, subtree: true, characterData: true });
+    }
+    viewer.addEventListener("load", connect);
+    connect();
+    return () => {
+      viewer.removeEventListener("load", connect);
+      size?.disconnect();
+      selection?.disconnect();
+    };
+  }, []);
+
+  return (
+    <aside className={s.explore} id="interactive-results">
+      <a className={s.openResults} href={url + selected}>
+        <div>
+          <p className="eyebrow">{chinese ? "交互式结果" : "Interactive results"}</p>
+          <h2>{chinese ? "辐照损伤的峰值在哪里？" : "Where does the damage peak?"}</h2>
+          <p>{chinese
+            ? "在这次铁镍铝模拟中，原子离位峰位于 9.5 nm，金离子注入峰位于 15.5 nm。点选深度曲线查看对应截面，也可以比较电子和声子的能量沉积。"
+            : "In this Fe–Ni–Al simulation, displacements peak at 9.5 nm and implanted gold peaks at 15.5 nm. Select a depth on the graph to inspect its slice, or compare the two energy channels."}</p>
+        </div>
+        <span className="button button-primary">{chinese ? "打开完整视图" : "Open full view"} →</span>
+      </a>
+      <div className={s.resultBody}>
+        {!loaded && <div className={s.loadingResult} role="status">
+          {chinese ? "正在加载深度曲线和截面图…" : "Loading the depth profile and slice…"}
+          <a href={url}>{chinese ? "打开模拟结果" : "Open the results"} →</a>
+        </div>}
+        <iframe ref={frame} title={chinese ? "铁镍铝模拟的深度曲线和截面" : "Fe–Ni–Al depth profiles and X–Y slices"}
+          className={s.resultFrame} loading="lazy" src={url + "&embed=1"} />
+      </div>
+    </aside>
   );
 }
