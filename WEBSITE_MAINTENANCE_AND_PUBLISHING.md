@@ -418,7 +418,7 @@ Before every publication:
 The public `/database/` page is linked from the main navigation and Software
 page. Its authoritative research files remain in
 `/Users/saadatkhan/Documents/PostDoc/Literature/Database_elemental_Properties_json`.
-The public database contains browsing HTML and CSS only. Corrected JSON,
+The public database contains browsing HTML, CSS, and optimized source-page screenshots. Corrected JSON,
 verification registers, and source PDFs remain in the research project and
 are not public website downloads. This does not change the original JSON used
 by the other research project.
@@ -446,10 +446,10 @@ python3 scripts/validate-dpdb.py
 npm run build:github
 ```
 
-The exporter replaces only `public/database/` with the release's public HTML
-and CSS, adds an all-element directory link, and retains the old Fe/Mo/W URLs
-as pointers to current element pages. It copies no JSON, PDF, ZIP, screenshots,
-or private audit files. The covered-element list under `app/data/` powers the
+The exporter replaces only `public/database/` with the release's public HTML,
+CSS, and source-page WebP evidence images, adds an all-element directory link,
+and retains the old Fe/Mo/W URLs as pointers to current element pages. It copies
+no JSON, PDF, ZIP, or private audit files. The covered-element list under `app/data/` powers the
 sitemap. Keep the release's `private/` directory outside the website repository.
 
 Each reported research value keeps its source-specific condition and citation.

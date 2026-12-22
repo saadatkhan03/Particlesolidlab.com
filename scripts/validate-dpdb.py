@@ -31,7 +31,7 @@ def main():
     for path in DATABASE.rglob('*'):
         if not path.is_file():
             continue
-        assert path.suffix in {'.html','.css'}, f'Public download: {path}'
+        assert path.suffix in {'.html','.css','.webp'}, f'Public download: {path}'
         if path.suffix == '.html':
             reader = Links()
             reader.feed(path.read_text())

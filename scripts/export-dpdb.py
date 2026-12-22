@@ -20,8 +20,8 @@ def main():
         raise SystemExit('Expected a corrected DPDB release.')
     if (ROOT / 'public').resolve() in source.parents:
         raise SystemExit('Build the corrected release outside the public tree.')
-    if any(path.suffix not in {'.html', '.css'} for path in source.rglob('*') if path.is_file()):
-        raise SystemExit('The public database can contain browsing pages and styles only.')
+    if any(path.suffix not in {'.html', '.css', '.webp'} for path in source.rglob('*') if path.is_file()):
+        raise SystemExit('The public database can contain browsing pages, styles, and source screenshots only.')
     target = ROOT / 'public' / 'database'
     if target.exists():
         shutil.rmtree(target)
