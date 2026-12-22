@@ -90,7 +90,7 @@ export default function SoftwarePage() {
           <SectionIntro
             eyebrow="Research database"
             title="Defect Property Database (DPDB)"
-            text="Explore the Defect Property Database across all 118 elements. Each element page shows research-property counts, reported conditions, source links, and available source-page images. Merged JSON records remain downloadable for simulation workflows."
+            text="Explore the Defect Property Database across all 118 elements. Each element page shows corrected research values, reported conditions, source links, and clearly marked source-check status. Detailed JSON exports remain in the private research workspace while public downloads are unavailable."
           />
           <div className="button-row">
             <a className="button button-primary" href="/database/">

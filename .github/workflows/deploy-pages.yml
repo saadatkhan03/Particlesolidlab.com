@@ -36,6 +36,9 @@ jobs:
       - name: Build the static website
         run: npm run build:github
 
+      - name: Validate corrected database pages
+        run: python3 scripts/validate-dpdb.py
+
       - name: Upload the website artifact
         uses: actions/upload-pages-artifact@v4
         with:

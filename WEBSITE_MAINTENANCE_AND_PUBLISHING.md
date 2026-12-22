@@ -418,54 +418,51 @@ Before every publication:
 The public `/database/` page is linked from the main navigation and Software
 page. Its authoritative research files remain in
 `/Users/saadatkhan/Documents/PostDoc/Literature/Database_elemental_Properties_json`.
-Do not edit the JSON copies under `public/database/`; these are downloadable
-website snapshots, while the original JSON remains an input to the other
-research project.
+The public database contains browsing HTML and CSS only. Corrected JSON,
+verification registers, and source PDFs remain in the research project and
+are not public website downloads. This does not change the original JSON used
+by the other research project.
 
-For a local preview, open the research folder's `localhost.html`, not
-`Preview_sources/preview_template.html` (an unbuilt source file). The generated
-preview embeds the current research records. The public table links to one
+For a local preview, open the research folder's `localhost_corrected.html`, not
+the original `localhost.html`. The corrected preview reflects source review,
+reclassifications, withdrawals, and unresolved source questions. The public table links to one
 consistent element page for each of the 118 elements. At the December 2026
 refresh, all 118 elements have at least one research entry. Data coverage still
 varies greatly by element and property. If an element has no research entries
 in a later refresh, its page uses `noindex` and is omitted from the sitemap.
 
 To refresh the website after checking new values and evidence in the research
-folder, run the preview builder there:
+folder, build a corrected release outside the website repository:
 
 ```sh
-python3 Preview_sources/build_preview.py
+python3 Preview_sources/build_corrected_release.py /path/to/new-release
 ```
 
 From the website repository, run:
 
 ```sh
-python3 scripts/export-dpdb.py /Users/saadatkhan/Documents/PostDoc/Literature/Database_elemental_Properties_json
+python3 scripts/export-dpdb.py /path/to/new-release
 python3 scripts/validate-dpdb.py
 npm run build:github
 ```
 
-The exporter needs Python Pillow (`python3 -m pip install Pillow` if missing).
-It reads the 118-element catalog and screenshot manifest, generates the same
-14-property coverage layout for each element, copies the merged JSON downloads,
-and converts linked evidence screenshots to WebP. It does not copy any paper
-PDFs or ZIP archives. The original research JSON files are not modified by
-the website exporter. The generated `covered-elements.json` powers the sitemap;
-only data-bearing element pages are listed there. Preserve the old Fe/Mo/W
-review URLs for existing citations and links.
+The exporter replaces only `public/database/` with the release's public HTML
+and CSS, adds an all-element directory link, and retains the old Fe/Mo/W URLs
+as pointers to current element pages. It copies no JSON, PDF, ZIP, screenshots,
+or private audit files. The covered-element list under `app/data/` powers the
+sitemap. Keep the release's `private/` directory outside the website repository.
 
 Each reported research value keeps its source-specific condition and citation.
-The page reports source-image availability separately from Prof. Li's manual
-verification. Values with neither are labeled evidence pending, not verified.
-Confirm permission or a compatible licence for any newly added screenshot
-before running the export for public deployment.
+The corrected pages distinguish source-checked entries from unresolved source
+questions. The eight disputed values remain visibly labeled and should not be
+used as model targets until resolved. Public database downloads are temporarily
+unavailable; do not reintroduce old downloadable JSON files while publishing.
 
-When adding records to another element, update the research source and its
-`Evidence_audit/manifest.json` first. If the source preview builder needs a
-new original JSON file, update its element mapping there. Rebuild the preview,
-rerun the exporter, and check the element tile, counts, download, screenshot
-links, and sitemap before publication. Do not edit generated public files by
-hand; they will be replaced at the next export.
+When adding records, update the research source and complete its source review
+before generating a new corrected release. Re-run the exporter and check the
+element directory, counts, source links, status labels, and sitemap before
+publication. Do not edit generated public files by hand; they will be replaced
+at the next export.
 
 ## IM3D video streaming
 
